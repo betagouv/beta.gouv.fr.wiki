@@ -4,11 +4,11 @@ Bienvenue !
 Je pose mes affaires
 --------------------
 
-- Activer l'authentification double facteur sur GitHub.
+- [Activer l'authentification double facteur](https://github.com/settings/security) sur GitHub.
 
 > Notre organisation gagne en visibilité, plusieurs de nos dépôts sont déployés automatiquement… Bref, notre aspect DevOps combiné au fait de travailler au sein de l'État nécessite un durcissement des accès à l’organisation SGMAP sur GitHub pour éviter une publication malicieuse sur un service en production.
 
-- Rejoindre l'organisation `sgmap`.
+- Rejoindre l'[organisation `sgmap`](https://github.com/sgmap/).
 
 > Tu pourras même rendre ton appartenance à l'organisation [publique](https://github.com/orgs/sgmap/people) et bénéficier du petit logo sur ton compte GitHub personnel :wink: achievement unlocked!
 
@@ -23,6 +23,8 @@ Je pose mes affaires
 - Obtenir les droits d'édition de [l'agenda public de l'incubateur](https://calendar.google.com/calendar/embed?src=0ieonqap1r5jeal5ugeuhoovlg%40group.calendar.google.com&ctz=Europe/Paris).
 
 > Demande à **@fpagnoux**, par exemple.
+
+- Lire la [[charte]] de l'Incubateur.
 
 
 Wouhou, je commence à bosser !
