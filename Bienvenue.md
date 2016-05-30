@@ -4,11 +4,11 @@ Bienvenue !
 Je pose mes affaires
 --------------------
 
-- Activer l'authentification double facteur sur GitHub.
+- [Activer l'authentification double facteur](https://github.com/settings/security) sur GitHub.
 
 > Notre organisation gagne en visibilité, plusieurs de nos dépôts sont déployés automatiquement… Bref, notre aspect DevOps combiné au fait de travailler au sein de l'État nécessite un durcissement des accès à l’organisation SGMAP sur GitHub pour éviter une publication malicieuse sur un service en production.
 
-- Rejoindre l'organisation `sgmap`.
+- Rejoindre l'[organisation `sgmap`](https://github.com/sgmap/).
 
 > Tu pourras même rendre ton appartenance à l'organisation [publique](https://github.com/orgs/sgmap/people) et bénéficier du petit logo sur ton compte GitHub personnel :wink: achievement unlocked!
 
@@ -24,10 +24,12 @@ Je pose mes affaires
 
 > Demande à **@fpagnoux**, par exemple.
 
+- Lire la [[charte]] de l'Incubateur.
+
 
 Wouhou, je commence à bosser !
 ------------------------------
 
-- [Référence ta startup](https://github.com/sgmap/sgmap.github.io/blob/gh-pages/CONTRIBUTING.md#ajouter-une-startup) sur notre site public.
-- Crée deux channels dans Slack : un du nom de ta startup pour les sujets qui peuvent intéresser tout l'incubateur, un autre suffixé de `-internals` pour les échanges internes à ton équipe.
+- [Référence ta startup](https://github.com/sgmap/beta.gouv.fr/blob/gh-pages/CONTRIBUTING.md#ajouter-une-startup) sur notre site public.
+- Crée deux channels dans Slack : un du nom de ta Startup pour les sujets qui peuvent intéresser tout l'incubateur, un autre suffixé de `-internals` pour les échanges internes à ton équipe.
 - Présente-toi dans `#general` !  :wave:

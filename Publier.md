@@ -1,67 +1,5 @@
-Ce que les startuppeurs ont appris.
-
-Comment parler de l'Incubateur
-------------------------------
-
-Par exemple, pas comme ça :
-
-> Le titre
-> ##### Méthode « startup d’État », la nouvelle manière de construire les projets de l’administration
-> me pose vraiment problème. Plutôt que de simplement le réécrire, je vais détailler pourquoi en espérant que ça guide de futurs points rédactionnels.
->
-> 1. Ce n’est pas la nouvelle manière de construire mais une manière, qui ne doit surtout pas être perçue par des acteurs publics comme le moyen d’être hype sans se remettre en question. Ce n’est pas une évolution naturelle de tous les projets administratifs avec une part de numérique, mais une possibilité de construire de manière exploratoire un service encore inconnu. On reçoit déjà assez de demandes mal qualifiées comme ça, il faut limiter notre exposition.
-> 2. Ce ne sont pas des projets mais des produits, ou éventuellement des services numériques. C’est très important : un projet a un début et une fin connues, un produit vivra et évoluera en permanence. On est sur un changement de pensée majeur pour l’administration. La notion de service est encore plus lointaine, et c’est peut-être même un peu tôt pour l’introduire, mais on peut faire le lien avec service public numérique.
-> 3. Je ne suis vraiment pas convaincu par l’appellation de « méthode ». On a des principes, des valeurs, des exemples et des éléments de méthode, mais il ne me semble pas qu’une « Startup d’État » soit une méthode.
->
-> « Produire rapidement et durablement des outils numériques qui améliorent le service public », c’est très bien  ;)
-> Ou, pour rester plus proche de ton titre, « Les Startups d’État, un moyen de construire des produits numériques qui améliorent le service public ».
->
-> Et s’il vous plaît, j’insiste sur la majuscule à Startup d’État. Ça signifie qu’on introduit un concept entier, par opposition à startup d’État, qui laisse entendre que c’est une startup de l’État, avec toutes les questions de statut moral. C’est comme les guillemets, mais sans l’aspect dépréciatif.
-
-
-Identité visuelle
------------------
-
-Nous n'avons pas de charte graphique commune spécifique à l'Incubateur.
-
-### Références
-
-- [Charte graphique du SGMAP](http://www.modernisation.gouv.fr/fileadmin/nl_infos-301115/img/CharteGraphiqueSGMAP_novembre2015.pdf).
-
-### Ressources
-
-Ces images ne sont pas soumises à la licence CC0 appliquée à ce texte.
-
-#### Logo SGMAP
-
-Attention, il y en a eu plusieurs versions, la plupart encore trouvables par Google. Les précédentes sont dépréciées, n'utiliser que celles référencées ici.
-
-Stocké dans le dossier [`images`](https://github.com/sgmap/bonnes-pratiques/blob/master/images).
-
-Ce logo peut également être [hotlinké](http://www.modernisation.gouv.fr/sites/default/files/bloc-sgmap-2.jpg), avec l'avantage d'être mis à jour en autonomie par le service communication du SGMAP (exemple : bandeau noir en deuil national) et l'inconvénient de ne pas avoir de stabilité URL garantie à 100%.
-
-#### Marianne
-
-Stocké dans le dossier [`images`](https://github.com/sgmap/bonnes-pratiques/blob/master/images).
-
-Attention, la Marianne appartient au [SIG](http://www.gouvernement.fr/service-d-information-du-gouvernement-sig). Ne pas l'utiliser sans discussion interne.
-
-#### Logo « éprouvette » de l'Incubateur
-
-Stocké dans le dossier [`images`](https://github.com/sgmap/bonnes-pratiques/blob/master/images).
-
-Ce logo n'a pas aujourd'hui de reconnaissance officielle. Le privilégier pour les prototypes.
-
-#### Logo OpenFisca
-
-Stocké dans [`openfisca/openfisca-web-site`](https://github.com/openfisca/openfisca-web-site/tree/master/openfisca_web_site/static/hotlinks).
-
-Ce logo peut également être [hotlinké](http://www.openfisca.fr/hotlinks/). La stabilité de ces URLs est garantie par l'équipe OpenFisca, contacter [**@cbenz**](https://github.com/cbenz) en cas de problème.
-
-### Protips
-
-Lorsque votre produit est en phase d'investigation ou en début de construction, ne vous préoccupez pas de son apparence.
-
+Comment mettre nos productions à disposition du public
+======================================================
 
 Langue
 ------
@@ -136,8 +74,8 @@ Les guillemets français sont [`«`](http://unicode-table.com/fr/00AB/) et [`»`
 Les points de suspension sont [`…`](http://unicode-table.com/fr/2026/) et non `...` (trois points). Cette distinction est importante pour les sauts de ligne, les lecteurs d'écran et le copier-coller.
 
 
-Analytics
----------
+Suivi d'usage (_analytics_)
+---------------------------
 
 Toutes les statistiques d'usage des produits web sont disponibles sur l'instance [Piwik](https://piwik.org) publique [`stats.data.gouv.fr`](https://stats.data.gouv.fr). Cette transparence est importante pour incarner notre démarche d'ouverture et de collaboration avec les citoyens.
 
