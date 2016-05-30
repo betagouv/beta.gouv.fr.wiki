@@ -27,3 +27,7 @@ Meta
 
 - [[Comité de direction | CODIR]].
 - [[Administration]] des outils de l'Incubateur.
+
+- - - -
+
+Ce contenu est par défaut sous licence [[CC0 | LICENSE.CC0.txt]] (domaine public).
