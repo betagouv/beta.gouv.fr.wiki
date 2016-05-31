@@ -33,7 +33,7 @@ Les évènements communs à tout l'incubateur sont référencés sur un [agenda 
 Boîtes mail
 -----------
 
-Les membres des Startups peuvent obtenir une boîte mail de type `prenom.nom@beta.gouv.fr`. Pour la créer, suivez la [documentation d'OVH]. Si vous n'avez pas les droits d'accès, demandez-les dans `#administration` sur Slack.
+Les membres des Startups peuvent obtenir une boîte mail de type `prenom.nom@beta.gouv.fr`. Pour la créer, suivez la [documentation d'OVH](https://www.ovh.com/fr/g1343.creation-adresse-e-mail). Si vous n'avez pas les droits d'accès, demandez-les dans `#administration` sur Slack.
 
 
 Mots de passe
