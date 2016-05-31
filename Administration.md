@@ -23,12 +23,28 @@ En plus de ces listes liées à la participation aux activités de l'incubateur,
 - `contact@beta.gouv.fr` : accessible de l'extérieur, et a pour destinataire les membres souhaitant s'impliquer dans la partie commerciale, communication extérieure et construction à long terme de l'incubateur et de son écosystème.
 - `sgmap@beta.gouv.fr` : échanges sur les procédures administratives utiles pour les agents du SGMAP (gestion des ordres de mission…).
 
+
 Agenda
 -------------------
 
 Les évènements communs à tout l'incubateur sont référencés sur un [agenda public](https://calendar.google.com/calendar/embed?src=0ieonqap1r5jeal5ugeuhoovlg%40group.calendar.google.com&ctz=Europe/Paris). Il est visible par tous - y compris hors de l'incubateur -, et peut être ajouté à un gestionnaire d'agenda via son adresse [iCal](https://calendar.google.com/calendar/ical/0ieonqap1r5jeal5ugeuhoovlg%40group.calendar.google.com/public/basic.ics) ou [email](mailto:0ieonqap1r5jeal5ugeuhoovlg@group.calendar.google.com).
 
+
 Boîtes mail
 -----------
 
 Les membres des Startups peuvent obtenir une boîte mail de type `prenom.nom@beta.gouv.fr`. Pour la créer, suivez la [documentation d'OVH]. Si vous n'avez pas les droits d'accès, demandez-les dans `#administration` sur Slack.
+
+
+Mots de passe
+-------------
+
+L'accès aux services partagés (OVH, Mailjet, Twitter…) doit être fait par le biais de comptes individuels auxquels la gestion est déléguée, afin de faciliter la révocation des accès lors des départs de membres de l'Incubateur.
+
+Néanmoins, certains systèmes ne supportent pas la délégation, ou il peut parfois s'avérer utile d'obtenir l'accès administrateur sur les comptes maîtres.
+
+Une base de données contenant tous les mots de passe nécessaires est donc accessible. Pour y accéder :
+
+1. Installer [KeePassX](https://www.keepassx.org) (`brew cask install keepassx`).
+2. Télécharger la [[base de données | incubateur.kdbx]].
+3. Demander la clé et le mot de passe sur le canal `#administration`.
