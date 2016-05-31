@@ -48,3 +48,5 @@ Une base de données contenant tous les mots de passe nécessaires est donc acce
 1. Installer [KeePassX](https://www.keepassx.org) (`brew cask install keepassx`).
 2. Télécharger la [[base de données | incubateur.kdbx]].
 3. Demander la clé et le mot de passe sur le canal `#administration`.
+
+Il est bien évidemment hors de question de transmettre la clé et le mot de passe par le même canal. Le mot de passe ne doit **jamais** être transmis par écrit, uniquement à l'oral (en direct ou par téléphone), et la clé devrait être transmise uniquement par transfert physique (clé USB…). Si vous n'avez pas le choix et devez la transmettre par un moyen électronique, chiffrez-la avant de la transmettre.
