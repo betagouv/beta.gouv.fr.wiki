@@ -27,6 +27,8 @@ Tu devrais le remplir si :
 - Tu as besoin d'aide sur des sujets politiques (communication, engagement d'autres administrations…).
 - Tu prévois une communication publique (présentation, inauguration…).
 
+Si tu souhaites que l'un de ces points fasse l'objet d'une attention particulière au CODIR, indique-le à celui ou celle qui représentera l'Incubateur. 
+
 ### Le CRAH est structuré en 5 parties
 
 1. _Avancées à signaler_ : pour les points non techniques suffisamment signifiants pour être communiqués à l'extérieur de l'Incubateur.
