@@ -33,3 +33,4 @@ Wouhou, je commence à bosser !
 - [Référence ta startup](https://github.com/sgmap/beta.gouv.fr/blob/gh-pages/CONTRIBUTING.md#ajouter-une-startup) sur notre site public.
 - Crée deux channels dans Slack : un du nom de ta Startup pour les sujets qui peuvent intéresser tout l'incubateur, un autre suffixé de `-internals` pour les échanges internes à ton équipe.
 - Présente-toi dans `#general` !  :wave:
+- Tu vas souvent rencontrer des acronymes administratifs étranges. Pour t'aider, la commande `/trad` est disponible sur Slack ! N'hésite pas à enrichir ce glossaire partagé au fur et à mesure de tes découvertes  :wink:
