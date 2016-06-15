@@ -36,6 +36,11 @@ Boîtes mail
 Les membres des Startups peuvent obtenir une boîte mail de type `prenom.nom@beta.gouv.fr`. Pour la créer, suivez la [documentation d'OVH](https://www.ovh.com/fr/g1343.creation-adresse-e-mail). Si vous n'avez pas les droits d'accès, demandez-les dans `#administration` sur Slack.
 
 
+Slack
+-----
+
+Le bot glossaire de Slack est une instance de [`glossary-bot`](https://github.com/codeforamerica/glossary-bot) hébergée sur Heroku (id : glossaire-betagouvfr) sur le compte de @MattiSG.
+
 Mots de passe
 -------------
 
