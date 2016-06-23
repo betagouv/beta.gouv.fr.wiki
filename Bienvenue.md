@@ -1,6 +1,3 @@
-Bienvenue !
-===========
-
 Je pose mes affaires
 --------------------
 
