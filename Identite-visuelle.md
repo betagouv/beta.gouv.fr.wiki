@@ -16,8 +16,8 @@ Ces images ne sont pas soumises à la licence CC0 appliquée à ce texte.
 
 #### Logo « éprouvette » de l'Incubateur
 
-[[images/logo-incubateur.svg]]
 [[images/logo-incubateur.png]]
+[SVG](images/logo-incubateur.svg)
 
 
 #### Sites
@@ -31,7 +31,7 @@ Ces images ne sont pas soumises à la licence CC0 appliquée à ce texte.
 
 #### Marianne
 
-[[images/marianne.svg]]
+[SVG](images/marianne.svg)
 
 Attention, la Marianne appartient au [SIG](http://www.gouvernement.fr/service-d-information-du-gouvernement-sig). Ne pas l'utiliser sans discussion interne.
 
@@ -40,9 +40,9 @@ Attention, la Marianne appartient au [SIG](http://www.gouvernement.fr/service-d-
 
 Attention, il y en a eu plusieurs versions, la plupart encore trouvables par Google. Les précédentes sont dépréciées, n'utiliser que celles référencées ici.
 
-[[images/logo-SGMAP.svg]]
-[[images/logo-SGMAP-fond-noir.svg]]
-[[images/logo-SGMAP-fond-blanc.svg]]
+[SVG](images/logo-SGMAP.svg)
+[SVG](images/logo-SGMAP-fond-noir.svg)
+[SVG](images/logo-SGMAP-fond-blanc.svg)
 [[images/logo-sgmap-hires.jpg]]
 [[images/logo-sgmap-lowres.jpg]]
 
