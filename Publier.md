@@ -28,7 +28,7 @@ Inclure le fichier de licence [au format texte brut](http://www.gnu.org/licenses
 
 > Ce nom en améliore la découvrabilité.
 
-Si vous travaillez sur un module NPM, pensez à ajouter la prioriété `"license": "AGPL-3.0"` dans votre `package.json`.
+Si vous travaillez sur un module NPM, pensez à ajouter la propriété `"license": "AGPL-3.0"` dans votre `package.json`.
 
 
 Vocabulaire
