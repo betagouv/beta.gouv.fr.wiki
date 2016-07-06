@@ -16,9 +16,8 @@ Ces images ne sont pas soumises à la licence CC0 appliquée à ce texte.
 
 #### Logo « éprouvette » de l'Incubateur
 
+[[images/logo-incubateur.svg]]
 [[images/logo-incubateur.png]]
-
-Privilégier ce logo pour les prototypes.
 
 
 #### Sites

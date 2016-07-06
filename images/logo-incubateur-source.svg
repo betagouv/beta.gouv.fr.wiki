@@ -1,0 +1,1184 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg
+   xmlns:dc="http://purl.org/dc/elements/1.1/"
+   xmlns:cc="http://creativecommons.org/ns#"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:svg="http://www.w3.org/2000/svg"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   viewBox="12.78 0 107.16171 62.771986"
+   id="svg2"
+   version="1.1"
+   inkscape:version="0.91 r13725"
+   sodipodi:docname="logo-incubateur.svg"
+   width="30.243418mm"
+   height="17.715651mm">
+  <sodipodi:namedview
+     pagecolor="#ffffff"
+     bordercolor="#666666"
+     borderopacity="1"
+     objecttolerance="10"
+     gridtolerance="10"
+     guidetolerance="10"
+     inkscape:pageopacity="0"
+     inkscape:pageshadow="2"
+     inkscape:window-width="1329"
+     inkscape:window-height="723"
+     id="namedview296"
+     showgrid="false"
+     inkscape:zoom="2.6658261"
+     inkscape:cx="138.04551"
+     inkscape:cy="-23.865513"
+     inkscape:window-x="37"
+     inkscape:window-y="1"
+     inkscape:window-maximized="1"
+     inkscape:current-layer="g4"
+     units="mm"
+     showguides="false"
+     fit-margin-top="0"
+     fit-margin-left="0"
+     fit-margin-right="0"
+     fit-margin-bottom="0" />
+  <defs
+     id="defs4">
+    <marker
+       inkscape:stockid="EmptyDiamondMend"
+       orient="auto"
+       refY="0"
+       refX="0"
+       id="EmptyDiamondMend"
+       style="overflow:visible"
+       inkscape:isstock="true">
+      <path
+         id="path4687"
+         d="M 0,-7.0710768 -7.0710894,0 0,7.0710589 7.0710462,0 0,-7.0710768 Z"
+         style="fill:#ffffff;fill-rule:evenodd;stroke:#000000;stroke-width:1pt;stroke-opacity:1"
+         transform="matrix(0.4,0,0,0.4,-2.6,0)"
+         inkscape:connector-curvature="0" />
+    </marker>
+    <marker
+       inkscape:stockid="Arrow2Lstart"
+       orient="auto"
+       refY="0"
+       refX="0"
+       id="Arrow2Lstart"
+       style="overflow:visible"
+       inkscape:isstock="true">
+      <path
+         id="path4578"
+         style="fill:#000000;fill-opacity:1;fill-rule:evenodd;stroke:#000000;stroke-width:0.625;stroke-linejoin:round;stroke-opacity:1"
+         d="M 8.7185878,4.0337352 -2.2072895,0.01601326 8.7185884,-4.0017078 c -1.7454984,2.3720609 -1.7354408,5.6174519 -6e-7,8.035443 z"
+         transform="matrix(1.1,0,0,1.1,1.1,0)"
+         inkscape:connector-curvature="0" />
+    </marker>
+    <marker
+       inkscape:stockid="Arrow1Sstart"
+       orient="auto"
+       refY="0"
+       refX="0"
+       id="Arrow1Sstart"
+       style="overflow:visible"
+       inkscape:isstock="true">
+      <path
+         id="path4572"
+         d="M 0,0 5,-5 -12.5,0 5,5 0,0 Z"
+         style="fill:#000000;fill-opacity:1;fill-rule:evenodd;stroke:#000000;stroke-width:1pt;stroke-opacity:1"
+         transform="matrix(0.2,0,0,0.2,1.2,0)"
+         inkscape:connector-curvature="0" />
+    </marker>
+    <marker
+       inkscape:stockid="Arrow1Lstart"
+       orient="auto"
+       refY="0"
+       refX="0"
+       id="Arrow1Lstart"
+       style="overflow:visible"
+       inkscape:isstock="true">
+      <path
+         id="path4560"
+         d="M 0,0 5,-5 -12.5,0 5,5 0,0 Z"
+         style="fill:#000000;fill-opacity:1;fill-rule:evenodd;stroke:#000000;stroke-width:1pt;stroke-opacity:1"
+         transform="matrix(0.8,0,0,0.8,10,0)"
+         inkscape:connector-curvature="0" />
+    </marker>
+    <clipPath
+       id="clipPath3371"
+       clipPathUnits="userSpaceOnUse">
+      <path
+         id="path3373"
+         d="m 234.779,638.214 119.584,0 0,161.156 -119.584,0 0,-161.156 z"
+         inkscape:connector-curvature="0" />
+    </clipPath>
+    <clipPath
+       id="clipPath3569"
+       clipPathUnits="userSpaceOnUse">
+      <path
+         id="path3571"
+         d="m 250.39,757.544 89.247,0 0,29.949 -89.247,0 0,-29.949 z"
+         inkscape:connector-curvature="0" />
+    </clipPath>
+    <clipPath
+       id="clipPath3625"
+       clipPathUnits="userSpaceOnUse">
+      <path
+         id="path3627"
+         d="m 110.777,504.802 5.388,0 0,5.386 -5.388,0 0,-5.386 z"
+         inkscape:connector-curvature="0" />
+    </clipPath>
+    <clipPath
+       id="clipPath3635"
+       clipPathUnits="userSpaceOnUse">
+      <path
+         id="path3637"
+         d="m 110.77658,504.80197 5.38799,0 0,5.38681 -5.38799,0 0,-5.38681 z"
+         inkscape:connector-curvature="0" />
+    </clipPath>
+    <linearGradient
+       id="linearGradient3639"
+       spreadMethod="pad"
+       gradientTransform="matrix(105.59995,0,0,105.59995,109.05099,507.5015)"
+       gradientUnits="userSpaceOnUse"
+       y2="0"
+       x2="1"
+       y1="0"
+       x1="0">
+      <stop
+         id="stop3641"
+         offset="0"
+         style="stop-opacity:1;stop-color:#e43526" />
+      <stop
+         id="stop3643"
+         offset="1"
+         style="stop-opacity:1;stop-color:#1d4893" />
+    </linearGradient>
+    <clipPath
+       id="clipPath3651"
+       clipPathUnits="userSpaceOnUse">
+      <path
+         id="path3653"
+         d="m 129.925,504.803 5.388,0 0,5.387 -5.388,0 0,-5.387 z"
+         inkscape:connector-curvature="0" />
+    </clipPath>
+    <clipPath
+       id="clipPath3661"
+       clipPathUnits="userSpaceOnUse">
+      <path
+         id="path3663"
+         d="m 129.92498,504.80318 5.38804,0 0,5.38681 -5.38804,0 0,-5.38681 z"
+         inkscape:connector-curvature="0" />
+    </clipPath>
+    <linearGradient
+       id="linearGradient3665"
+       spreadMethod="pad"
+       gradientTransform="matrix(105.60021,0,0,105.60021,109.05099,507.5015)"
+       gradientUnits="userSpaceOnUse"
+       y2="0"
+       x2="1"
+       y1="0"
+       x1="0">
+      <stop
+         id="stop3667"
+         offset="0"
+         style="stop-opacity:1;stop-color:#e43526" />
+      <stop
+         id="stop3669"
+         offset="1"
+         style="stop-opacity:1;stop-color:#1d4893" />
+    </linearGradient>
+    <clipPath
+       id="clipPath3677"
+       clipPathUnits="userSpaceOnUse">
+      <path
+         id="path3679"
+         d="m 149.074,504.803 5.388,0 0,5.387 -5.388,0 0,-5.387 z"
+         inkscape:connector-curvature="0" />
+    </clipPath>
+    <clipPath
+       id="clipPath3687"
+       clipPathUnits="userSpaceOnUse">
+      <path
+         id="path3689"
+         d="m 149.07453,504.80319 5.38803,0 0,5.38679 -5.38803,0 0,-5.38679 z"
+         inkscape:connector-curvature="0" />
+    </clipPath>
+    <clipPath
+       id="clipPath3703"
+       clipPathUnits="userSpaceOnUse">
+      <path
+         id="path3705"
+         d="m 168.224,504.803 5.386,0 0,5.387 -5.386,0 0,-5.387 z"
+         inkscape:connector-curvature="0" />
+    </clipPath>
+    <clipPath
+       id="clipPath3713"
+       clipPathUnits="userSpaceOnUse">
+      <path
+         id="path3715"
+         d="m 168.22413,504.80319 5.3856,0 0,5.38679 -5.3856,0 0,-5.38679 z"
+         inkscape:connector-curvature="0" />
+    </clipPath>
+    <clipPath
+       id="clipPath3729"
+       clipPathUnits="userSpaceOnUse">
+      <path
+         id="path3731"
+         d="m 187.37,504.803 5.389,0 0,5.387 -5.389,0 0,-5.387 z"
+         inkscape:connector-curvature="0" />
+    </clipPath>
+    <clipPath
+       id="clipPath3739"
+       clipPathUnits="userSpaceOnUse">
+      <path
+         id="path3741"
+         d="m 187.37012,504.80318 5.38931,0 0,5.38681 -5.38931,0 0,-5.38681 z"
+         inkscape:connector-curvature="0" />
+    </clipPath>
+    <clipPath
+       id="clipPath3755"
+       clipPathUnits="userSpaceOnUse">
+      <path
+         id="path3757"
+         d="m 206.521,504.803 5.387,0 0,5.387 -5.387,0 0,-5.387 z"
+         inkscape:connector-curvature="0" />
+    </clipPath>
+    <clipPath
+       id="clipPath3765"
+       clipPathUnits="userSpaceOnUse">
+      <path
+         id="path3767"
+         d="m 206.52101,504.80319 5.38676,0 0,5.38679 -5.38676,0 0,-5.38679 z"
+         inkscape:connector-curvature="0" />
+    </clipPath>
+    <clipPath
+       id="clipPath3781"
+       clipPathUnits="userSpaceOnUse">
+      <path
+         id="path3783"
+         d="m 110.777,488.243 5.388,0 0,5.386 -5.388,0 0,-5.386 z"
+         inkscape:connector-curvature="0" />
+    </clipPath>
+    <clipPath
+       id="clipPath3791"
+       clipPathUnits="userSpaceOnUse">
+      <path
+         id="path3793"
+         d="m 110.77658,488.24318 5.38799,0 0,5.3856 -5.38799,0 0,-5.3856 z"
+         inkscape:connector-curvature="0" />
+    </clipPath>
+    <linearGradient
+       id="linearGradient3795"
+       spreadMethod="pad"
+       gradientTransform="matrix(105.59995,0,0,105.59995,109.05099,490.9265)"
+       gradientUnits="userSpaceOnUse"
+       y2="0"
+       x2="1"
+       y1="0"
+       x1="0">
+      <stop
+         id="stop3797"
+         offset="0"
+         style="stop-opacity:1;stop-color:#e43526" />
+      <stop
+         id="stop3799"
+         offset="1"
+         style="stop-opacity:1;stop-color:#1d4893" />
+    </linearGradient>
+    <clipPath
+       id="clipPath3807"
+       clipPathUnits="userSpaceOnUse">
+      <path
+         id="path3809"
+         d="m 129.925,488.245 5.388,0 0,5.386 -5.388,0 0,-5.386 z"
+         inkscape:connector-curvature="0" />
+    </clipPath>
+    <clipPath
+       id="clipPath3817"
+       clipPathUnits="userSpaceOnUse">
+      <path
+         id="path3819"
+         d="m 129.92498,488.24438 5.38804,0 0,5.3856 -5.38804,0 0,-5.3856 z"
+         inkscape:connector-curvature="0" />
+    </clipPath>
+    <linearGradient
+       id="linearGradient3821"
+       spreadMethod="pad"
+       gradientTransform="matrix(105.60021,0,0,105.60021,109.05099,490.9265)"
+       gradientUnits="userSpaceOnUse"
+       y2="0"
+       x2="1"
+       y1="0"
+       x1="0">
+      <stop
+         id="stop3823"
+         offset="0"
+         style="stop-opacity:1;stop-color:#e43526" />
+      <stop
+         id="stop3825"
+         offset="1"
+         style="stop-opacity:1;stop-color:#1d4893" />
+    </linearGradient>
+    <clipPath
+       id="clipPath3833"
+       clipPathUnits="userSpaceOnUse">
+      <path
+         id="path3835"
+         d="m 149.074,488.245 5.388,0 0,5.386 -5.388,0 0,-5.386 z"
+         inkscape:connector-curvature="0" />
+    </clipPath>
+    <clipPath
+       id="clipPath3843"
+       clipPathUnits="userSpaceOnUse">
+      <path
+         id="path3845"
+         d="m 149.07453,488.24438 5.38803,0 0,5.38559 -5.38803,0 0,-5.38559 z"
+         inkscape:connector-curvature="0" />
+    </clipPath>
+    <clipPath
+       id="clipPath3859"
+       clipPathUnits="userSpaceOnUse">
+      <path
+         id="path3861"
+         d="m 168.224,488.245 5.386,0 0,5.386 -5.386,0 0,-5.386 z"
+         inkscape:connector-curvature="0" />
+    </clipPath>
+    <clipPath
+       id="clipPath3869"
+       clipPathUnits="userSpaceOnUse">
+      <path
+         id="path3871"
+         d="m 168.22413,488.24438 5.3856,0 0,5.38559 -5.3856,0 0,-5.38559 z"
+         inkscape:connector-curvature="0" />
+    </clipPath>
+    <clipPath
+       id="clipPath3885"
+       clipPathUnits="userSpaceOnUse">
+      <path
+         id="path3887"
+         d="m 187.37,488.245 5.389,0 0,5.386 -5.389,0 0,-5.386 z"
+         inkscape:connector-curvature="0" />
+    </clipPath>
+    <clipPath
+       id="clipPath3895"
+       clipPathUnits="userSpaceOnUse">
+      <path
+         id="path3897"
+         d="m 187.37012,488.24438 5.38931,0 0,5.3856 -5.38931,0 0,-5.3856 z"
+         inkscape:connector-curvature="0" />
+    </clipPath>
+    <clipPath
+       id="clipPath3911"
+       clipPathUnits="userSpaceOnUse">
+      <path
+         id="path3913"
+         d="m 206.521,488.245 5.387,0 0,5.386 -5.387,0 0,-5.386 z"
+         inkscape:connector-curvature="0" />
+    </clipPath>
+    <clipPath
+       id="clipPath3921"
+       clipPathUnits="userSpaceOnUse">
+      <path
+         id="path3923"
+         d="m 206.52101,488.24438 5.38676,0 0,5.38559 -5.38676,0 0,-5.38559 z"
+         inkscape:connector-curvature="0" />
+    </clipPath>
+    <clipPath
+       id="clipPath3937"
+       clipPathUnits="userSpaceOnUse">
+      <path
+         id="path3939"
+         d="m 110.777,471.685 5.388,0 0,5.387 -5.388,0 0,-5.387 z"
+         inkscape:connector-curvature="0" />
+    </clipPath>
+    <clipPath
+       id="clipPath3947"
+       clipPathUnits="userSpaceOnUse">
+      <path
+         id="path3949"
+         d="m 110.77658,471.68438 5.38799,0 0,5.3868 -5.38799,0 0,-5.3868 z"
+         inkscape:connector-curvature="0" />
+    </clipPath>
+    <linearGradient
+       id="linearGradient3951"
+       spreadMethod="pad"
+       gradientTransform="matrix(105.59995,0,0,105.59995,109.05099,474.5015)"
+       gradientUnits="userSpaceOnUse"
+       y2="0"
+       x2="1"
+       y1="0"
+       x1="0">
+      <stop
+         id="stop3953"
+         offset="0"
+         style="stop-opacity:1;stop-color:#e43526" />
+      <stop
+         id="stop3955"
+         offset="1"
+         style="stop-opacity:1;stop-color:#1d4893" />
+    </linearGradient>
+    <clipPath
+       id="clipPath3963"
+       clipPathUnits="userSpaceOnUse">
+      <path
+         id="path3965"
+         d="m 129.925,471.685 5.388,0 0,5.387 -5.388,0 0,-5.387 z"
+         inkscape:connector-curvature="0" />
+    </clipPath>
+    <clipPath
+       id="clipPath3973"
+       clipPathUnits="userSpaceOnUse">
+      <path
+         id="path3975"
+         d="m 129.92498,471.68437 5.38804,0 0,5.38681 -5.38804,0 0,-5.38681 z"
+         inkscape:connector-curvature="0" />
+    </clipPath>
+    <linearGradient
+       id="linearGradient3977"
+       spreadMethod="pad"
+       gradientTransform="matrix(105.60021,0,0,105.60021,109.05099,474.5015)"
+       gradientUnits="userSpaceOnUse"
+       y2="0"
+       x2="1"
+       y1="0"
+       x1="0">
+      <stop
+         id="stop3979"
+         offset="0"
+         style="stop-opacity:1;stop-color:#e43526" />
+      <stop
+         id="stop3981"
+         offset="1"
+         style="stop-opacity:1;stop-color:#1d4893" />
+    </linearGradient>
+    <clipPath
+       id="clipPath3989"
+       clipPathUnits="userSpaceOnUse">
+      <path
+         id="path3991"
+         d="m 149.074,471.685 5.388,0 0,5.387 -5.388,0 0,-5.387 z"
+         inkscape:connector-curvature="0" />
+    </clipPath>
+    <clipPath
+       id="clipPath3999"
+       clipPathUnits="userSpaceOnUse">
+      <path
+         id="path4001"
+         d="m 149.07453,471.68438 5.38803,0 0,5.3868 -5.38803,0 0,-5.3868 z"
+         inkscape:connector-curvature="0" />
+    </clipPath>
+    <clipPath
+       id="clipPath4015"
+       clipPathUnits="userSpaceOnUse">
+      <path
+         id="path4017"
+         d="m 168.224,471.685 5.386,0 0,5.387 -5.386,0 0,-5.387 z"
+         inkscape:connector-curvature="0" />
+    </clipPath>
+    <clipPath
+       id="clipPath4025"
+       clipPathUnits="userSpaceOnUse">
+      <path
+         id="path4027"
+         d="m 168.22413,471.68438 5.3856,0 0,5.3868 -5.3856,0 0,-5.3868 z"
+         inkscape:connector-curvature="0" />
+    </clipPath>
+    <clipPath
+       id="clipPath4041"
+       clipPathUnits="userSpaceOnUse">
+      <path
+         id="path4043"
+         d="m 187.37,471.685 5.389,0 0,5.387 -5.389,0 0,-5.387 z"
+         inkscape:connector-curvature="0" />
+    </clipPath>
+    <clipPath
+       id="clipPath4051"
+       clipPathUnits="userSpaceOnUse">
+      <path
+         id="path4053"
+         d="m 187.37012,471.68437 5.38931,0 0,5.38681 -5.38931,0 0,-5.38681 z"
+         inkscape:connector-curvature="0" />
+    </clipPath>
+    <clipPath
+       id="clipPath4067"
+       clipPathUnits="userSpaceOnUse">
+      <path
+         id="path4069"
+         d="m 206.521,471.685 5.387,0 0,5.387 -5.387,0 0,-5.387 z"
+         inkscape:connector-curvature="0" />
+    </clipPath>
+    <clipPath
+       id="clipPath4077"
+       clipPathUnits="userSpaceOnUse">
+      <path
+         id="path4079"
+         d="m 206.52101,471.68438 5.38676,0 0,5.3868 -5.38676,0 0,-5.3868 z"
+         inkscape:connector-curvature="0" />
+    </clipPath>
+    <clipPath
+       id="clipPath4093"
+       clipPathUnits="userSpaceOnUse">
+      <path
+         id="path4095"
+         d="m 110.777,455.125 5.388,0 0,5.387 -5.388,0 0,-5.387 z"
+         inkscape:connector-curvature="0" />
+    </clipPath>
+    <clipPath
+       id="clipPath4103"
+       clipPathUnits="userSpaceOnUse">
+      <path
+         id="path4105"
+         d="m 110.77658,455.12559 5.38799,0 0,5.38679 -5.38799,0 0,-5.38679 z"
+         inkscape:connector-curvature="0" />
+    </clipPath>
+    <linearGradient
+       id="linearGradient4107"
+       spreadMethod="pad"
+       gradientTransform="matrix(105.59995,0,0,105.59995,109.05099,457.8515)"
+       gradientUnits="userSpaceOnUse"
+       y2="0"
+       x2="1"
+       y1="0"
+       x1="0">
+      <stop
+         id="stop4109"
+         offset="0"
+         style="stop-opacity:1;stop-color:#e43526" />
+      <stop
+         id="stop4111"
+         offset="1"
+         style="stop-opacity:1;stop-color:#1d4893" />
+    </linearGradient>
+    <clipPath
+       id="clipPath4119"
+       clipPathUnits="userSpaceOnUse">
+      <path
+         id="path4121"
+         d="m 129.925,455.125 5.388,0 0,5.387 -5.388,0 0,-5.387 z"
+         inkscape:connector-curvature="0" />
+    </clipPath>
+    <clipPath
+       id="clipPath4129"
+       clipPathUnits="userSpaceOnUse">
+      <path
+         id="path4131"
+         d="m 129.92498,455.12558 5.38804,0 0,5.3868 -5.38804,0 0,-5.3868 z"
+         inkscape:connector-curvature="0" />
+    </clipPath>
+    <linearGradient
+       id="linearGradient4133"
+       spreadMethod="pad"
+       gradientTransform="matrix(105.60021,0,0,105.60021,109.05099,457.8515)"
+       gradientUnits="userSpaceOnUse"
+       y2="0"
+       x2="1"
+       y1="0"
+       x1="0">
+      <stop
+         id="stop4135"
+         offset="0"
+         style="stop-opacity:1;stop-color:#e43526" />
+      <stop
+         id="stop4137"
+         offset="1"
+         style="stop-opacity:1;stop-color:#1d4893" />
+    </linearGradient>
+    <clipPath
+       id="clipPath4145"
+       clipPathUnits="userSpaceOnUse">
+      <path
+         id="path4147"
+         d="m 149.074,455.125 5.388,0 0,5.387 -5.388,0 0,-5.387 z"
+         inkscape:connector-curvature="0" />
+    </clipPath>
+    <clipPath
+       id="clipPath4155"
+       clipPathUnits="userSpaceOnUse">
+      <path
+         id="path4157"
+         d="m 149.07453,455.12559 5.38803,0 0,5.38679 -5.38803,0 0,-5.38679 z"
+         inkscape:connector-curvature="0" />
+    </clipPath>
+    <clipPath
+       id="clipPath4171"
+       clipPathUnits="userSpaceOnUse">
+      <path
+         id="path4173"
+         d="m 168.224,455.125 5.386,0 0,5.387 -5.386,0 0,-5.387 z"
+         inkscape:connector-curvature="0" />
+    </clipPath>
+    <clipPath
+       id="clipPath4181"
+       clipPathUnits="userSpaceOnUse">
+      <path
+         id="path4183"
+         d="m 168.22413,455.12559 5.3856,0 0,5.38679 -5.3856,0 0,-5.38679 z"
+         inkscape:connector-curvature="0" />
+    </clipPath>
+    <clipPath
+       id="clipPath4197"
+       clipPathUnits="userSpaceOnUse">
+      <path
+         id="path4199"
+         d="m 187.37,455.125 5.389,0 0,5.387 -5.389,0 0,-5.387 z"
+         inkscape:connector-curvature="0" />
+    </clipPath>
+    <clipPath
+       id="clipPath4207"
+       clipPathUnits="userSpaceOnUse">
+      <path
+         id="path4209"
+         d="m 187.37012,455.12558 5.38931,0 0,5.3868 -5.38931,0 0,-5.3868 z"
+         inkscape:connector-curvature="0" />
+    </clipPath>
+    <clipPath
+       id="clipPath4223"
+       clipPathUnits="userSpaceOnUse">
+      <path
+         id="path4225"
+         d="m 206.521,455.125 5.387,0 0,5.387 -5.387,0 0,-5.387 z"
+         inkscape:connector-curvature="0" />
+    </clipPath>
+    <clipPath
+       id="clipPath4233"
+       clipPathUnits="userSpaceOnUse">
+      <path
+         id="path4235"
+         d="m 206.52101,455.12559 5.38676,0 0,5.38679 -5.38676,0 0,-5.38679 z"
+         inkscape:connector-curvature="0" />
+    </clipPath>
+    <clipPath
+       id="clipPath4249"
+       clipPathUnits="userSpaceOnUse">
+      <path
+         id="path4251"
+         d="m 110.777,438.566 5.388,0 0,5.388 -5.388,0 0,-5.388 z"
+         inkscape:connector-curvature="0" />
+    </clipPath>
+    <clipPath
+       id="clipPath4259"
+       clipPathUnits="userSpaceOnUse">
+      <path
+         id="path4261"
+         d="m 110.77658,438.56677 5.38799,0 0,5.38801 -5.38799,0 0,-5.38801 z"
+         inkscape:connector-curvature="0" />
+    </clipPath>
+    <linearGradient
+       id="linearGradient4263"
+       spreadMethod="pad"
+       gradientTransform="matrix(105.59995,0,0,105.59995,109.05099,441.2765)"
+       gradientUnits="userSpaceOnUse"
+       y2="0"
+       x2="1"
+       y1="0"
+       x1="0">
+      <stop
+         id="stop4265"
+         offset="0"
+         style="stop-opacity:1;stop-color:#e43526" />
+      <stop
+         id="stop4267"
+         offset="1"
+         style="stop-opacity:1;stop-color:#1d4893" />
+    </linearGradient>
+    <clipPath
+       id="clipPath4275"
+       clipPathUnits="userSpaceOnUse">
+      <path
+         id="path4277"
+         d="m 129.925,438.568 5.388,0 0,5.387 -5.388,0 0,-5.387 z"
+         inkscape:connector-curvature="0" />
+    </clipPath>
+    <clipPath
+       id="clipPath4285"
+       clipPathUnits="userSpaceOnUse">
+      <path
+         id="path4287"
+         d="m 129.92498,438.56798 5.38804,0 0,5.388 -5.38804,0 0,-5.388 z"
+         inkscape:connector-curvature="0" />
+    </clipPath>
+    <linearGradient
+       id="linearGradient4289"
+       spreadMethod="pad"
+       gradientTransform="matrix(105.60021,0,0,105.60021,109.05099,441.2765)"
+       gradientUnits="userSpaceOnUse"
+       y2="0"
+       x2="1"
+       y1="0"
+       x1="0">
+      <stop
+         id="stop4291"
+         offset="0"
+         style="stop-opacity:1;stop-color:#e43526" />
+      <stop
+         id="stop4293"
+         offset="1"
+         style="stop-opacity:1;stop-color:#1d4893" />
+    </linearGradient>
+    <clipPath
+       id="clipPath4301"
+       clipPathUnits="userSpaceOnUse">
+      <path
+         id="path4303"
+         d="m 149.074,438.568 5.388,0 0,5.387 -5.388,0 0,-5.387 z"
+         inkscape:connector-curvature="0" />
+    </clipPath>
+    <clipPath
+       id="clipPath4311"
+       clipPathUnits="userSpaceOnUse">
+      <path
+         id="path4313"
+         d="m 149.07453,438.56798 5.38803,0 0,5.388 -5.38803,0 0,-5.388 z"
+         inkscape:connector-curvature="0" />
+    </clipPath>
+    <clipPath
+       id="clipPath4327"
+       clipPathUnits="userSpaceOnUse">
+      <path
+         id="path4329"
+         d="m 168.224,438.568 5.386,0 0,5.387 -5.386,0 0,-5.387 z"
+         inkscape:connector-curvature="0" />
+    </clipPath>
+    <clipPath
+       id="clipPath4337"
+       clipPathUnits="userSpaceOnUse">
+      <path
+         id="path4339"
+         d="m 168.22413,438.56798 5.3856,0 0,5.388 -5.3856,0 0,-5.388 z"
+         inkscape:connector-curvature="0" />
+    </clipPath>
+    <clipPath
+       id="clipPath4353"
+       clipPathUnits="userSpaceOnUse">
+      <path
+         id="path4355"
+         d="m 187.37,438.568 5.389,0 0,5.387 -5.389,0 0,-5.387 z"
+         inkscape:connector-curvature="0" />
+    </clipPath>
+    <clipPath
+       id="clipPath4363"
+       clipPathUnits="userSpaceOnUse">
+      <path
+         id="path4365"
+         d="m 187.37012,438.56798 5.38931,0 0,5.388 -5.38931,0 0,-5.388 z"
+         inkscape:connector-curvature="0" />
+    </clipPath>
+    <clipPath
+       id="clipPath4379"
+       clipPathUnits="userSpaceOnUse">
+      <path
+         id="path4381"
+         d="m 206.521,438.568 5.387,0 0,5.387 -5.387,0 0,-5.387 z"
+         inkscape:connector-curvature="0" />
+    </clipPath>
+    <clipPath
+       id="clipPath4389"
+       clipPathUnits="userSpaceOnUse">
+      <path
+         id="path4391"
+         d="m 206.52101,438.56798 5.38676,0 0,5.388 -5.38676,0 0,-5.388 z"
+         inkscape:connector-curvature="0" />
+    </clipPath>
+    <clipPath
+       id="clipPath4405"
+       clipPathUnits="userSpaceOnUse">
+      <path
+         id="path4407"
+         d="m 110.777,422.008 5.388,0 0,5.386 -5.388,0 0,-5.386 z"
+         inkscape:connector-curvature="0" />
+    </clipPath>
+    <clipPath
+       id="clipPath4415"
+       clipPathUnits="userSpaceOnUse">
+      <path
+         id="path4417"
+         d="m 110.77658,422.00797 5.38799,0 0,5.3868 -5.38799,0 0,-5.3868 z"
+         inkscape:connector-curvature="0" />
+    </clipPath>
+    <linearGradient
+       id="linearGradient4419"
+       spreadMethod="pad"
+       gradientTransform="matrix(105.59995,0,0,105.59995,109.05099,424.7015)"
+       gradientUnits="userSpaceOnUse"
+       y2="0"
+       x2="1"
+       y1="0"
+       x1="0">
+      <stop
+         id="stop4421"
+         offset="0"
+         style="stop-opacity:1;stop-color:#e43526" />
+      <stop
+         id="stop4423"
+         offset="1"
+         style="stop-opacity:1;stop-color:#1d4893" />
+    </linearGradient>
+    <clipPath
+       id="clipPath4431"
+       clipPathUnits="userSpaceOnUse">
+      <path
+         id="path4433"
+         d="m 129.925,422.009 5.388,0 0,5.387 -5.388,0 0,-5.387 z"
+         inkscape:connector-curvature="0" />
+    </clipPath>
+    <clipPath
+       id="clipPath4441"
+       clipPathUnits="userSpaceOnUse">
+      <path
+         id="path4443"
+         d="m 129.92498,422.00918 5.38804,0 0,5.3868 -5.38804,0 0,-5.3868 z"
+         inkscape:connector-curvature="0" />
+    </clipPath>
+    <linearGradient
+       id="linearGradient4445"
+       spreadMethod="pad"
+       gradientTransform="matrix(105.60021,0,0,105.60021,109.05099,424.7015)"
+       gradientUnits="userSpaceOnUse"
+       y2="0"
+       x2="1"
+       y1="0"
+       x1="0">
+      <stop
+         id="stop4447"
+         offset="0"
+         style="stop-opacity:1;stop-color:#e43526" />
+      <stop
+         id="stop4449"
+         offset="1"
+         style="stop-opacity:1;stop-color:#1d4893" />
+    </linearGradient>
+    <clipPath
+       id="clipPath4457"
+       clipPathUnits="userSpaceOnUse">
+      <path
+         id="path4459"
+         d="m 149.074,422.009 5.388,0 0,5.387 -5.388,0 0,-5.387 z"
+         inkscape:connector-curvature="0" />
+    </clipPath>
+    <clipPath
+       id="clipPath4467"
+       clipPathUnits="userSpaceOnUse">
+      <path
+         id="path4469"
+         d="m 149.07453,422.00918 5.38803,0 0,5.3868 -5.38803,0 0,-5.3868 z"
+         inkscape:connector-curvature="0" />
+    </clipPath>
+    <clipPath
+       id="clipPath4483"
+       clipPathUnits="userSpaceOnUse">
+      <path
+         id="path4485"
+         d="m 168.224,422.009 5.386,0 0,5.387 -5.386,0 0,-5.387 z"
+         inkscape:connector-curvature="0" />
+    </clipPath>
+    <clipPath
+       id="clipPath4493"
+       clipPathUnits="userSpaceOnUse">
+      <path
+         id="path4495"
+         d="m 168.22413,422.00918 5.3856,0 0,5.3868 -5.3856,0 0,-5.3868 z"
+         inkscape:connector-curvature="0" />
+    </clipPath>
+    <clipPath
+       id="clipPath4509"
+       clipPathUnits="userSpaceOnUse">
+      <path
+         id="path4511"
+         d="m 187.37,422.009 5.389,0 0,5.387 -5.389,0 0,-5.387 z"
+         inkscape:connector-curvature="0" />
+    </clipPath>
+    <clipPath
+       id="clipPath4519"
+       clipPathUnits="userSpaceOnUse">
+      <path
+         id="path4521"
+         d="m 187.37012,422.00918 5.38931,0 0,5.3868 -5.38931,0 0,-5.3868 z"
+         inkscape:connector-curvature="0" />
+    </clipPath>
+    <clipPath
+       id="clipPath4535"
+       clipPathUnits="userSpaceOnUse">
+      <path
+         id="path4537"
+         d="m 206.521,422.009 5.387,0 0,5.387 -5.387,0 0,-5.387 z"
+         inkscape:connector-curvature="0" />
+    </clipPath>
+    <clipPath
+       id="clipPath4545"
+       clipPathUnits="userSpaceOnUse">
+      <path
+         id="path4547"
+         d="m 206.52101,422.00918 5.38676,0 0,5.3868 -5.38676,0 0,-5.3868 z"
+         inkscape:connector-curvature="0" />
+    </clipPath>
+    <clipPath
+       id="clipPath4561"
+       clipPathUnits="userSpaceOnUse">
+      <path
+         id="path4563"
+         d="m 110.777,405.449 5.388,0 0,5.387 -5.388,0 0,-5.387 z"
+         inkscape:connector-curvature="0" />
+    </clipPath>
+    <clipPath
+       id="clipPath4571"
+       clipPathUnits="userSpaceOnUse">
+      <path
+         id="path4573"
+         d="m 110.77658,405.44918 5.38799,0 0,5.38679 -5.38799,0 0,-5.38679 z"
+         inkscape:connector-curvature="0" />
+    </clipPath>
+    <linearGradient
+       id="linearGradient4575"
+       spreadMethod="pad"
+       gradientTransform="matrix(105.59995,0,0,105.59995,109.05099,408.1265)"
+       gradientUnits="userSpaceOnUse"
+       y2="0"
+       x2="1"
+       y1="0"
+       x1="0">
+      <stop
+         id="stop4577"
+         offset="0"
+         style="stop-opacity:1;stop-color:#e43526" />
+      <stop
+         id="stop4579"
+         offset="1"
+         style="stop-opacity:1;stop-color:#1d4893" />
+    </linearGradient>
+    <clipPath
+       id="clipPath4587"
+       clipPathUnits="userSpaceOnUse">
+      <path
+         id="path4589"
+         d="m 129.925,405.45 5.388,0 0,5.387 -5.388,0 0,-5.387 z"
+         inkscape:connector-curvature="0" />
+    </clipPath>
+    <clipPath
+       id="clipPath4597"
+       clipPathUnits="userSpaceOnUse">
+      <path
+         id="path4599"
+         d="m 129.92498,405.45038 5.38804,0 0,5.3868 -5.38804,0 0,-5.3868 z"
+         inkscape:connector-curvature="0" />
+    </clipPath>
+    <linearGradient
+       id="linearGradient4601"
+       spreadMethod="pad"
+       gradientTransform="matrix(105.60021,0,0,105.60021,109.05099,408.1265)"
+       gradientUnits="userSpaceOnUse"
+       y2="0"
+       x2="1"
+       y1="0"
+       x1="0">
+      <stop
+         id="stop4603"
+         offset="0"
+         style="stop-opacity:1;stop-color:#e43526" />
+      <stop
+         id="stop4605"
+         offset="1"
+         style="stop-opacity:1;stop-color:#1d4893" />
+    </linearGradient>
+    <clipPath
+       id="clipPath4613"
+       clipPathUnits="userSpaceOnUse">
+      <path
+         id="path4615"
+         d="m 149.074,405.45 5.388,0 0,5.387 -5.388,0 0,-5.387 z"
+         inkscape:connector-curvature="0" />
+    </clipPath>
+    <clipPath
+       id="clipPath4623"
+       clipPathUnits="userSpaceOnUse">
+      <path
+         id="path4625"
+         d="m 149.07453,405.45038 5.38803,0 0,5.3868 -5.38803,0 0,-5.3868 z"
+         inkscape:connector-curvature="0" />
+    </clipPath>
+    <clipPath
+       id="clipPath4639"
+       clipPathUnits="userSpaceOnUse">
+      <path
+         id="path4641"
+         d="m 168.224,405.45 5.386,0 0,5.387 -5.386,0 0,-5.387 z"
+         inkscape:connector-curvature="0" />
+    </clipPath>
+    <clipPath
+       id="clipPath4649"
+       clipPathUnits="userSpaceOnUse">
+      <path
+         id="path4651"
+         d="m 168.22413,405.45038 5.3856,0 0,5.3868 -5.3856,0 0,-5.3868 z"
+         inkscape:connector-curvature="0" />
+    </clipPath>
+    <clipPath
+       id="clipPath4665"
+       clipPathUnits="userSpaceOnUse">
+      <path
+         id="path4667"
+         d="m 187.37,405.45 5.389,0 0,5.387 -5.389,0 0,-5.387 z"
+         inkscape:connector-curvature="0" />
+    </clipPath>
+    <clipPath
+       id="clipPath4675"
+       clipPathUnits="userSpaceOnUse">
+      <path
+         id="path4677"
+         d="m 187.37012,405.45038 5.38931,0 0,5.3868 -5.38931,0 0,-5.3868 z"
+         inkscape:connector-curvature="0" />
+    </clipPath>
+    <clipPath
+       id="clipPath4691"
+       clipPathUnits="userSpaceOnUse">
+      <path
+         id="path4693"
+         d="m 206.521,405.45 5.387,0 0,5.387 -5.387,0 0,-5.387 z"
+         inkscape:connector-curvature="0" />
+    </clipPath>
+    <clipPath
+       id="clipPath4701"
+       clipPathUnits="userSpaceOnUse">
+      <path
+         id="path4703"
+         d="m 206.52101,405.45038 5.38676,0 0,5.3868 -5.38676,0 0,-5.3868 z"
+         inkscape:connector-curvature="0" />
+    </clipPath>
+    <clipPath
+       id="clipPath4725"
+       clipPathUnits="userSpaceOnUse">
+      <path
+         id="path4727"
+         d="m 0,0 595.276,0 0,841.89 L 0,841.89 0,0 Z"
+         inkscape:connector-curvature="0" />
+    </clipPath>
+    <clipPath
+       id="clipPath4749"
+       clipPathUnits="userSpaceOnUse">
+      <path
+         id="path4751"
+         d="m 0,0 595.276,0 0,841.89 L 0,841.89 0,0 Z"
+         inkscape:connector-curvature="0" />
+    </clipPath>
+  </defs>
+  <metadata
+     id="metadata7">
+    <rdf:RDF>
+      <cc:Work
+         rdf:about="">
+        <dc:format>image/svg+xml</dc:format>
+        <dc:type
+           rdf:resource="http://purl.org/dc/dcmitype/StillImage" />
+        <dc:title></dc:title>
+      </cc:Work>
+    </rdf:RDF>
+  </metadata>
+  <g
+     id="layer1"
+     transform="translate(0,-698.05951)">
+    <g
+       transform="matrix(1.25,0,0,-1.25,-0.61892714,1049.9719)"
+       id="g3363">
+      <text
+         y="-58.779484"
+         x="27.13563"
+         id="text3609"
+         style="font-variant:normal;font-weight:normal;font-stretch:normal;font-size:11px;font-family:'Times New Roman';writing-mode:lr-tb;fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:none"
+         transform="scale(1,-1)">
+        <tspan
+           x="27.13563 33.251625 39.972633 47.309624 54.646618 61.367626 67.208626 75.15065 82.487648 86.150642 92.871666"
+           y="-58.779484"
+           id="tspan3611"
+           style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-family:'Times New Roman';fill:#ffffff;fill-opacity:1" />
+      </text>
+      <text
+         transform="scale(1,-1)"
+         id="text4430"
+         y="-59.164768"
+         x="18.331789"
+         style="font-style:normal;font-weight:normal;font-size:32px;line-height:125%;font-family:sans-serif;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+         xml:space="preserve"
+         sodipodi:linespacing="125%"><tspan
+           style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-family:'Times New Roman';-inkscape-font-specification:'Times New Roman, '"
+           y="-59.164768"
+           x="18.331789"
+           id="tspan4432" /></text>
+      <g
+         transform="matrix(0.6944652,0,0,-0.70974116,36.318192,115.05719)"
+         id="g4">
+        <ellipse
+           style="fill:#ffffff;fill-opacity:1;stroke:#9d9d9c;stroke-width:0.22284423;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:1.20000005;stroke-dasharray:none;stroke-opacity:0.94117647"
+           id="path6414"
+           cx="27.255468"
+           cy="-221.64671"
+           rx="2.5554101"
+           ry="2.5004094" />
+        <ellipse
+           style="fill:#ffffff;fill-opacity:1;stroke:#9d9d9c;stroke-width:0.12933943;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:1.20000005;stroke-dasharray:none;stroke-opacity:0.94117647"
+           id="path6414-6"
+           cx="21.40052"
+           cy="-209.74109"
+           rx="1.4831672"
+           ry="1.4512447" />
+        <ellipse
+           style="fill:#ffffff;fill-opacity:1;stroke:#9d9d9c;stroke-width:0.1931513;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:1.20000005;stroke-dasharray:none;stroke-opacity:0.94117647"
+           id="path6414-6-1"
+           cx="25.625051"
+           cy="-198.73141"
+           rx="2.2149138"
+           ry="2.1672418" />
+        <ellipse
+           style="fill:#ffffff;fill-opacity:1;stroke:#9d9d9c;stroke-width:0.13364825;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:1.20000005;stroke-dasharray:none;stroke-opacity:0.94117647"
+           id="path6414-6-1-0"
+           cx="31.582178"
+           cy="-190.41309"
+           rx="1.5325775"
+           ry="1.4995915" />
+        <ellipse
+           style="fill:#ffffff;fill-opacity:1;stroke:#9d9d9c;stroke-width:0.12089759;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:1.20000005;stroke-dasharray:none;stroke-opacity:0.94117647"
+           id="path6414-6-1-0-9"
+           cx="20.432335"
+           cy="-185.87999"
+           rx="1.3863626"
+           ry="1.3565236" />
+        <path
+           inkscape:connector-curvature="0"
+           style="fill:#043288"
+           d="m -1.4050314,-182.90779 c -1.74111,2.70621 -3.64479,5.41241 -4.45012,8.55702 -0.21268,0.69273 -0.29681,1.41414 -0.39039,2.12907 -0.0388,0.90731 -0.0709,1.82942 0.18338,2.71361 0.0814,0.70291 0.45843,1.31148 0.7543,1.94225 0.25709,0.54568 0.74482,0.93413 1.1163,1.40027 0.40551,0.51239 1.02273,0.78523 1.54733,1.15888 0.81101,0.60765 1.82713,0.82777 2.75534002,1.20604 l -36.97253962,0 0,-70.75348 -10e-5,10e-4 50.297401,0 c 0.87528,0.84348 1.48684,1.9219 1.881,3.05303 0.3261,0.7991 0.46221,1.65461 0.63992,2.49348 0.0992,0.89066 0.1881,1.78502 0.20417,2.68216 0.0776,1.14223 0.002,2.28723 0.0605,3.42946 -0.0124,1.63334 0.0284,3.26576 0.0256,4.8991 0.0889,1.29021 0.002,2.58412 0.0652,3.87526 -0.0114,1.54363 0.034,3.08633 0.0275,4.62996 -0.018,0.40417 0.14935,0.85089 -0.0539,1.22731 -5.86514,8.25551 -11.7567404,16.49713 -17.3921714,24.90616"
+           id="path4457"
+           sodipodi:nodetypes="ccccccccccccccccccccc" />
+        <path
+           inkscape:connector-curvature="0"
+           style="fill:#e1011c"
+           d="m 36.050419,-234.55282 50.53464,0 0,70.75348 -37.20885,0 c 0.91499,-0.37458 1.91881,-0.59192 2.72131,-1.18847 0.33746,-0.22752 0.68529,-0.43931 1.02274,-0.66776 0.33461,-0.22475 0.57469,-0.54939 0.84504,-0.84072 0.30152,-0.35053 0.65787,-0.67146 0.84124,-1.10339 0.23725,-0.54013 0.57848,-1.04604 0.68245,-1.63426 0.069,-0.34036 0.14463,-0.67979 0.2108,-1.02107 0.23441,-2.24007 -0.30816,-4.49308 -1.22313,-6.53984 -0.9821,-2.15868 -2.29785,-4.14902 -3.61833,-6.12087 -0.10301,-0.14429 -0.20133,-0.29042 -0.29303,-0.44025 -1.53127,-2.3566 -3.14191,-4.66233 -4.72991,-6.98101 -4.15804,-5.99971 -8.38888,-11.95133 -12.62349,-17.89832 -0.13327,-0.17665 -0.0983,-0.40602 -0.10111,-0.61042 0.0539,-0.9554 0.0106,-1.91174 0.0331,-2.86714 0.0491,-1.04603 -0.0226,-2.09393 0.0566,-3.13905 -0.006,-2.7136 0.0624,-5.42628 0.0529,-8.13896 0.10015,-1.62779 -0.0331,-3.26391 0.15974,-4.88708 0.0312,-0.97667 0.27128,-1.92653 0.49341,-2.87453 0.42345,-1.3938 1.05675,-2.77743 2.14378,-3.80034 z"
+           id="path4461" />
+        <g
+           id="g6-7"
+           style="fill:#ffffff;fill-opacity:0.94117647"
+           transform="matrix(1.1322455,0,0,1.062572,-6.9415669,42.607021)"
+           inkscape:export-xdpi="90"
+           inkscape:export-ydpi="90">
+          <path
+             inkscape:connector-curvature="0"
+             d="m 50.276,87.529 0,0 -0.405,-0.002 -0.367,0.002 c -3.375,0 -20.428,-0.362 -25.485,-7.503 -0.461,-0.539 -1.815,-2.783 0.169,-9.069 0.924,-2.927 3.905,-10.654 7.061,-18.837 3.627,-9.402 7.731,-20.042 8.486,-22.901 l 0,-11.335 c -0.088,-0.35 -0.419,-1.547 -0.984,-2.354 -0.327,-0.467 -1.007,-1.438 -0.559,-2.3 0.263,-0.504 0.776,-0.759 1.526,-0.759 l 20.564,0 c 0.75,0 1.263,0.255 1.525,0.759 0.448,0.861 -0.231,1.833 -0.559,2.3 -0.564,0.807 -0.896,2.004 -0.983,2.354 l 0,11.335 c 0.755,2.861 4.862,13.509 8.491,22.918 3.153,8.175 6.132,15.896 7.055,18.82 1.986,6.286 0.632,8.53 0.17,9.069 -5.056,7.141 -22.293,7.503 -25.705,7.503 z m 24.1,-8.697 c -97.801631,67.08797 -48.900816,33.54399 0,0 z"
+             id="path8-9"
+             style="fill:#ffffff;fill-opacity:1"
+             sodipodi:nodetypes="cccccccccccssccccsccccc" />
+        </g>
+        <path
+           style="fill:none;fill-rule:evenodd;stroke:#9d9d9c;stroke-width:0.22550663;stroke-linecap:round;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:0.94117647"
+           d="m -1.2784514,-182.89193 52.0241604,0"
+           id="path6476"
+           inkscape:connector-curvature="0" />
+      </g>
+    </g>
+  </g>
+  <text
+     id="text4531"
+     y="250.63246"
+     x="-42.041382"
+     style="font-style:normal;font-weight:normal;font-size:40px;line-height:125%;font-family:sans-serif;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+     xml:space="preserve"
+     sodipodi:linespacing="125%"><tspan
+       y="250.63246"
+       x="-42.041382"
+       id="tspan4533" /></text>
+</svg>
