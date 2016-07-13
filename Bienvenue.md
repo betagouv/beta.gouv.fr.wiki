@@ -7,7 +7,9 @@ Je pose mes affaires
 
 - Rejoindre l'[organisation `sgmap`](https://github.com/sgmap/).
 
-> Tu pourras même rendre ton appartenance à l'organisation [publique](https://github.com/orgs/sgmap/people) et bénéficier du petit logo sur ton compte GitHub personnel :wink: achievement unlocked!
+- [Rendre publique](https://help.github.com/articles/publicizing-or-hiding-organization-membership/) ton appartenance à l'organisation.
+
+> Pas obligatoire si tu préfères rester anonyme, mais montrer qu'on est nombreux a [du sens](https://emanuelfeld.github.io/blog/2016/04/27/government-github-ecosystem.html) !
 
 - Obtenir une adresse `@beta.gouv.fr`.
 
