@@ -3,7 +3,7 @@ Je pose mes affaires
 
 - [Activer l'authentification double facteur](https://github.com/settings/security) sur GitHub.
 
-> Notre organisation gagne en visibilité, plusieurs de nos dépôts sont déployés automatiquement… Bref, notre aspect DevOps combiné au fait de travailler au sein de l'État nécessite un durcissement des accès à l’organisation SGMAP sur GitHub pour éviter une publication malicieuse sur un service en production.
+> Notre organisation gagne en visibilité, plusieurs de nos dépôts sont déployés automatiquement… Bref, notre aspect DevOps combiné au fait de travailler au sein de l'État nécessite un durcissement des accès pour éviter une publication malicieuse sur un service en production.
 
 - Rejoindre l'[organisation `sgmap`](https://github.com/sgmap/).
 
@@ -29,15 +29,16 @@ Je pose mes affaires
 Je dis bonjour
 --------------
 
+- [Ajoute-toi](https://github.com/sgmap/beta.gouv.fr/blob/gh-pages/CONTRIBUTING.md#ajouter-un-membre) sur la page Équipe  :camera:
 - Présente-toi dans `#general` !  :wave:
-- [Ajoute-toi](https://github.com/sgmap/beta.gouv.fr/blob/gh-pages/CONTRIBUTING.md#ajouter-un-membre) sur la page Équipe  📷
 - Propose une date pour un pot d'arrivée dans `#general` !  :beer:
+
+> **ProTip** Tu vas souvent rencontrer des acronymes administratifs étranges. Pour t'aider, la commande `/trad` est disponible sur Slack ! N'hésite pas à enrichir ce glossaire partagé au fur et à mesure de tes découvertes  :wink:
 
 
 Wouhou, je commence à bosser !
 ------------------------------
 
-- [Référence ta startup](https://github.com/sgmap/beta.gouv.fr/blob/gh-pages/CONTRIBUTING.md#ajouter-une-startup) sur notre site public.
+- [Référence ta startup](https://github.com/sgmap/beta.gouv.fr/blob/gh-pages/CONTRIBUTING.md#ajouter-une-startup) sur `beta.gouv.fr`.
 - Si tu es responsable d'une startup, veille à l'insérer dans le [suivi administratif](https://github.com/sgmap/beta.gouv.fr/wiki/Une-nouvelle-startup)
 - Crée deux channels dans Slack : un du nom de ta Startup pour les sujets qui peuvent intéresser tout l'incubateur, un autre suffixé de `-internals` pour les échanges internes à ton équipe.
-- Tu vas souvent rencontrer des acronymes administratifs étranges. Pour t'aider, la commande `/trad` est disponible sur Slack ! N'hésite pas à enrichir ce glossaire partagé au fur et à mesure de tes découvertes  :wink:
