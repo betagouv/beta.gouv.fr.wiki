@@ -31,6 +31,7 @@ Je dis bonjour
 
 - Présente-toi dans `#general` !  :wave:
 - [Ajoute-toi](https://github.com/sgmap/beta.gouv.fr/blob/gh-pages/CONTRIBUTING.md#ajouter-un-membre) sur la page Équipe  📷
+- Propose une date pour un pot d'arrivée dans `#general` !  :beer:
 
 
 Wouhou, je commence à bosser !
