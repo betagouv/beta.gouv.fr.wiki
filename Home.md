@@ -20,6 +20,7 @@ Pratique
 - Quelle est l’[[identité visuelle | identite visuelle]] de l'Incubateur ?
 - [[Comment parler de l'Incubateur | comment presenter]] ?
 - Comment [[organiser un hackathon]] ?
+- [[Départ | Au revoir]].
 
 
 Meta
