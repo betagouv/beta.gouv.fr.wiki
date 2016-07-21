@@ -15,6 +15,17 @@ Je pose mes affaires
 
 > Demande à **@fpagnoux**, par exemple.
 
+- Configurer la signature de ton mail `@beta.gouv.fr`.
+
+> Suggestion :
+> 
+> _Prénom Nom_ <br/>
+> Équipe _Nom de ta Startup_ <br/>
+> Incubateur de Services Numériques / beta.gouv.fr <br/>
+> Secrétariat Général pour la Modernisation de l'Action Publique <br/>
+> Service du Premier Ministre <br/>
+> 39 quai André Citroën, 75015 Paris
+
 - Se créer un compte sur notre [Slack](https://startups-detat.slack.com).
 
 > Avec une adresse `@beta.gouv.fr`, ça devrait rouler tout seul. Sinon, demande à **@MattiSG**, par exemple.
