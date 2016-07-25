@@ -12,6 +12,7 @@ Atterissage
 - Tu viens de nous rejoindre ? On commence [[ici | Bienvenue]] !
 - Lis donc notre [[charte]]. Ça parle de ce qu'on a le droit de faire plutôt que ce qu'on n'a pas le droit de faire  :)
 - Tu as un contrat directement avec le SGMAP ? Voici quelques conseils pour les [[contractuels SGMAP]].
+- Tu es développeur·se ? Quelques infos sur les [[contraintes de développement | developpement]].
 
 
 Pratique
