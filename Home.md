@@ -29,7 +29,7 @@ Meta
 
 - [[Comité de direction | CODIR]].
 - [[Administration]] des outils de l'Incubateur.
-- [[Standup hebdommadaire]]
+- [[Standup hebdomadaire]]
 
 - - - -
 
