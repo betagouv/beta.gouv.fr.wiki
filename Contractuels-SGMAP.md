@@ -73,6 +73,16 @@ Commandes
 - Choisir dans le catalogue.
 - Passer commande en listant les références et quantités à `secrétaire`.
 
+### Achat de prestations
+
+- passer commande au prestataire en demandant un devis
+- à réception du devis, vérifier sa cohérence avec la demande et avec le support d'achat (marché)
+- soumettre le devis validé au circuit de signature DINSIC (en principe, le prestataire reçoit un bon de commande sous 15 jours après dernière étape)
+- enregistrer le devis dans le tableau de suivi
+- ajouter le devis au format PDF au dossier partagé
+- noter la prochaine date de facturation (effectuer un suivi régulier)
+- à réception des PV de service fait, enregistrer ceux-ci dans les mêmes outils
+- soumettre le PV validé au circuit de signature DINSIC
 
 ### Matériel informatique
 
@@ -83,5 +93,3 @@ Cartes de visite
 ----------------
 
 - Envoyer une demande avec prénom, nom, titre, Incubateur de Services Numériques à `secrétaire`.
-
-
