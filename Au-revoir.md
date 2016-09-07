@@ -2,7 +2,7 @@ Tu nous quittes ? Dommage  :(
 
 Ce qu'il faut faire :
 
-- Mettre en place un répondeur automatique sur ton adresse `@beta.gouv.fr` qui informe de ton départ, et qui indique qui contacter au sujet des produits sur lesquels tu es intervenu·e, et `contact@beta.gouv.fr` pour tout autre sujet.
+- Rediriger ton adresse `@beta.gouv.fr` vers `departs@beta.gouv.fr` pour que les personnes écrivant à cette adresse reçoivent un répondeur les informant de ton départ.
 
 - Rejoindre la team `alumni` sur l'organisation SGMAP de GitHub et quitter toute les autres.
 
