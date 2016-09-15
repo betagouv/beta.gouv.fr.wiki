@@ -62,4 +62,4 @@ Wouhou, je commence à bosser !
 ### Startup existante
 
 - S'imprégner de la description qui en est faite sur [`beta.gouv.fr`](https://beta.gouv.fr/startups)
-- Rejoidnre les deux channels dans Slack : un du nom de la Startup pour les sujets qui peuvent intéresser tout l'incubateur, un autre suffixé de `-internals` pour les échanges internes à l'équipe.
+- Rejoindre les deux channels dans Slack : un du nom de la Startup pour les sujets qui peuvent intéresser tout l'incubateur, un autre suffixé de `-internals` pour les échanges internes à l'équipe.
