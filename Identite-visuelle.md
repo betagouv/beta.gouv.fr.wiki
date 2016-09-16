@@ -49,8 +49,18 @@ Attention, il y en a eu plusieurs versions, la plupart encore trouvables par Goo
 [SVG](images/logo-SGMAP.svg)
 [SVG](images/logo-SGMAP-fond-noir.svg)
 [SVG](images/logo-SGMAP-fond-blanc.svg)
+
+Haute résolution :
+
 [[images/logo-sgmap-hires.jpg]]
+
+Basse résolution :
+
 [[images/logo-sgmap-lowres.jpg]]
+
+Version carrée :
+
+[[images/logo-sgmap-carre.jpg]]
 
 Ce logo peut également être [hotlinké](http://www.modernisation.gouv.fr/sites/default/files/bloc-sgmap-2.jpg), avec l'avantage d'être mis à jour en autonomie par le service communication du SGMAP (exemple : bandeau noir en deuil national) et l'inconvénient de ne pas avoir de stabilité URL garantie à 100%.
 
