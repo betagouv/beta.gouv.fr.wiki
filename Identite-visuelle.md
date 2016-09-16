@@ -37,6 +37,7 @@ Avec titre :
 
 #### Marianne
 
+[[images/marianne.png]]
 [SVG](images/marianne.svg)
 
 Attention, la Marianne appartient au [SIG](http://www.gouvernement.fr/service-d-information-du-gouvernement-sig). Ne pas l'utiliser sans discussion interne.
