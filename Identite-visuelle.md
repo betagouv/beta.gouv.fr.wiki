@@ -16,22 +16,46 @@ Ces images ne sont pas soumises à la licence CC0 appliquée à ce texte.
 
 #### Logo « éprouvette » de l'Incubateur
 
+Sans titre :
+
 [[images/logo-incubateur.png]]
-[SVG](images/logo-incubateur.svg)
+[SVG compressé](images/logo-incubateur.svg) — [SVG éditable](images/logo-incubateur-source.svg)
+
+Avec titre :
+
+[[images/logo-incubateur-avec-titre.png]]
+
+Version carrée :
+
+[[images/logo-incubateur-carre.png]]
 
 
-#### Sites
+#### `beta.gouv.fr`
+
+Pour fond blanc :
 
 [[images/logo-beta.gouv.fr.png]]
+
+Pour fond noir :
+
 [[images/logo-beta.gouv.fr-white.png]]
 
+#### `api.gouv.fr`
+
+Pour fond blanc :
+
 [[images/logo-api.gouv.fr.png]]
+
+Pour fond noir :
+
 [[images/logo-api.gouv.fr-white.png]]
 
 
 #### Marianne
 
-[SVG](images/marianne.svg)
+[[images/marianne.png]]
+
+[SVG compressé](images/marianne.svg)
 
 Attention, la Marianne appartient au [SIG](http://www.gouvernement.fr/service-d-information-du-gouvernement-sig). Ne pas l'utiliser sans discussion interne.
 
@@ -40,11 +64,19 @@ Attention, la Marianne appartient au [SIG](http://www.gouvernement.fr/service-d-
 
 Attention, il y en a eu plusieurs versions, la plupart encore trouvables par Google. Les précédentes sont dépréciées, n'utiliser que celles référencées ici.
 
-[SVG](images/logo-SGMAP.svg)
-[SVG](images/logo-SGMAP-fond-noir.svg)
-[SVG](images/logo-SGMAP-fond-blanc.svg)
+Haute résolution :
+
 [[images/logo-sgmap-hires.jpg]]
+
+[SVG compressé](images/logo-SGMAP.svg) — [SVG (pour fond noir)](images/logo-SGMAP-fond-noir.svg) — [SVG (pour fond blanc)](images/logo-SGMAP-fond-blanc.svg)
+
+Basse résolution :
+
 [[images/logo-sgmap-lowres.jpg]]
+
+Version carrée :
+
+[[images/logo-sgmap-carre.png]]
 
 Ce logo peut également être [hotlinké](http://www.modernisation.gouv.fr/sites/default/files/bloc-sgmap-2.jpg), avec l'avantage d'être mis à jour en autonomie par le service communication du SGMAP (exemple : bandeau noir en deuil national) et l'inconvénient de ne pas avoir de stabilité URL garantie à 100%.
 
