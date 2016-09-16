@@ -34,6 +34,8 @@ Ici, on a le droit…
 - d'avoir un jour sans
 - de prendre sa journée
 
+> D'après [Gov.UK](https://twitter.com/gilest/status/735131901900521472), traduction par [BetaGouv](https://twitter.com/hussardnum/status/735438348215541762).
+
 
 Ligne de conduite sur Slack
 ---------------------------
