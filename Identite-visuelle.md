@@ -25,6 +25,10 @@ Avec titre :
 
 [[images/logo-incubateur-avec-titre.png]]
 
+Version carrée :
+
+[[images/logo-incubateur-carre.png]]
+
 
 #### Sites
 
