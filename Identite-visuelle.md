@@ -42,7 +42,8 @@ Version carrée :
 #### Marianne
 
 [[images/marianne.png]]
-[SVG](images/marianne.svg)
+
+[SVG compressé](images/marianne.svg)
 
 Attention, la Marianne appartient au [SIG](http://www.gouvernement.fr/service-d-information-du-gouvernement-sig). Ne pas l'utiliser sans discussion interne.
 
@@ -51,13 +52,11 @@ Attention, la Marianne appartient au [SIG](http://www.gouvernement.fr/service-d-
 
 Attention, il y en a eu plusieurs versions, la plupart encore trouvables par Google. Les précédentes sont dépréciées, n'utiliser que celles référencées ici.
 
-[SVG](images/logo-SGMAP.svg)
-[SVG](images/logo-SGMAP-fond-noir.svg)
-[SVG](images/logo-SGMAP-fond-blanc.svg)
-
 Haute résolution :
 
 [[images/logo-sgmap-hires.jpg]]
+
+[SVG compressé](images/logo-SGMAP.svg) — [SVG (pour fond noir)](images/logo-SGMAP-fond-noir.svg) — [SVG (pour fond blanc)](images/logo-SGMAP-fond-blanc.svg)
 
 Basse résolution :
 
