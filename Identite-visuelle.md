@@ -19,7 +19,7 @@ Ces images ne sont pas soumises à la licence CC0 appliquée à ce texte.
 Sans titre :
 
 [[images/logo-incubateur.png]]
-[SVG](images/logo-incubateur.svg)
+[SVG compressé](images/logo-incubateur.svg) — [SVG éditable](images/logo-incubateur-source.svg)
 
 Avec titre :
 
