@@ -30,12 +30,24 @@ Version carrée :
 [[images/logo-incubateur-carre.png]]
 
 
-#### Sites
+#### `beta.gouv.fr`
+
+Pour fond blanc :
 
 [[images/logo-beta.gouv.fr.png]]
+
+Pour fond noir :
+
 [[images/logo-beta.gouv.fr-white.png]]
 
+#### `api.gouv.fr`
+
+Pour fond blanc :
+
 [[images/logo-api.gouv.fr.png]]
+
+Pour fond noir :
+
 [[images/logo-api.gouv.fr-white.png]]
 
 
