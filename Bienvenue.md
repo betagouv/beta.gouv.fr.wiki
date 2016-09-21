@@ -36,6 +36,8 @@ Je pose mes affaires
 
 - Faire une demande de badge d'accès à l'open-space.
 
+Demande à un permanent de l'incubateur d'envoyer un mail comme ci-dessous (si tu lui fournis les éléments à compléter c'est plus sympa...)
+
 > Objet: [Demande de badge] Incubateur <br/>
 > À: dinsic-sec.sgmap@modernisation.gouv.fr <br/>
 > Cc: sgmap@beta.gouv.fr <br/>
