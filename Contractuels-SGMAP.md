@@ -68,6 +68,10 @@ Apparition des jours de récupération sur eTemptation dans les 7 jours suivant 
 Commandes
 ---------
 
+### Montants supérieurs à 100K€
+
+Pour les montants supérieurs à 100K€ (achats de prestation en général), présenter une fiche d'engagement au comité d'engagement du SGMAP, préalablement au début des travaux.
+
 ### Fournitures
 
 - Choisir dans le catalogue.
