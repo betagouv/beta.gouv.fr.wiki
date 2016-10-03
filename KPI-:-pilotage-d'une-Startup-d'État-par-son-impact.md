@@ -27,7 +27,7 @@ Pour autant, cette mesure indirecte, n’est que la meilleure manière de mesure
 Pour construire une mesure d’impact nous distinguons deux temps, le temps court et le temps long.
 
 A court terme : 
-* Pendant la rédaction de la fiche produit : répondre collectivement à la question « Qu’est-ce que l’on cherche à améliorer ? Si on pouvait trouver une mesure simple de cet impact ce serait quoi ? »
+* Pendant la rédaction de la fiche produit : répondre collectivement à la question « Qu’est-ce que l’on cherche à améliorer ? QU'est-ce qui ira mieux lorsque l'on sera en production ? Pour qui ? Si on pouvait trouver une mesure simple de cet impact ce serait quoi ? ». Ne pas se poser la question de _comment_ on la mesure. Afficher une ambition et l'insérer dans la fiche produit.
 * Avec le produit beta : sonder, échantillonner, et extrapoler. Fastidieux mais efficace : avec le téléphone ou l’email de ses usagers, on peut en appeler plusieurs centaines pour savoir ce qui s’est passé pour eux ensuite. En multipliant par le nombre total on obtient une idée des vrais résultats !
 * Faire des sondages en ligne (ou IRL) avant et après
 * Inciter les usagers à revenir quand ils ont « gagné ». Il faut alors prévoir un bénéfice pour eux ... Exemple : dans Boomerang, si l'on décroche un job, le conseiller est averti.
