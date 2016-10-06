@@ -25,12 +25,23 @@ Pratique
 - [[Départ | Au revoir]].
 
 
+Rituels
+-------
+
+Nous nous retrouvons :
+
+- Tous les mercredis de 12h à 12h30 à Mirabeau pour le [[standup hebdomadaire]].
+- Un mercredi sur deux de 15h à 16h30 à Mirabeau pour le [[séminaire]].
+
+Nous avons également ces opportunités régulières de lien avec le reste de l'administration :
+
+- Tous les mercredis de 9h30 à 12h avec la DINSIC pour le [[CODIR]].
+
+
 Meta
 ----
 
-- [[Comité de direction | CODIR]].
 - [[Administration]] des outils de l'Incubateur.
-- [[Standup hebdomadaire]]
 
 - - - -
 
