@@ -36,6 +36,7 @@ Nous nous retrouvons :
 Nous avons également ces opportunités régulières de lien avec le reste de l'administration :
 
 - Tous les mercredis de 9h30 à 12h avec la DINSIC pour le [[CODIR]].
+- Tous les troisièmes mercredis du mois avec les DSI des ministères au [[CSIC-T]].
 
 
 Meta
