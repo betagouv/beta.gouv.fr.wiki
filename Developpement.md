@@ -9,7 +9,7 @@ Par uniformité avec les bibliothèques standard fournies par les langages de pr
 
 > Exemples : `getCurrentYear()`, `var total = sum(1, 2)`.
 
-En application des principes du DDD et des bonnes pratiques de programmation, les éléments du domaine métier conservent leur nom intact, y compris dans le code, et sans traduction s’ils sont en français.
+En application des principes du [<abbr title="Domain-Driven Design">DDD</abbr>](http://blog.infosaurus.fr/post/2009/10/13/DDD-Vite-Fait,-les-fondamentaux-de-DDD) et des bonnes pratiques de programmation, les éléments du domaine métier conservent leur nom intact, y compris dans le code, et sans traduction s’ils sont en français.
 
 > Exemples : `getRevenuFiscal()`, `var total = sum(chefDeFamille, conjoint)`.
 
