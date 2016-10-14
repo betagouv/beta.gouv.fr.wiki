@@ -1,6 +1,21 @@
 Contraintes du développement logiciel
 =====================================
 
+## Langue
+
+### Backlog
+
+Par souci de lisibilité pour les partenaires, notamment administratifs, la langue utilisée pour la description et le suivi de fonctionnalités est le français.
+
+### Discussions
+
+En revanche, pour éviter le coût du changement de contexte, les discussions techniques, notamment par le biais de commentaires ou d'échanges par des logiciels spécialisés, peuvent se faire en anglais, la langue la plus utilisée dans le cadre du développement logiciel.
+
+### Documentation
+
+Attention à ne pas rédiger un `README` _intégralement_ en anglais. Un simple résumé en français _([exemple](https://github.com/sgmap/paie-api#readme))_ vous permettra de [respecter la loi](https://www.legifrance.gouv.fr/affichTexte.do?cidTexte=LEGITEXT000005616341&dateTexte=vig#LEGIARTI000006421216).
+
+
 ## Infrastructure / langages
 
 Fais ce que tu veux. Mais prévois que tu ne seras probablement pas le seul à intervenir sur ton produit… s'il marche  :wink:
