@@ -5,9 +5,13 @@ Contraintes du développement logiciel
 
 ### Code
 
-Par uniformité avec les bibliothèques standard fournies par les langages de programmation, les objets (méthode, fonctions, variables…) manipulés dans le code seront nommés en anglais. _Exemples : `getCurrentYear()`, `var total = sum(1, 2)`_.
+Par uniformité avec les bibliothèques standard fournies par les langages de programmation, les objets (méthode, fonctions, variables…) manipulés dans le code seront nommés en anglais.
 
-En application des principes du DDD et des bonnes pratiques de programmation, les éléments du domaine métier conservent leur nom intact, y compris dans le code, et sans traduction s’ils sont en français. _Exemples : `getRevenuFiscal()`, `var total = sum(chefDeFamille, conjoint)`._
+> Exemples : `getCurrentYear()`, `var total = sum(1, 2)`.
+
+En application des principes du DDD et des bonnes pratiques de programmation, les éléments du domaine métier conservent leur nom intact, y compris dans le code, et sans traduction s’ils sont en français.
+
+> Exemples : `getRevenuFiscal()`, `var total = sum(chefDeFamille, conjoint)`.
 
 ### Backlog
 
