@@ -3,6 +3,12 @@ Contraintes du développement logiciel
 
 ## Langue
 
+### Code
+
+Par uniformité avec les bibliothèques standard fournies par les langages de programmation, les objets (méthode, fonctions, variables…) manipulés dans le code seront nommés en anglais. _Exemples : `getCurrentYear()`, `var total = sum(1, 2)`_.
+
+En application des principes du DDD et des bonnes pratiques de programmation, les éléments du domaine métier conservent leur nom intact, y compris dans le code, et sans traduction s’ils sont en français. _Exemples : `getRevenuFiscal()`, `var total = sum(chefDeFamille, conjoint)`._
+
 ### Backlog
 
 Par souci de lisibilité pour les partenaires, notamment administratifs, la langue utilisée pour la description et le suivi de fonctionnalités est le français.
