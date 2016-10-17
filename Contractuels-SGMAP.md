@@ -86,8 +86,9 @@ Pour les montants supérieurs à 100K€ (achats de prestation en général), pr
 - Ajouter le devis au format PDF au dossier partagé
 - Noter la prochaine date de facturation (effectuer un suivi régulier)
 - A la date de fin du bon de commande, demander au prestataire un service fait (reprenant ses principales réalisations)
-- Enregistrer le service fait et le PV de livraison au tableau de suivi et ajouter au dossier partagé 
-- Envoyer le service fait et le PV de livraison au circuit de signature DINSIC pour activer le processus de paiement.
+- Enregistrer le service fait et le PV de livraison au tableau de suivi et ajouter au dossier partagé
+- Envoyer le service fait et le PV de livraison au circuit de signature DINSIC pour activer le processus de paiement
+- Signaler au prestataire le service fait, il pourra ainsi émettre la facture (le PV de service fait est pendant ce temps transmis au prestataire par la DINSIC)
 
 ### Matériel informatique
 
