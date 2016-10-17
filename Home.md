@@ -19,7 +19,7 @@ Pratique
 --------
 
 - Quelle est l’[[identité visuelle | identite visuelle]] de l'Incubateur ?
-- [[Comment parler de l'Incubateur | comment presenter]] ?
+- [[Comment parler de l'Incubateur | comment présenter]] ?
 - Comment [[organiser un hackathon]] ?
 - Comment [[piloter par l'impact]] ?
 - [[Départ | Au revoir]].
