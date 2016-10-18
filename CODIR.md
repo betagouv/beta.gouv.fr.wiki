@@ -1,7 +1,7 @@
 Comité de direction
 ===================
 
-Bien que nous cherchions systématiquement à minimiser le temps passé à des activités non directement productives, notre présence au sein d'une administration nous menne à régulièrement accepter des compromis, notamment losqu'ils permettent de créer des synergies avec des personnes plus éloignées de l'Incubateur.
+Bien que nous cherchions systématiquement à minimiser le temps passé à des activités non directement productives, notre présence au sein d'une administration nous mène à régulièrement accepter des compromis, notamment losqu'ils permettent de créer des synergies avec des personnes plus éloignées de l'Incubateur.
 
 Notre participation au comité de direction fait partie de ces compromis.
 
