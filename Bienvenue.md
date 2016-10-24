@@ -64,7 +64,7 @@ Wouhou, je commence à bosser !
 
 ### Nouvelle Startup
 
-- [Référencer la Startup](https://github.com/sgmap/beta.gouv.fr/blob/gh-pages/CONTRIBUTING.md#ajouter-une-startup) sur `beta.gouv.fr`.
+- [Référencer la Startup](https://github.com/sgmap/beta.gouv.fr/blob/master/CONTRIBUTING.md#ajouter-une-startup) sur `beta.gouv.fr`.
 - Dans l'onglet Startup de la [feuille de suivi](https://docs.google.com/spreadsheets/d/1pZYJvjUeMPF2oWzDOp6SC-CECcb3zmt5xq-udeEcELg/edit#gid=0), ajouter une ligne nommant le responsable, date de début, burn rate en ETP (incluant l'intrapreneur) et en €. Objectif : traçabilité des investissements.
 - Dans l'onglet RH, ajouter les personnes /que l'on gère administrativement/ (ne pas y indiquer l'intrapreneur par exemple s'il n'est pas recruté pour l'occasion). Objectif : anticipation de la gestion des contrats.
 - Créer deux channels dans Slack : un du nom de la Startup pour les sujets qui peuvent intéresser tout l'incubateur, un autre suffixé de `-internals` pour les échanges internes à l'équipe.
