@@ -51,7 +51,7 @@ Demande à un permanent de l'incubateur d'envoyer un mail comme ci-dessous (si t
 Je dis bonjour
 --------------
 
-- [Ajoute-toi](https://github.com/sgmap/beta.gouv.fr/blob/gh-pages/CONTRIBUTING.md#ajouter-un-membre) sur la page Équipe  :camera:
+- [Ajoute-toi](https://github.com/sgmap/beta.gouv.fr/blob/master/CONTRIBUTING.md#ajouter-un-membre) sur la page Équipe  :camera:
 - Présente-toi dans `#general` !  :wave:
 - Propose une date pour un pot d'arrivée dans `#general` !  :beer:
 - Et si tu as la moindre question, utilise `#nouveaux`:wink:
