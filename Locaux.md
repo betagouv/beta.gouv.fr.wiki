@@ -30,7 +30,7 @@ Il est préférable que vous ayez le numéro de téléphone de votre contact pou
 
 Environ 12 places au 29 Rue de Meaux, 75019 Paris.
 
-Ouvert de 9h à 21h du lundi ou vendredi.
+Ouvert de 9h à 21h du lundi ou vendredi, jusqu'au 7 décembre 2016. Nouvel espace à définir.
 
 Le code de la porte extérieure est accessible dans [:lock:`#bureaux-mutinerie`](https://startups-detat.slack.com/messages/bureaux-mutinerie/).
 
