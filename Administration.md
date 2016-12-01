@@ -9,7 +9,7 @@ Nous disposons d'un MX plan chez OVH pour le domaine `beta.gouv.fr`. Pour les mo
 Les mailing-lists suivantes sont disponibles :
 
 - `incubateur@beta.gouv.fr` : membres de l'incubateur présent·e·s dans l'espace physique de l'incubateur ou une de ses annexes.
-- `membres@beta.gouv.fr` : membres extérieurs des Startups actuellement incubées, cette liste n'inclut pas incubateur@beta.gouv.fr.
+- `membres@beta.gouv.fr` : membres extérieurs des Startups actuellement incubées, cette liste n'inclut pas `incubateur@beta.gouv.fr`.
 - `alumni@beta.gouv.fr` : anciens `membres@beta.gouv.fr` dont la Startup n'est plus incubée.
 - `amis@beta.gouv.fr` : personnes ayant soutenu l'incubateur, cette liste est modérée (VIP inside).
 
