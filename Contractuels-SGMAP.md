@@ -94,8 +94,14 @@ Pour les montants supérieurs à 100K€ (achats de prestation en général), pr
 
 - Passer commande en décrivant le matériel nécessaire à `L-SGMAP-SOUT-INFORMATIQUE@modernisation.gouv.fr`.
 
-
 Cartes de visite
 ----------------
 
 - Envoyer une demande avec prénom, nom, titre, Incubateur de Services Numériques à `secrétaire`.
+
+Processus RH
+==============
+
+En tant qu'agent contractuels de la fonction publiques, plusieurs rituels régissent notre relation RH à l'administration (évaluations annuelles, formation continue, renouvellement...).  
+
+- La revue des cadres : Exercice annuel de projection visant à prévoir d'éventuelles évolutions RH (renouvellement, promotion, CDIsation, départ anticipé...) à l'occasion d'une réunion avec la direction et la cellule Soutien du SGMAP, avec un support reprenant les souhaits et les perspectives RH de chaque membre de l'équipe.
