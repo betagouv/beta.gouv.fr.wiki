@@ -104,4 +104,4 @@ Processus RH
 
 En tant qu'agent contractuels de la fonction publiques, plusieurs rituels régissent notre relation RH à l'administration (évaluations annuelles, formation continue, renouvellement...).  
 
-- La revue des cadres : Exercice annuel de projection visant à prévoir d'éventuelles évolutions RH (renouvellement, promotion, CDIsation, départ anticipé...) à l'occasion d'une réunion avec la direction et la cellule Soutien du SGMAP, avec un support reprenant les souhaits et les perspectives RH de chaque membre de l'équipe.
+- La revue des cadres : Exercice annuel visant à prévoir d'éventuelles évolutions RH (renouvellement, promotion, CDIsation, départ anticipé...). Format = réunion avec la direction et la cellule Soutien du SGMAP + tableau des souhaits et perspectives RH de chaque membre de l'équipe.
