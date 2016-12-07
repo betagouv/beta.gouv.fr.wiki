@@ -64,6 +64,8 @@ Demande à un permanent de l'incubateur d'envoyer un mail comme ci-dessous (si t
 > 
 > Serait-il possible de fournir un badge à _Prénom_ _Nom_, qui nous rejoint en tant que _structure de rattachement_ jusqu'au _date de fin prévue_ au sein de l’incubateur ?
 
+_En cas de perte de badge, adresser une demande de renouvellement à la même adresse_
+
 Wouhou, je commence à bosser !
 ------------------------------
 
