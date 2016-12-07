@@ -3,20 +3,21 @@ Dans le numérique, nous croyons à la puissance des changements induits par des
 
 Vous êtes responsable d’administration territoriale et souhaitez créer rapidement des outils qui résolvent les problèmes les plus courants rencontrés par vos usagers ? Nous vous proposons une démarche progressive, réversible, mais ambitieuse.
 
-# Etape 1 : et si nous utilisions les outils numériques qui sont plébiscités ailleurs ?
+## Étape 1 : et si nous utilisions les outils numériques qui sont plébiscités ailleurs ?
 
 Vous voulez agir dès demain matin ? Diffusez dans votre entourage les Startups d’État les plus pertinentes dans votre contexte :
 * Sensibiliser les fonctions achat à l’utilisation plus massive des [Marchés Publics Simplifiés](https://mps.apientreprise.fr/).
 * Sensibiliser vos missions locales et vos structures concernées par le retour à l’emploi (missions locales, maisons de l’emploi…) à [La Bonne Boîte](http://labonneboite.pole-emploi.fr/) et à [La Bonne Formation](http://labonneformation.pole-emploi.fr/).
 * Sensibiliser vos structures d’accueil social (CCAS…) à [Mes Aides](https://mes-aides.gouv.fr/) et intégrer vos aides sociales extra-légales en mobilisant un informaticien de la collectivité pendant quelques jours.
 * Dématérialiser une de vos démarche administrative en quelques minutes grâce à [TPS](http://tps.beta.gouv.fr).
-* Information géographique, végétalisation urbaine, rénovation ... jetez un œil à [nos autres produits](http://beta.gouv.fr) !
+* Information géographique, végétalisation urbaine, rénovation… jetez un œil à [nos autres produits](http://beta.gouv.fr) !
 
 Mettre en place ces outils localement ne réclame que quelques heures de travail. Pourtant, et vous le verrez, ce n'est pas si simple de rompre une habitude. Nous pouvons vous aider à obtenir des résultats rapidement.
 
-# Etape 2 : et si je créais mes propres outils au service de mes propres enjeux ?
+## Étape 2 : et si je créais mes propres outils au service de mes propres enjeux ?
+
 Vous souhaitez accélérer votre transition numérique en mobilisant vos agents sur le numérique au service des citoyens et des agents ? Lancer une Startup d’État peut tout simplement débuter par un message à l’ensemble de vos agents :
 
->Vous êtes le témoin d’irritants récurrents pour les usagers ou les agents ? Vous avez une idée de solution numérique pouvant y remédier ? Vous êtes prêts à vous investir six mois autour d’une équipe mobilisée pour réussir ? Rendez-vous le…
+> Vous êtes le témoin d’irritants récurrents pour les usagers ou les agents ? Vous avez une idée de solution numérique pouvant y remédier ? Vous êtes prêts à vous investir six mois autour d’une équipe mobilisée pour réussir ? Rendez-vous le…
 
-Nous pouvons vous aider à organiser cet évènement interne, sélectionner les innovateurs à haut potentiel, et les accompagner dans leur réussite. Votre direction n’assumera que la charge de développement, toujours inférieure à 200 000 € (2 ETP informaticiens senior) pour une première livraison en six mois.
+Nous pouvons vous aider à organiser cet évènement interne, sélectionner les innovateurs à haut potentiel, et les accompagner dans leur réussite. Votre direction n’assumera que la charge de développement, toujours inférieure à 200 000 € (2 ETP informaticiens senior) pour une première livraison en six mois.
