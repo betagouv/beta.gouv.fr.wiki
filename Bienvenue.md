@@ -20,7 +20,9 @@ Je dis bonjour
 - [Ajoute-toi](https://github.com/sgmap/beta.gouv.fr/blob/master/CONTRIBUTING.md#ajouter-un-membre) sur la page Équipe  :camera:
 - Présente-toi sur Slack dans `#general` !  :wave: ou par mail à `incubateur@beta.gouv.fr` (le SGMAP) et `membres@beta.gouv.fr` (les startups d'État hors SGMAP)
 - D'ailleurs inscris-toi dans une de ces listes
+
 > Demande à @ppezziardi ou @jdesboeufs par exemple
+
 - Propose une date pour un pot d'arrivée dans `#general` !  :beer: ou par mail
 - Et si tu as la moindre question, utilise `#nouveaux`:wink: ou par mail `contact@beta.gouv.fr`
 
