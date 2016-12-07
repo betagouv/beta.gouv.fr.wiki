@@ -1,6 +1,10 @@
 Comment parler de l'Incubateur
 ==============================
 
+tl;dr : « Startup d'État » est à considérer comme une marque.
+
+- - - -
+
 Par exemple, pas comme ça :
 
 > Le titre
