@@ -18,9 +18,9 @@ Je dis bonjour
 --------------
 
 - [Ajoute-toi](https://github.com/sgmap/beta.gouv.fr/blob/master/CONTRIBUTING.md#ajouter-un-membre) sur la page Équipe  :camera:
-- Présente-toi dans `#general` !  :wave:
-- Propose une date pour un pot d'arrivée dans `#general` !  :beer:
-- Et si tu as la moindre question, utilise `#nouveaux`:wink:
+- Présente-toi sur Slack dans `#general` !  :wave: ou par mail à `incubateur@beta.gouv.fr` (le SGMAP) et `membres@beta.gouv.fr` (les startups d'État hors SGMAP)
+- Propose une date pour un pot d'arrivée dans `#general` !  :beer: ou par mail
+- Et si tu as la moindre question, utilise `#nouveaux`:wink: ou par mail `contact@beta.gouv.fr`
 
 > **ProTip** Tu vas souvent rencontrer des acronymes administratifs étranges. Pour t'aider, la commande `/trad` est disponible sur Slack ! N'hésite pas à enrichir ce glossaire partagé au fur et à mesure de tes découvertes  :wink:
 
