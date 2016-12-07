@@ -11,6 +11,21 @@ Je pose mes affaires
 
 > Pas obligatoire si tu préfères rester anonyme, mais montrer qu'on est nombreux a [du sens](https://emanuelfeld.github.io/blog/2016/04/27/government-github-ecosystem.html) !
 
+- Lire la [[charte]] de l'Incubateur.
+
+
+Je dis bonjour
+--------------
+
+- [Ajoute-toi](https://github.com/sgmap/beta.gouv.fr/blob/master/CONTRIBUTING.md#ajouter-un-membre) sur la page Équipe  :camera:
+- Présente-toi dans `#general` !  :wave:
+- Propose une date pour un pot d'arrivée dans `#general` !  :beer:
+- Et si tu as la moindre question, utilise `#nouveaux`:wink:
+
+> **ProTip** Tu vas souvent rencontrer des acronymes administratifs étranges. Pour t'aider, la commande `/trad` est disponible sur Slack ! N'hésite pas à enrichir ce glossaire partagé au fur et à mesure de tes découvertes  :wink:
+
+En plus je bosse pour l'incubateur interministériel ?
+-----------------------------------------------------
 - Obtenir une adresse `@beta.gouv.fr`.
 
 > Demande à **@fpagnoux**, par exemple.
@@ -44,20 +59,6 @@ Demande à un permanent de l'incubateur d'envoyer un mail comme ci-dessous (si t
 > Bonjour,
 > 
 > Serait-il possible de fournir un badge à _Prénom_ _Nom_, qui nous rejoint en tant que _structure de rattachement_ jusqu'au _date de fin prévue_ au sein de l’incubateur ?
-
-- Lire la [[charte]] de l'Incubateur.
-
-
-Je dis bonjour
---------------
-
-- [Ajoute-toi](https://github.com/sgmap/beta.gouv.fr/blob/master/CONTRIBUTING.md#ajouter-un-membre) sur la page Équipe  :camera:
-- Présente-toi dans `#general` !  :wave:
-- Propose une date pour un pot d'arrivée dans `#general` !  :beer:
-- Et si tu as la moindre question, utilise `#nouveaux`:wink:
-
-> **ProTip** Tu vas souvent rencontrer des acronymes administratifs étranges. Pour t'aider, la commande `/trad` est disponible sur Slack ! N'hésite pas à enrichir ce glossaire partagé au fur et à mesure de tes découvertes  :wink:
-
 
 Wouhou, je commence à bosser !
 ------------------------------
