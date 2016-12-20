@@ -15,6 +15,12 @@ Atterissage
 - Tu es développeur·se ? Quelques infos sur les [[contraintes de développement | developpement]].
 
 
+Offre de services
+-----------------
+- Pour les [[collectivités territoriales]].
+- Pour les [[opérateurs de l'État]].
+
+
 Pratique
 --------
 
