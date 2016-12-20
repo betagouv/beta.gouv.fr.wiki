@@ -8,7 +8,7 @@ _Par exemple : CNAF, Pôle Emploi…_
 
 - Utilisez et intégrez des [produits](https://beta.gouv.fr/startups) existants ([simulateur de prix d'embauche](https://embauche.beta.gouv.fr)…).
 - Nous pouvons vous aider à lancer une première Startup d'État en organisant chez vous un hackathon "intrapreneur" destiné à sélectionner un projet numérique porté par un de vos agents. Nous disposons ensuite de toutes les facilités pour recruter l'équipe technique que vous financerez.
-- Impliquez votre DSI ! Réutilisez et adaptez nos [codes source](https://github.com/sgmap/beta.gouv.fr/). Réutilisez nos [API](https://github.com/sgmap/api.gouv.fr/)pour améliorer et simplifier vos applications.
+- Impliquez votre DSI ! Réutilisez et adaptez nos [codes source](https://github.com/sgmap/beta.gouv.fr/). Réutilisez nos [API](https://github.com/sgmap/api.gouv.fr/) pour améliorer et simplifier vos applications.
 
 ## À moyen terme
 
