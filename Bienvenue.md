@@ -59,7 +59,7 @@ Envoie un mail comme ci-dessous :
 
 > Objet: [Demande de badge] Incubateur <br/>
 > À: dinsic-sec.sgmap@modernisation.gouv.fr <br/>
-> Cc: sgmap@beta.gouv.fr <br/>
+> Cc: contact@beta.gouv.fr <br/>
 > Bonjour,
 > 
 > Serait-il possible de fournir un badge à _Prénom_ _Nom_, qui nous rejoint en tant que _structure de rattachement_ jusqu'au _date de fin prévue_ au sein de l’incubateur ?
