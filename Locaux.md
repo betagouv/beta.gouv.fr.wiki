@@ -24,24 +24,6 @@ Le local de l'incubateur est au 4<sup>ème</sup> étage, salles 4.001 et 4.140, 
 Il est préférable que vous ayez le numéro de téléphone de votre contact pour le ou la joindre directement en cas de difficulté.
 
 
-## Mutinerie
-
-> Attention, on dit bien [« Mutinerie », pas « La Mutinerie »](http://www.mutinerie.org/faq/#la) !
-
-Environ 12 places au 29 Rue de Meaux, 75019 Paris.
-
-Ouvert de 9h à 21h du lundi ou vendredi, jusqu'au 7 décembre 2016. Nouvel espace à définir.
-
-Le code de la porte extérieure est accessible dans [:lock:`#bureaux-mutinerie`](https://startups-detat.slack.com/messages/bureaux-mutinerie/).
-
-Le local de l'incubateur est au fond à droite de l'openspace. Ne pas hésiter à demander au comptoir à l'accueil de vous indiquer le chemin.
- 
-Attention, un silence studieux est de mise dans l'openspace traversé pour rejoindre notre espace dédié.
- 
-Internet :
-- WIFI (SSID : Mutinerie) ou n'importe quelle prise ethernet dans le bureau de l'incubateur.
-- DHCP, DNS menteur, portail captif. Les identifiants sont affichés dans l'espace.
-
 ## Sully
 
 Environ 6 places au QG du SGMAP, au 86 allée de Bercy, 75012 Paris.
@@ -62,3 +44,24 @@ Le local de l'incubateur est au 2<sup>ème</sup> étage, salle 236R.
 3. Prévenez votre contact de votre arrivée.
 4. À l'accueil, indiquez que vous avez rendez-vous avec votre contact en salle 236R.
 5. L'accueil va vous délivrer un badge pendant que votre contact vient vous accueillir.
+
+
+## Mutinerie
+
+### Mutinerie ne nous est plus accessible pour le moment. Nous cherchons un autre tiers-lieu plus central.
+
+> Attention, on dit bien [« Mutinerie », pas « La Mutinerie »](http://www.mutinerie.org/faq/#la) !
+>
+> Environ 12 places au 29 Rue de Meaux, 75019 Paris.
+>
+> Ouvert de 9h à 21h du lundi ou vendredi
+> 
+> Le code de la porte extérieure est accessible dans [:lock:`#bureaux-mutinerie`](https://startups-detat.slack.com/messages/bureaux-mutinerie/).
+> 
+> Le local de l'incubateur est au fond à droite de l'openspace. Ne pas hésiter à demander au comptoir à l'accueil de vous indiquer le chemin.
+> 
+> Attention, un silence studieux est de mise dans l'openspace traversé pour rejoindre notre espace dédié.
+> 
+> Internet :
+> - WIFI (SSID : Mutinerie) ou n'importe quelle prise ethernet dans le bureau de l'incubateur.
+> - DHCP, DNS menteur, portail captif. Les identifiants sont affichés dans l'espace.
