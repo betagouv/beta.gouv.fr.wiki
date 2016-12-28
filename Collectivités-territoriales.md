@@ -14,7 +14,18 @@ Vous voulez agir dès demain matin ? Diffusez dans votre entourage les Startups 
 
 Mettre en place ces outils localement ne réclame que quelques heures de travail. Pourtant, et vous le verrez, ce n'est pas si simple de rompre une habitude. Nous pouvons vous aider à obtenir des résultats rapidement.
 
-## Étape 2 : et si je créais mes propres outils au service de mes propres enjeux ?
+
+## Étape 2 : et si nous nous appuyions sur les composants qui facilitent la création d'outils ?
+
+Sans changer fondamentalement vos pratiques, vous pouvez conseiller à votre DSI et vos prestataires de s'appuyer sur les API (interfaces de programmation) disponibles sur [api.gouv.fr](https://api.gouv.fr) pour accélérer le développement de services numériques de qualité, qui réduisent le nombre de pièces demandées aux usagers et qui accélèrent le traitement par vos services.
+
+- Certifiez l'identité des usagers avec [FranceConnect](https://api.gouv.fr/api/franceconnect).
+- Exploitez les référentiels géographiques avec la [GéoAPI](https://api.gouv.fr/api/geoapi).
+- Obtenez des informations sur les entreprises de votre territoire avec [API Entreprise](https://api.gouv.fr/api/api-entreprise).
+- Coût d'embauche, prestations sociales… explorez toutes les [API publiques](https://api.gouv.fr/apis) disponibles et référencez les vôtres !
+
+
+## Étape 3 : et si je créais mes propres outils au service de mes propres enjeux ?
 
 Vous souhaitez accélérer votre transition numérique en mobilisant vos agents sur le numérique au service des citoyens et des agents ? Lancer une Startup d’État peut tout simplement débuter par un message à l’ensemble de vos agents :
 
