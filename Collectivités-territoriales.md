@@ -3,7 +3,7 @@ Dans le numérique, nous croyons à la puissance des changements induits par des
 
 Vous êtes responsable d’administration territoriale et souhaitez créer rapidement des outils qui résolvent les problèmes les plus courants rencontrés par vos usagers ? Nous vous proposons une démarche progressive, réversible, mais ambitieuse.
 
-## En quelques heures : utiliser les outils numériques plébiscités ailleurs.
+## En quelques jours : utiliser les outils numériques plébiscités ailleurs.
 
 Vous voulez agir dès demain matin ? Diffusez dans votre entourage les Startups d’État les plus pertinentes dans votre contexte :
 * Sensibiliser les fonctions achat à l’utilisation plus massive des [Marchés Publics Simplifiés](https://mps.apientreprise.fr/).
@@ -15,7 +15,7 @@ Vous voulez agir dès demain matin ? Diffusez dans votre entourage les Startups 
 Mettre en place ces outils localement ne réclame que quelques heures de travail. Pourtant, et vous le verrez, ce n'est pas si simple de rompre une habitude. Nous pouvons vous aider à obtenir des résultats rapidement.
 
 
-## En quelques jours : s'appuyer sur des composants et référentiels partagés.
+## En quelques semaines : s'appuyer sur des composants et référentiels partagés.
 
 Sans changer fondamentalement vos pratiques, vous pouvez conseiller à votre DSI et vos prestataires de s'appuyer sur les API (interfaces de programmation) disponibles sur [api.gouv.fr](https://api.gouv.fr) pour accélérer le développement de services numériques de qualité, qui réduisent le nombre de pièces demandées aux usagers et qui accélèrent le traitement par vos services.
 
