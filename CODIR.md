@@ -67,3 +67,15 @@ Attention, la réunion est très politique. Quelques conseils :
 - Ne jamais s'engager au nom d'une autre Startup sans avoir eu l'accord clair de ses membres.
 - Ne pas s'engager au nom de l'Incubateur sans avoir préalablement discuté le sujet en interne.
 - S'assurer d'avoir de la batterie et un accès internet mobile, pour rester connecté par messagerie.
+
+## Le Comité Exécutif
+
+Le Comité Exécutif (COMEX) est une instance similaire au CODIR réunissant les représentants des autres équipes du SGMAP. Le COMEX se réunit toutes les deux semaines. 
+
+C'est l'occasion de demander de l'aide si tu as : 
+
+- Besoin d'un appui politique de la direction pour résoudre une tension dans ta relation avec un partenaire extérieur.
+- Un problème budgétaire ou RH, qui n'a pas pu être résolu avec l'équipe "Soutien" du SGMAP. 
+- Un enjeu de coordination avec une autre composante du SGMAP.
+
+ 
