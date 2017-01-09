@@ -17,8 +17,10 @@ Atterissage
 
 Offre de services
 -----------------
-- Pour les [[collectivités territoriales]].
-- Pour les [[opérateurs de l'État]].
+
+- Pour les [[collectivités territoriales | service aux collectivités territoriales ]].
+- Pour les [[opérateurs de l'État | service aux opérateurs de l'État ]].
+- Pour les [[entreprises | service aux entreprises ]].
 
 
 Pratique
