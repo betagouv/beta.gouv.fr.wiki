@@ -64,7 +64,7 @@ Envoie un mail comme ci-dessous depuis ton adresse @beta.bouv.fr :
 > 
 > Serait-il possible de fournir un badge à _Prénom_ _Nom_, qui nous rejoint en tant que _structure de rattachement_ jusqu'au _date de fin prévue_ au sein de l’incubateur ?
 
-En cas de perte de badge, adresser une demande de renouvellement à la même adresse.
+En cas de renouvellement ou de perte de badge, adresser une demande de renouvellement à la même adresse.
 
 Wouhou, je commence à bosser !
 ------------------------------
