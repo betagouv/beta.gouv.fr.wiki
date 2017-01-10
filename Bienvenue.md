@@ -72,10 +72,10 @@ Wouhou, je commence à bosser !
 ### Nouvelle Startup
 
 - [Référencer la Startup](https://github.com/sgmap/beta.gouv.fr/blob/master/CONTRIBUTING.md#ajouter-une-startup) sur `beta.gouv.fr`.
-- Créer deux channels dans Slack : un du nom de la Startup pour les sujets qui peuvent intéresser tout l'incubateur, un autre suffixé de `-internals` pour les échanges internes à l'équipe.
+- Créer un canal dans Slack du nom de ta Startup, préfixe par `startup-`.
 
 
 ### Startup existante
 
 - S'imprégner de la description qui en est faite sur [`beta.gouv.fr`](https://beta.gouv.fr/startups)
-- Rejoindre les deux channels dans Slack : un du nom de la Startup pour les sujets qui peuvent intéresser tout l'incubateur, un autre suffixé de `-internals` pour les échanges internes à l'équipe.
+- Rejoindre les deux canaux dans Slack : un du nom de la Startup préfixé par `startup-` pour les échanges internes à l'équipe, un autre suffixé de `-info` pour les sujets qui peuvent intéresser tout l'incubateur.
