@@ -34,6 +34,8 @@ En plus je bosse pour l'incubateur interministériel ?
 
 > Demande à **@fpagnoux** ou **@Morendil**, par exemple. Tu peux avoir soit une redirection vers l'adresse mail que tu préfères utiliser, soit un vrai compte accessible par IMAP sécurisé avec jusqu'à 5G d'espace.
 
+> Si tu préfères une redirection vers une adresse gmail, pense à [configurer ton client](https://github.com/sgmap/beta.gouv.fr/wiki/Administration#configuration-gmail) pour pouvoir envoyer des mails de ton adresse `@beta.gouv.fr`.
+
 - Configurer la signature de ton mail `@beta.gouv.fr`.
 
 > Suggestion :
