@@ -39,6 +39,7 @@ Les membres des Startups peuvent obtenir une boîte mail de type `prenom.nom@bet
 
 Certains membres choisissent de gérer leur mails `@beta.gouv.fr` via une redirection vers un autre adresse email. Pour la mettre en place, après avoir créé un compte mail en suivant la documentation ci-dessus, créez une redirection en suivant la [documentation d'OVH](https://docs.ovh.com/fr/fr/web/emails/guide-des-redirections-emails/).
 
+<a name="configuration-gmail"></a>
 Vous pouvez configurer gmail pour pouvoir envoyer des emails depuis l'adresse `@beta.gouv.fr`. Pour cela, rendez-vous depuis gmail dans Paramètres -> Comptes et importation -> Ajouter une autre adresse e-mail. Laissez cochée la case "Traiter comme un alias". Laissez les paramètres par défaut, à l'exception du nom d'utilisateur, que vous devez remplacer par votre adresse **complète** `prenom.nom@beta.gouv.fr`, et du mot de passe qui est celui que vous avez renseigné lors de la création de votre compte mail.
 
 Slack
