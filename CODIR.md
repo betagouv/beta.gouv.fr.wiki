@@ -70,12 +70,12 @@ Attention, la réunion est très politique. Quelques conseils :
 
 ## Le Comité Exécutif
 
-Le Comité Exécutif (COMEX) est une instance similaire au CODIR réunissant les représentants des autres équipes du SGMAP. Le COMEX se réunit toutes les deux semaines. 
+Le Comité Exécutif (COMEX) est une instance similaire au CODIR qui réunit les représentants de toutes les équipes du SGMAP et est présidé par la SGMAP. Le COMEX a lieu toutes les deux semaines. 
 
-C'est l'occasion de demander de l'aide si tu as : 
+C'est une réunion de reporting très politique mais ça peut être l'occasion de demander de l'aide si tu as : 
 
-- Besoin d'un appui politique de la direction pour résoudre une tension dans ta relation avec un partenaire extérieur.
-- Un problème budgétaire ou RH, qui n'a pas pu être résolu avec l'équipe "Soutien" du SGMAP. 
+- Besoin d'un appui politique de la direction pour résoudre une tension avec un partenaire extérieur.
+- Un problème budgétaire ou RH, qui n'a pas pu être résolu avec l'équipe Soutien du SGMAP. 
 - Un enjeu de coordination avec une autre composante du SGMAP.
 
  
