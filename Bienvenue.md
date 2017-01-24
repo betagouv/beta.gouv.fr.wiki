@@ -24,7 +24,7 @@ Je dis bonjour
 > Demande à @ppezziardi ou @jdesboeufs par exemple
 
 - Propose une date pour un pot d'arrivée dans `#general` ou à `incubateur@beta.gouv.fr` !  :beer:
-- Et si tu as la moindre question, utilise `#nouveaux`:wink: ou par mail `contact@beta.gouv.fr`
+- Et si tu as la moindre question, utilise `#incubateur-nouveaux`:wink: ou par mail `contact@beta.gouv.fr`
 
 > **ProTip** Tu vas souvent rencontrer des acronymes administratifs étranges. Pour t'aider, la commande `/trad` est disponible sur Slack ! N'hésite pas à enrichir ce glossaire partagé au fur et à mesure de tes découvertes  :wink:
 
