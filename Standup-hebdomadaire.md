@@ -1,5 +1,24 @@
-- Un standup a lieu tous les mercredi à 12h00.
-- Chaque équipe a 1 minute pour partager ce qu'elle veut sur sa Startup d’État et demander de l'aide.
-- L'équipe prépare son intervention en affichant son actu sur le mur des Startup d’État à [[Mirabeau | Locaux]]. 
-- Les annonces transverses qui concernent l'Incubateur sont faites en fin de standup.  
+Un standup a lieu tous les mercredi à 12h00 à [[Mirabeau | Locaux]]. L'équipe prépare son intervention en affichant son actu sur le mur des Startup d’État.
 
+## Stand-up « How-to »
+### Avant
+- Collez vos **post-its** avant midi :
+	- Annonces produit   → A4 du produit
+	- Annonce transverse → A4 de l’incubateur
+- Vous n’êtes pas là ? Faites passer votre message sur Slack
+- **Présentez le mur** aux nouveaux·elles
+- Dites **bonjour** aux nouveaux·elles
+
+### Pendant
+- C’est **<1 min** par **produit**
+- C’est **<1 min** par **annonce transverse**
+- Évitez les **acronymes**
+- Rappelez le **contexte** du produit
+- **Ne comblez pas** la minute
+- Si vous n’avez rien à dire, dites-le !
+- **Évitez le dialogue**
+
+### Après
+- **Remerciez** les participants
+- **Dialoguez**, si vous voulez, avec qui vous voulez, comme vous voulez
+- Va-t-on **manger** ?
