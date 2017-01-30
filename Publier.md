@@ -71,6 +71,7 @@ Toutes les statistiques d'usage des produits web sont disponibles sur l'instance
 
 > Pour ne pas gonfler artificiellement ces statistiques, les IP suivantes peuvent être exclues dans Piwik :
 >
+> - `185.24.184.74` (Mirabeau)
 > - `46.218.59.235` (ADSL Sully)
 > - `89.225.241.174` (fibre Sully)
 > - `46.218.46.150` (Mutinerie)
