@@ -30,7 +30,7 @@ Environ 6 places au QG du SGMAP, au 86 allée de Bercy, 75012 Paris.
 
 Ouvert de 7h à 20h (sortie possible jusqu'à 22h) du lundi ou vendredi.
 
-Le local de l'incubateur est au 2<sup>ème</sup> étage, salle 236R.
+Le local de l'incubateur est au 2<sup>ème</sup> étage, salle 230R.
 
 ### Internet
 
