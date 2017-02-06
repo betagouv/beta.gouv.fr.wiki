@@ -57,7 +57,7 @@ En plus je bosse pour l'incubateur interministériel ?
 
 - Faire une demande de badge d'accès à l'open-space.
 
-Envoie un mail comme ci-dessous **depuis ton adresse @beta.bouv.fr** :
+Envoie un mail comme ci-dessous **depuis ton adresse @beta.gouv.fr** :
 
 > Objet: [Demande de badge] Incubateur <br/>
 > À: dinsic-sec.sgmap@modernisation.gouv.fr <br/>
