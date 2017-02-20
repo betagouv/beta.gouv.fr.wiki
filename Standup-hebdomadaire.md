@@ -1,5 +1,9 @@
 Un standup a lieu tous les mercredi à 12h00 à [[Mirabeau | Locaux]]. L'équipe prépare son intervention en affichant son actu sur le mur des Startup d’État.
 
+## Objectif
+
+Partager les avancées hebdomadaires de chaque service de manière à éviter les silos et d'oublier que notre _telos_ est l’usager davantage que la technologie.
+
 ## Stand-up « How-to »
 ### Avant
 - Collez vos **post-its** avant midi :
