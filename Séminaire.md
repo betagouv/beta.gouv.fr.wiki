@@ -10,7 +10,7 @@ Un mercredi sur deux à 15h dans la [[salle canapé]] à [[Mirabeau | Locaux#mir
 
 ## Présence
 
-La présence est volontaire et totalement optionnelle. Viennent les membres souhaitant co-construire l'incubateur, sachant que :
+La présence est volontaire et totalement optionnelle. Viennent les membres souhaitant co-construire l'incubateur.
 
 - On a le droit de ne pas venir.
 - On a le droit de venir puis de quitter la salle du séminaire quand on le souhaite.
@@ -37,4 +37,4 @@ La gestion du temps suit le modèle du référendum permanent :
 
 ## Amélioration continue
 
-Tout ce décrit et supra peut être soumis à délibération collective.
+Tout ce qui est décrit ci-dessus peut être modifié en séminaire.
