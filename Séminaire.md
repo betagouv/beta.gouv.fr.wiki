@@ -31,7 +31,7 @@ Tout sujet d'intérêt transverse est bienvenu. Les sujets sont proposés par r�
 - Tout sujet se voit attribuer 5 minutes.
 - Toutes les 5 minutes, un·e timekeeper demande « qui veut passer au sujet suivant ? ». Vote à main levée à scrutin majoritaire pour passer au sujet suivant. À défaut d’atteinte du quorum ( ⎣50 %⎦ + 1 ), on relance pour 5 minutes.
 - La personne qui a proposé un sujet (et elle seulement) peut mettre au vote passage au sujet suivant pendant les 5 premières minutes.
-- Le timekeeper actionne la relance de 5 minutes toutes les 5 minutes ± 30 secondes, en trouvant le meilleur moment pour le faire (pour éviter de relancer de 5 minutes pour terminer une idée).
+- Le timekeeper actionne la relance de 5 minutes toutes les 5 minutes ± 30 secondes, en trouvant le meilleur moment pour le faire (pour éviter de relancer de 5 minutes pour terminer une phrase).
 
 ## Amélioration continue
 
