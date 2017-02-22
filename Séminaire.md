@@ -14,7 +14,7 @@ La présence est volontaire et totalement optionnelle. Viennent les membres souh
 
 - On a le droit de ne pas venir.
 - On a le droit de venir puis de quitter la salle du séminaire quand on le souhaite.
-- On a le droit de venir certaines semaines et pas d'autres.
+- On a le droit de venir à certains semaines et pas d'autres.
 
 ## Sélection des sujets
 
