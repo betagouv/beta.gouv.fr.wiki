@@ -14,7 +14,7 @@ La présence est volontaire et totalement optionnelle. Viennent les membres souh
 
 - On a le droit de ne pas venir.
 - On a le droit de venir puis de quitter la salle du séminaire quand on le souhaite.
-- On a le droit de venir à certains semaines et pas d'autres.
+- On a le droit de venir certaines semaines et pas d'autres.
 
 ## Sélection des sujets
 
@@ -27,8 +27,6 @@ Tout sujet d'intérêt transverse est bienvenu. Les sujets sont proposés par r�
 - Rédaction : pour permettre l'historisation des décisions et leur publicité auprès des membres non présents physiquement, les conclusions des sujets traités doivent être indiquées dans [🔒#incubateur-strategie](https://startups-detat.slack.com/messages/incubateur-strategie/).
 
 ## Gestion du temps
-
-La gestion du temps suit le modèle du référendum permanent :
 
 - Tout sujet se voit attribuer 5 minutes.
 - Toutes les 5 minutes, un·e timekeeper demande « qui veut passer au sujet suivant ? ». Vote à main levée à scrutin majoritaire pour passer au sujet suivant. À défaut d’atteinte du quorum ( ⎣50 %⎦ + 1 ), on relance pour 5 minutes.
