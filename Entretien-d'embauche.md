@@ -4,9 +4,9 @@ Dev
 
 On prévoit environ 2h, sur le canevas suivant :
 
-- (15 min) Qui nous sommes, quelle est la mission.
-- (30 min) Est-ce que tu penses pouvoir faire ce job ? As-tu des questions ?
-- (30 min) Tu peux nous montrer du code à toi, en prod, et expliquer ce qui te plaît et ce qui te déplaît dedans ?
+- (10 min) Qui nous sommes, quelle est la mission.
+- (20 min) Est-ce que tu penses pouvoir faire ce job ? As-tu des questions ?
+- (45 min) Tu peux nous montrer du code à toi, en prod, et expliquer ce qui te plaît et ce qui te déplaît dedans ?
 - (15 min) Quand et sous quelles conditions es-tu dispo ?
 
 Pour le point 3, **prévois donc de venir avec ta machine** (ou du code hébergé auquel on pourrait accéder) et d’avoir un peu réfléchi à ce que tu as envie d’en dire : une histoire à raconter sur pourquoi ce morceau de code ou son architecture te rend particulièrement fier·e, ou pourquoi celui-ci est vraiment très mauvais, pourquoi tu as décidé d'en arriver là, et comment tu aurais fait si les contraintes avaient été différentes :wink:
