@@ -1,5 +1,3 @@
-Pour accueillir les nouveaux arrivants, faciliter l'[onboarding](https://github.com/sgmap/beta.gouv.fr/wiki/Bienvenue) et répondre à toutes les éventuelles questions , l'Incubateur met en place un système de marrainage.
-
 Je suis nouveau 👋 
 --------------------
 Un·e marrain·ne viendra te voir à ton premier jour à [Mirabeau](https://github.com/sgmap/beta.gouv.fr/wiki/Locaux#mirabeau) ou quand tu te présenteras sur [Slack](https://github.com/sgmap/beta.gouv.fr/wiki/Bienvenue#je-dis-bonjour). 
