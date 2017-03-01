@@ -2,7 +2,9 @@ Je suis nouveau 👋
 --------------------
 Un·e marrain·ne viendra te voir à ton premier jour à [Mirabeau](https://github.com/sgmap/beta.gouv.fr/wiki/Locaux#mirabeau) ou quand tu te présenteras sur [Slack](https://github.com/sgmap/beta.gouv.fr/wiki/Bienvenue#je-dis-bonjour). 
 
-Le marrain·ne est un membre de l'Incubateur depuis plus de 6 mois qui travaille sur une autre Start-up d’État que la tienne. Vous ferez le tour de l'Incubateur, son portefeuille, ses membres, son histoire et son mode de fonctionnement.
+Le marrain·ne est un membre de l'Incubateur depuis plus de 6 mois qui travaille sur une autre Start-up d’État que la tienne. 
+
+Vous ferez le tour de l'Incubateur, son portefeuille, ses membres, son histoire et son mode de fonctionnement.
 
 N'hésites pas à lui poser toutes les questions qui te viennent en tête, c'est son rôle 😁 
 
