@@ -17,16 +17,16 @@ Toute personne membre de l'Incubateur depuis plus de six mois peut marrainer un 
 Quand un nouvel arrivant rejoint une équipe autre que la tienne et se présente sur Slack ou au [Stand-up](https://github.com/sgmap/beta.gouv.fr/wiki/Standup-hebdomadaire), c'est toi qui t'auto-désigne marrain·ne.
 
 En tant que marrain·ne, tu t'engages à : 
-* Présenter au nouvel arrivant les autres équipes et leur produit ; 
+* Présenter au nouvel arrivant les autres équipes et leur produit.
 
 > N'hésites pas utiliser le mur des Start-up d’État et/ou à faire le tour des équipes sur place pour mettre un visage sur les équipes 
 
-* Présenter l'Incubateur, son histoire et son mode de fonctionnement ;
+* Présenter l'Incubateur, son histoire et son mode de fonctionnement.
 
 > En attendant la sortie d'un ouvrage collectif officiel 📖, racontes ton histoire et invites-le au prochain [séminaire](https://github.com/sgmap/beta.gouv.fr/wiki/S%C3%A9minaire) !    
 
-* Rester dispo pour répondre à toutes les questions du jeune Padawan
+* Rester dispo pour répondre à toutes les questions du jeune Padawan.
 
-* Faire un follow-up un mois après son arrivée 
+* Faire un follow-up un mois après son arrivée. 
 
  
