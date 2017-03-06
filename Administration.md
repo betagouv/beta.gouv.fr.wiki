@@ -37,7 +37,7 @@ Les membres des Startups peuvent obtenir une boîte mail de type `prenom.nom@bet
 
 ### Redirections
 
-Certains membres choisissent de gérer leur mails `@beta.gouv.fr` via une redirection vers un autre adresse email. Pour la mettre en place, après avoir créé un compte mail en suivant la documentation ci-dessus, créez une redirection en suivant la [documentation d'OVH](https://docs.ovh.com/fr/fr/web/emails/guide-des-redirections-emails/).
+Certains membres choisissent de gérer leur mails `@beta.gouv.fr` via une redirection vers un autre adresse email. Pour la mettre en place, **après avoir créé un compte mail** en suivant la documentation ci-dessus, créez une redirection en suivant la [documentation d'OVH](https://docs.ovh.com/fr/fr/web/emails/guide-des-redirections-emails/). Attention, il est important de créer un vrai compte mail sur ovh en plus de la redirection : sinon il sera impossible d'envoyer des mails depuis l'adresse `@beta.gouv.fr`.
 
 
 #### <a name="configuration-gmail"></a>Envoi de mails `@beta.gouv.fr` depuis gmail
