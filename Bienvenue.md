@@ -14,22 +14,9 @@ Je pose mes affaires
 - Lire la [[charte]] de l'Incubateur.
 
 
-Je dis bonjour
---------------
-
-- [Ajoute-toi](https://github.com/sgmap/beta.gouv.fr/blob/master/CONTRIBUTING.md#ajouter-un-membre-à-léquipe-incubateur) sur la page Équipe  :camera:
-- Présente-toi sur Slack dans `#general` ou par mail à `incubateur@beta.gouv.fr` ! :wave:
-- Inscris-toi dans la mailing-list `incubateur@beta.gouv.fr` (Startups d'État hébergées au SGMAP) ou `membres@beta.gouv.fr` (Startups d'État hors SGMAP).
-
-> Demande à @ppezziardi ou @jdesboeufs par exemple
-
-- Propose une date pour un pot d'arrivée dans `#general` ou à `incubateur@beta.gouv.fr` !  :beer:
-- Et si tu as la moindre question, utilise `#incubateur-nouveaux`, demande à ton [marrain·ne](https://github.com/sgmap/beta.gouv.fr/wiki/Marrainage) :wink: ou par mail `contact@beta.gouv.fr`
-
-> **ProTip** Tu vas souvent rencontrer des acronymes administratifs étranges. Pour t'aider, la commande `/trad` est disponible sur Slack ! N'hésite pas à enrichir ce glossaire partagé au fur et à mesure de tes découvertes  :wink:
-
 En plus je bosse pour l'incubateur interministériel ?
 -----------------------------------------------------
+
 - Obtenir une adresse `@beta.gouv.fr`.
 
 > Demande à **@fpagnoux** ou **@Morendil**, par exemple. Tu peux avoir soit une redirection vers l'adresse mail que tu préfères utiliser, soit un vrai compte accessible par IMAP sécurisé avec jusqu'à 5G d'espace.
@@ -67,6 +54,21 @@ Envoie un mail comme ci-dessous **depuis ton adresse @beta.gouv.fr** :
 > Serait-il possible de fournir un badge à _Prénom_ _Nom_, qui nous rejoint en tant que _structure de rattachement_ jusqu'au _date de fin prévue_ au sein de l’incubateur ?
 
 En cas de renouvellement ou de perte de badge, adresser une demande de renouvellement à la même adresse.
+
+Je dis bonjour
+--------------
+
+- [Ajoute-toi](https://github.com/sgmap/beta.gouv.fr/blob/master/CONTRIBUTING.md#ajouter-un-membre-à-léquipe-incubateur) sur la page Équipe  :camera:
+- Présente-toi sur Slack dans `#general` ou par mail à `incubateur@beta.gouv.fr` ! :wave:
+- Inscris-toi dans la mailing-list `incubateur@beta.gouv.fr` (Startups d'État hébergées au SGMAP) ou `membres@beta.gouv.fr` (Startups d'État hors SGMAP).
+
+> Demande à @ppezziardi ou @jdesboeufs par exemple
+
+- Propose une date pour un pot d'arrivée dans `#general` ou à `incubateur@beta.gouv.fr` !  :beer:
+- Et si tu as la moindre question, utilise `#incubateur-nouveaux`, demande à ton [marrain·ne](https://github.com/sgmap/beta.gouv.fr/wiki/Marrainage) :wink: ou par mail `contact@beta.gouv.fr`
+
+> **ProTip** Tu vas souvent rencontrer des acronymes administratifs étranges. Pour t'aider, la commande `/trad` est disponible sur Slack ! N'hésite pas à enrichir ce glossaire partagé au fur et à mesure de tes découvertes  :wink:
+
 
 Wouhou, je commence à bosser !
 ------------------------------
