@@ -1,6 +1,6 @@
 Je suis nouveau 👋 
 --------------------
-Celui qui t'a recruté est chargé de te trouver un marrain. 
+L'équipe que te rejoins est chargée de te trouver un marrain. 
 
 Ton marrain et toi ferez le tour de l'Incubateur, son portefeuille, ses membres, son histoire et son mode de fonctionnement.
 
