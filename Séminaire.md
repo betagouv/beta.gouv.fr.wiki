@@ -16,15 +16,16 @@ La présence est volontaire et totalement optionnelle. Viennent les membres souh
 - On a le droit de venir puis de quitter la salle du séminaire quand on le souhaite.
 - On a le droit de venir certaines semaines et pas d'autres.
 
-## Sélection des sujets
+## Ordre du jour
 
 Tout sujet d'intérêt transverse est bienvenu. Les sujets sont proposés par rédaction d'un post-it au début du séminaire.
 
-## Rôles nécessaires
+### Pitchs et éditorialisation
 
-- Facilitation : rappeler l'heure du séminaire, rappeler les règles du séminaire, tenir la liste des sujets, s'assurer que tous sont traités et rendre visible s'ils sont traités ou non.
-- Gestion du temps : gérer un chronomètre, s'assurer qu'il est visible par tou·te·s les participant·e·s, et faire respecter les règles de gestion du temps définies plus bas.
-- Rédaction : pour permettre l'historisation des décisions et leur publicité auprès des membres non présents physiquement, les conclusions des sujets traités doivent être indiquées dans [🔒#incubateur-strategie](https://startups-detat.slack.com/messages/incubateur-strategie/).
+Au début du séminaire, chaque post-it est pitché par une présentation d'une dizaine de secondes. L'objectif est de permettre à la personne ayant le rôle de facilitation d'éditorialiser l’ordre de passage.
+
+> L'ordre de passage n’est pas un ordre de priorité ou d’importance. Il s'agit uniquement d'un moyen d’éviter les doublons de sujets (auquel cas, proposer à leurs porteurs une fusion), de créer des séquences de discussions, et d'éviter que les porteurs ne traitent tous leurs sujets d'affilée pour maximiser l'attention des participants·e·s.
+> La personne qui facilite est omnipotente sur cette éditorialisation.
 
 ## Gestion du temps
 
@@ -32,6 +33,12 @@ Tout sujet d'intérêt transverse est bienvenu. Les sujets sont proposés par r�
 - Toutes les 5 minutes, un·e timekeeper demande « qui veut passer au sujet suivant ? ». Vote à main levée à scrutin majoritaire pour passer au sujet suivant. À défaut d’atteinte du quorum ( ⎣50 %⎦ + 1 ), on relance pour 5 minutes.
 - La personne qui a proposé un sujet (et elle seulement) peut mettre au vote passage au sujet suivant pendant les 5 premières minutes.
 - Le timekeeper actionne la relance de 5 minutes toutes les 5 minutes ± 30 secondes, en trouvant le meilleur moment pour le faire (pour éviter de relancer de 5 minutes pour terminer une phrase).
+
+## Rôles nécessaires
+
+- **Facilitation** : rappeler l'heure du séminaire, rappeler les règles du séminaire, tenir la liste des sujets, s'assurer que tous sont traités et rendre visible s'ils sont traités ou non.
+- **Gestion du temps** : gérer un chronomètre, s'assurer qu'il est visible par tou·te·s les participant·e·s, et faire respecter les règles de gestion du temps définies plus bas.
+- **Rédaction** : pour permettre l'historisation des décisions et leur publicité auprès des membres non présents physiquement, les conclusions des sujets traités doivent être indiquées dans [🔒#incubateur-strategie](https://startups-detat.slack.com/messages/incubateur-strategie/).
 
 ## Amélioration continue
 
