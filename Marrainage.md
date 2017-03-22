@@ -1,10 +1,10 @@
 Je suis nouveau 👋 
 --------------------
-Un marrain viendra te voir à ton premier jour à [Mirabeau](https://github.com/sgmap/beta.gouv.fr/wiki/Locaux#mirabeau) ou quand tu te présenteras sur [Slack](https://github.com/sgmap/beta.gouv.fr/wiki/Bienvenue#je-dis-bonjour). 
+Celui qui t'a recruté est chargé de te trouver un marrain. 
+
+Ton marrain et toi ferez le tour de l'Incubateur, son portefeuille, ses membres, son histoire et son mode de fonctionnement.
 
 Le marrain est un membre de l'Incubateur depuis plus de 6 mois qui travaille sur une autre Start-up d’État que la tienne. 
-
-Vous ferez le tour de l'Incubateur, son portefeuille, ses membres, son histoire et son mode de fonctionnement.
 
 N'hésite pas à lui poser toutes les questions qui te viennent en tête, c'est son rôle 😁 
 
