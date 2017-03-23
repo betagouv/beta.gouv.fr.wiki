@@ -22,6 +22,10 @@ Je pose mes affaires
 > Service du Premier Ministre <br/>
 > 39 quai André Citroën, 75015 Paris
 
+- [Ajoute-toi](https://github.com/sgmap/beta.gouv.fr/blob/master/CONTRIBUTING.md#ajouter-un-membre-à-léquipe-incubateur) sur la page Communauté :camera:
+
+- N.B. tu seras automatiquement inscrit sur la mailing list `incubateur@beta.gouv.fr` dans les 24 h. Tu pourras aussi recevoir des rappels pour certains événements importants (renouvellement de contrat), et autres prestations de notre [secrétariat automatisé](https://github.com/sgmap/betaGouvBot).
+
 ### Slack
 
 - Se créer un compte sur notre [Slack](https://startups-detat.slack.com).
@@ -69,14 +73,9 @@ En cas de **renouvellement ou de perte** de badge, adresser une demande de renou
 
 - Lire la [[charte]] de l'Incubateur.
 
-
 ## Je dis bonjour
 
-- [Ajoute-toi](https://github.com/sgmap/beta.gouv.fr/blob/master/CONTRIBUTING.md#ajouter-un-membre-à-léquipe-incubateur) sur la page Équipe :camera:
-
 - Présente-toi sur Slack dans [`#general`](https://startups-detat.slack.com/messages/general) ou par mail à `incubateur@beta.gouv.fr` ! :wave:
-
-- N.B. tu seras automatiquement inscrit sur la mailing list `incubateur@beta.gouv.fr` dans les 24 h.
 
 - Propose une date pour un pot d'arrivée dans [`#general`](https://startups-detat.slack.com/messages/general) ou à `incubateur@beta.gouv.fr` ! :beer:
 
