@@ -39,13 +39,13 @@
 
 ### Google Calendar
 
-- Obtenir les droits d'édition de [l'agenda public de l'incubateur](https://calendar.google.com/calendar/embed?src=0ieonqap1r5jeal5ugeuhoovlg%40group.calendar.google.com&ctz=Europe/Paris) : fais ta demande sur [`#incubateur-secretaria`](https://startups-detat.slack.com/messages/secretaria).
+- Obtenir les droits d'édition de [l'agenda public de l'incubateur](https://calendar.google.com/calendar/embed?src=0ieonqap1r5jeal5ugeuhoovlg%40group.calendar.google.com&ctz=Europe/Paris) : fais ta demande sur [`#incubateur-secretaria`](https://startups-detat.slack.com/messages/secretaria).
 
 ### Badge
 
 - Faire une demande de badge d'accès à l'open-space.
 
-Envoie un mail comme ci-dessous **depuis ton adresse @beta.gouv.fr** :
+Envoie un mail comme ci-dessous **depuis ton adresse @beta.gouv.fr** :
 
 > Objet: [Demande de badge] Incubateur <br/>
 > À: dinsic-sec.sgmap@modernisation.gouv.fr <br/>
@@ -58,7 +58,7 @@ Envoie un mail comme ci-dessous **depuis ton adresse @beta.gouv.fr** :
 
 En cas de **renouvellement ou de perte** de badge, adresser une demande de renouvellement à la même adresse.
 
-- Une fois la réponse positive à l'email reçue, aller chercher son badge à l'accueil entre 11 h et 12 h.
+- Une fois la réponse positive à l'email reçue, aller chercher son badge à l'accueil entre 11 h et 12 h.
 
 ### Charte
 
@@ -71,7 +71,7 @@ En cas de **renouvellement ou de perte** de badge, adresser une demande de renou
 
 - Présente-toi sur Slack dans [`#general`](https://startups-detat.slack.com/messages/general) ou par mail à `incubateur@beta.gouv.fr` ! :wave:
 
-- N.B. tu seras automatiquement inscrit sur la mailing list `incubateur@beta.gouv.fr` dans les 24 h
+- N.B. tu seras automatiquement inscrit sur la mailing list `incubateur@beta.gouv.fr` dans les 24 h.
 
 - Propose une date pour un pot d'arrivée dans [`#general`](https://startups-detat.slack.com/messages/general) ou à `incubateur@beta.gouv.fr` ! :beer:
 
@@ -92,7 +92,7 @@ En cas de **renouvellement ou de perte** de badge, adresser une demande de renou
 
 - S'imprégner de la description qui en est faite sur [`beta.gouv.fr`](https://beta.gouv.fr/startups)
 
-- Rejoindre le ou les canaux de ta Startup dans Slack, identifiables par leur format : `startup-<nom de ta startup>[-<suffixe-optionnel>]`.
+- Rejoindre le ou les canaux de ta Startup dans Slack, identifiables par leur format : `startup-<nom de ta startup>[-<suffixe-optionnel>]`.
 
 ---
 
