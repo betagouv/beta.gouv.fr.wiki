@@ -1,4 +1,4 @@
-_Les adresses mail personnelles sont marquées comme du `code` et sont masquées sur ce document public. Demander les adresses réelles dans `#administration` sur Slack._
+_Les adresses mail personnelles sont marquées comme du `code` et sont masquées sur ce document public. Demander les adresses réelles dans `#incubateur-secretaria` sur Slack._
 
 
 Notes de frais
@@ -102,7 +102,7 @@ Cartes de visite
 Processus RH
 ==============
 
-En tant qu'agent contractuels de la fonction publiques, plusieurs rituels régissent notre relation RH à l'administration (évaluations annuelles, formation continue, renouvellement...).  
+En tant qu'agent contractuels de la fonction publiques, plusieurs rituels régissent notre relation RH à l'administration (évaluations annuelles, formation continue, renouvellement...).
 
 - La revue des cadres : Exercice annuel visant à prévoir d'éventuelles évolutions RH (renouvellement, promotion, CDIsation, départ anticipé...).
 Format = réunion avec la direction et la cellule Soutien du SGMAP + tableau des perspectives RH de chaque membre de l'équipe.
