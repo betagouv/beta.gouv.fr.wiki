@@ -1,27 +1,10 @@
-Je pose mes affaires
---------------------
+## Je pose mes affaires
 
-- [Activer l'authentification double facteur](https://github.com/settings/security) sur GitHub.
-
-> Notre organisation gagne en visibilité, plusieurs de nos dépôts sont déployés automatiquement… Bref, notre aspect DevOps combiné au fait de travailler au sein de l'État nécessite un durcissement des accès pour éviter une publication malicieuse sur un service en production.
-
-- Rejoindre l'[organisation `sgmap`](https://github.com/sgmap/).
-
-- [Rendre publique](https://help.github.com/articles/publicizing-or-hiding-organization-membership/) ton appartenance à l'organisation.
-
-> Pas obligatoire si tu préfères rester anonyme, mais montrer qu'on est nombreux a [du sens](https://emanuelfeld.github.io/blog/2016/04/27/government-github-ecosystem.html) !
-
-- Lire la [[charte]] de l'Incubateur.
-
-
-En plus je bosse pour l'incubateur interministériel ?
------------------------------------------------------
+### Compte email
 
 - Obtenir une adresse `@beta.gouv.fr`.
 
-> Demande à **@fpagnoux** ou **@Morendil**, par exemple. Tu peux avoir soit une redirection vers l'adresse mail que tu préfères utiliser, soit un vrai compte accessible par IMAP sécurisé avec jusqu'à 5G d'espace.
-
-> Si tu préfères une redirection vers une adresse gmail, pense à [configurer ton client](https://github.com/sgmap/beta.gouv.fr/wiki/Administration#configuration-gmail) pour pouvoir envoyer des mails de ton adresse `@beta.gouv.fr`.
+> Demande à **@fpagnoux** ou **@Morendil**, par exemple. Tu peux choisir une redirection vers l'adresse mail que tu préfères utiliser si tu ne souhaites pas avoir de *vrai* compte email.
 
 - Configurer la signature de ton mail `@beta.gouv.fr`.
 
@@ -34,13 +17,31 @@ En plus je bosse pour l'incubateur interministériel ?
 > Service du Premier Ministre <br/>
 > 39 quai André Citroën, 75015 Paris
 
+### Slack
+
 - Se créer un compte sur notre [Slack](https://startups-detat.slack.com).
 
 > Avec une adresse `@beta.gouv.fr`, ça devrait rouler tout seul. Sinon, demande à **@MattiSG**, par exemple.
 
-- Obtenir les droits d'édition de [l'agenda public de l'incubateur](https://calendar.google.com/calendar/embed?src=0ieonqap1r5jeal5ugeuhoovlg%40group.calendar.google.com&ctz=Europe/Paris).
+- Prendre connaissance des [conventions de nommage](https://github.com/sgmap/beta.gouv.fr/wiki/Administration#conventions-de-nommage) des canaux.
 
-> Demande à **@fpagnoux**, par exemple.
+### GitHub
+
+- [Activer l'authentification double facteur](https://github.com/settings/security) sur GitHub.
+
+> Notre organisation gagne en visibilité, plusieurs de nos dépôts sont déployés automatiquement… Bref, notre aspect DevOps combiné au fait de travailler au sein de l'État nécessite un durcissement des accès pour éviter une publication malicieuse sur un service en production.
+
+- Rejoindre l'[organisation `sgmap`](https://github.com/sgmap/) : fais ta demande sur [`#incubateur-secretaria`](https://startups-detat.slack.com/messages/secretaria).
+
+- [Rendre publique](https://help.github.com/articles/publicizing-or-hiding-organization-membership/) ton appartenance à l'organisation.
+
+> Pas obligatoire si tu préfères rester anonyme, mais montrer qu'on est nombreux a [du sens](https://emanuelfeld.github.io/blog/2016/04/27/government-github-ecosystem.html) !
+
+### Google Calendar
+
+- Obtenir les droits d'édition de [l'agenda public de l'incubateur](https://calendar.google.com/calendar/embed?src=0ieonqap1r5jeal5ugeuhoovlg%40group.calendar.google.com&ctz=Europe/Paris) : fais ta demande sur [`#incubateur-secretaria`](https://startups-detat.slack.com/messages/secretaria).
+
+### Badge
 
 - Faire une demande de badge d'accès à l'open-space.
 
@@ -51,35 +52,48 @@ Envoie un mail comme ci-dessous **depuis ton adresse @beta.gouv.fr** :
 > Cc: sgmap@beta.gouv.fr <br/>
 > Bonjour,
 > 
-> Serait-il possible de fournir un badge à _Prénom_ _Nom_, qui nous rejoint en tant que _structure de rattachement_ jusqu'au _date de fin prévue_ au sein de l’incubateur ?
+> Serait-il possible de me fournir un badge (`<Prénom> <Nom>`) ? Je rejoins l'équipe `<équipe>` du `<date de début de contrat` au `<date de fin de contrat>`.
+>
+> Cordialement,
 
 En cas de **renouvellement ou de perte** de badge, adresser une demande de renouvellement à la même adresse.
 
-Je dis bonjour
---------------
+- Une fois la réponse positive à l'email reçue, aller chercher son badge à l'accueil entre 11 h et 12 h.
 
-- [Ajoute-toi](https://github.com/sgmap/beta.gouv.fr/blob/master/CONTRIBUTING.md#ajouter-un-membre-à-léquipe-incubateur) sur la page Équipe  :camera:
-- Présente-toi sur Slack dans `#general` ou par mail à `incubateur@beta.gouv.fr` ! :wave:
-- (N.B. tu seras automatiquement inscrit sur la mailing list `incubateur@beta.gouv.fr` dans les 24h)
+### Charte
 
-> Demande à @ppezziardi ou @jdesboeufs par exemple
+- Lire la [[charte]] de l'Incubateur.
 
-- Propose une date pour un pot d'arrivée dans `#general` ou à `incubateur@beta.gouv.fr` !  :beer:
-- Et si tu as la moindre question, utilise `#incubateur-nouveaux`, demande à ton [marrain·ne](https://github.com/sgmap/beta.gouv.fr/wiki/Marrainage) :wink: ou par mail `contact@beta.gouv.fr`
+
+## Je dis bonjour
+
+- [Ajoute-toi](https://github.com/sgmap/beta.gouv.fr/blob/master/CONTRIBUTING.md#ajouter-un-membre-à-léquipe-incubateur) sur la page Équipe :camera:
+
+- Présente-toi sur Slack dans [`#general`](https://startups-detat.slack.com/messages/general) ou par mail à `incubateur@beta.gouv.fr` ! :wave:
+
+- N.B. tu seras automatiquement inscrit sur la mailing list `incubateur@beta.gouv.fr` dans les 24 h
+
+- Propose une date pour un pot d'arrivée dans [`#general`](https://startups-detat.slack.com/messages/general) ou à `incubateur@beta.gouv.fr` ! :beer:
+
+- Et si tu as la moindre question, utilise [`#incubateur-nouveaux`](https://startups-detat.slack.com/messages/incubateur-nouveaux), demande à ton [marrain·ne](https://github.com/sgmap/beta.gouv.fr/wiki/Marrainage) :wink: ou par mail `contact@beta.gouv.fr`
 
 > **ProTip** Tu vas souvent rencontrer des acronymes administratifs étranges. Pour t'aider, la commande `/trad` est disponible sur Slack ! N'hésite pas à enrichir ce glossaire partagé au fur et à mesure de tes découvertes  :wink:
 
 
-Wouhou, je commence à bosser !
-------------------------------
+## Wouhou, je commence à bosser !
 
 ### Nouvelle Startup
 
 - [Référencer la Startup](https://github.com/sgmap/beta.gouv.fr/blob/master/CONTRIBUTING.md#ajouter-une-startup) sur `beta.gouv.fr`.
-- Créer un canal dans Slack du nom de ta Startup, préfixe par `startup-`.
 
+- Créer un canal dans Slack pour ta Startup, sur le format `startup-<nom de ta startup>`.
 
 ### Startup existante
 
 - S'imprégner de la description qui en est faite sur [`beta.gouv.fr`](https://beta.gouv.fr/startups)
-- Rejoindre les deux canaux dans Slack : un du nom de la Startup préfixé par `startup-` pour les échanges internes à l'équipe, un autre suffixé de `-info` pour les sujets qui peuvent intéresser tout l'incubateur.
+
+- Rejoindre le ou les canaux de ta Startup dans Slack, identifiables par leur format : `startup-<nom de ta startup>[-<suffixe-optionnel>]`.
+
+---
+
+Pour toute autre question d'ordre administratif, merci de te référer à la page [[Administration]] ou au canal [`#incubateur-secretaria`](https://startups-detat.slack.com/messages/incubateur-secretaria).
