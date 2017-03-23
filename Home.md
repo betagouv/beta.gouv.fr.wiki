@@ -39,7 +39,7 @@ Rituels
 
 Nous nous retrouvons :
 
-- Tous les mercredis de 12h à 12h30 à Mirabeau pour le [[standup hebdomadaire]].
+- Tous les mercredis de 12h à 12h30 à Mirabeau pour le [[standup]].
 - Un mercredi sur deux de 15h à 16h30 à Mirabeau pour le [[séminaire]].
 
 Nous avons également ces opportunités régulières de lien avec le reste de l'administration :
