@@ -2,6 +2,8 @@ L’incubateur, en tant qu’organisation, est un produit vivant construit par s
 
 > _Je suis très fier de l’Incubateur_ ~ *Rousseau*
 
+[[illustrations/seminaire.jpg]]
+
 ## Horaire et lieu
 
 Un mercredi sur deux à 15h dans la [[salle canapé]] à [[Mirabeau | Locaux#mirabeau]], pour une durée variable selon le nombre de sujets.

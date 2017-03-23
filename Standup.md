@@ -1,5 +1,6 @@
 Une revue de portfolio (« le standup ») a lieu tous les mercredi à 12h00 à [[Mirabeau | Locaux]]. L'équipe prépare son intervention en affichant son actualité sur le mur des Startups d’État.
 
+[[illustrations/standup.jpg]]
 
 ## Objectif
 

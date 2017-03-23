@@ -1,4 +1,9 @@
-## Je pose mes affaires
+Tu nous rejoins ? Bienvenue à bord ! C'est l'heure de découvrir beta.gouv.fr de l'intérieur !
+
+[[illustrations/betagouv_interieur.jpg]]
+
+Je pose mes affaires
+--------------------
 
 ### Compte email
 
@@ -9,7 +14,7 @@
 - Configurer la signature de ton mail `@beta.gouv.fr`.
 
 > Suggestion :
-> 
+>
 > _Prénom Nom_ <br/>
 > Équipe _Nom de ta Startup_ <br/>
 > Incubateur de Services Numériques / beta.gouv.fr <br/>
@@ -51,7 +56,7 @@ Envoie un mail comme ci-dessous **depuis ton adresse @beta.gouv.fr** :
 > À: dinsic-sec.sgmap@modernisation.gouv.fr <br/>
 > Cc: sgmap@beta.gouv.fr <br/>
 > Bonjour,
-> 
+>
 > Serait-il possible de me fournir un badge (`<Prénom> <Nom>`) ? Je rejoins l'équipe `<équipe>` du `<date de début de contrat` au `<date de fin de contrat>`.
 >
 > Cordialement,

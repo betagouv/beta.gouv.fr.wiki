@@ -2,6 +2,8 @@ L'appartenance à la communauté `beta.gouv.fr` t'ouvre l'accès à [trois locau
 
 ## Mirabeau
 
+[[illustrations/mirabeau.jpg]]
+
 Environ 18 places dans le QG de la DINSIC, à la Tour Mirabeau, 39-43 quai André Citroën, 75015 Paris.
 
 Ouvert du lundi au vendredi au moins de 7h à 22h.
@@ -25,6 +27,8 @@ Il est préférable que vous ayez le numéro de téléphone de votre contact pou
 
 
 ## Sully
+
+[[illustrations/sully.jpg]]
 
 Environ 6 places au QG du SGMAP, au 86 allée de Bercy, 75012 Paris.
 
