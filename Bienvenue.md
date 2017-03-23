@@ -96,7 +96,6 @@ En cas de **renouvellement ou de perte** de badge, adresser une demande de renou
 ### Startup existante
 
 - S'imprégner de la description qui en est faite sur [`beta.gouv.fr`](https://beta.gouv.fr/startups)
-
 - Rejoindre le ou les canaux de ta Startup dans Slack, identifiables par leur format : `startup-<nom de ta startup>[-<suffixe-optionnel>]`.
 
 ---

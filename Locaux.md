@@ -59,13 +59,13 @@ Le local de l'incubateur est au 2<sup>ème</sup> étage, salle 230R.
 > Environ 12 places au 29 Rue de Meaux, 75019 Paris.
 >
 > Ouvert de 9h à 21h du lundi ou vendredi
-> 
+>
 > Le code de la porte extérieure est accessible dans [:lock:`#bureaux-mutinerie`](https://startups-detat.slack.com/messages/bureaux-mutinerie/).
-> 
+>
 > Le local de l'incubateur est au fond à droite de l'openspace. Ne pas hésiter à demander au comptoir à l'accueil de vous indiquer le chemin.
-> 
+>
 > Attention, un silence studieux est de mise dans l'openspace traversé pour rejoindre notre espace dédié.
-> 
+>
 > Internet :
 > - WIFI (SSID : Mutinerie) ou n'importe quelle prise ethernet dans le bureau de l'incubateur.
 > - DHCP, DNS menteur, portail captif. Les identifiants sont affichés dans l'espace.
