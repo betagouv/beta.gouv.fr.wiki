@@ -1,5 +1,7 @@
 Beta.gouv inaugure une nouvelle manière de travailler pour le service public. Nos pratiques auto-gestionnaires se fondent sur les valeurs de respect, de confiance et d'autonomie.
 
+[[illustrations/timer.jpg]]
+
 Ici, on a le droit…
 
 - de dire « je ne sais pas »
