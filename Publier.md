@@ -55,7 +55,7 @@ Typographie
 
 ### Guillemets
 
-Les guillemets français sont [`«`](http://unicode-table.com/fr/00AB/) et [`»`](http://unicode-table.com/fr/00BB/), avec des espaces insécables [` `](http://unicode-table.com/fr/00A0/) respectivement après et avant le guillemet.
+Les guillemets français sont [`«`](http://unicode-table.com/fr/00AB/) et [`»`](http://unicode-table.com/fr/00BB/), avec des espaces insécables [` `](http://unicode-table.com/fr/00A0/) (raccourci sous macOS : `⎇⇧ `). respectivement après et avant le guillemet.
 
 [Plus d'informations](https://www.noslangues-ourlanguages.gc.ca/bien-well/fra-eng/ponctuation-punctuation/guillemets-quotation-fra.html).
 
