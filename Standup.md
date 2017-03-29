@@ -19,10 +19,10 @@ Partager les avancées hebdomadaires de chaque service de manière à éviter le
 
 ### Pendant
 
-- C’est **<1 min** par **produit**, dont **5-10 sec** pour le _pitcher_
-- C’est **<1 min** par **annonce transverse**
+- Startups : c’est **<1 min** par **produit**, dont **5-10 sec** pour le _pitcher_
+- Annonces transverses : c’est **<3 min** par **personne**
 - Évitez les **acronymes**
-- **Ne comblez pas** la minute
+- **Ne comblez pas** les minutes
 - Si vous n’avez rien à dire, dites-le !
 - **Évitez le dialogue**
 
