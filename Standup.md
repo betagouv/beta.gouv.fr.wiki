@@ -21,7 +21,7 @@ Partager les avancées hebdomadaires de chaque service de manière à éviter le
 
 - Startups : c’est **<1 min** par **produit**, dont **5-10 sec** pour le _pitcher_
 - Annonces transverses : c’est **<3 min** par **personne**
-- Évitez les **acronymes**
+- Évitez les **acronymes**. Si vous ne pouvez pas, traduisez-les
 - **Ne comblez pas** les minutes
 - Si vous n’avez rien à dire, dites-le !
 - **Évitez le dialogue**
