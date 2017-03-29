@@ -22,7 +22,6 @@ Partager les avancées hebdomadaires de chaque service de manière à éviter le
 - C’est **<1 min** par **produit**, dont **5-10 sec** pour le _pitcher_
 - C’est **<1 min** par **annonce transverse**
 - Évitez les **acronymes**
-- Rappelez le **contexte** du produit
 - **Ne comblez pas** la minute
 - Si vous n’avez rien à dire, dites-le !
 - **Évitez le dialogue**
