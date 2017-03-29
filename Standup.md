@@ -4,7 +4,7 @@ Une revue de portfolio (« le standup ») a lieu tous les mercredi à 12h00 à
 
 ## Objectif
 
-Partager les avancées hebdomadaires de chaque service de manière à éviter les silos et à rester focalisé sur l'usager.
+Partager les avancées hebdomadaires de chaque service de manière à éviter les silos et à rester focalisé·e·s sur l'usager.
 
 
 ## Stand-up « How-to »
