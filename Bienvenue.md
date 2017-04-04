@@ -9,7 +9,7 @@ Je pose mes affaires
 
 - Obtenir une adresse `@beta.gouv.fr`.
 
-> Demande à **@fpagnoux** ou **@Morendil**, par exemple. Tu peux choisir une redirection vers l'adresse mail que tu préfères utiliser si tu ne souhaites pas avoir de *vrai* compte email.
+> Demande à **@fpagnoux** ou **@Morendil**, par exemple. Si tu le souhaites, tu peux choisir de rediriger tes mails vers une adresse de ton choix. Dans tous les cas, un compte mail complet avec mot de passe te sera nécessaire pour pouvoir envoyer des mails depuis ton adresse `@beta.gouv.fr`.
 
 - Configurer la signature de ton mail `@beta.gouv.fr`.
 
