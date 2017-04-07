@@ -9,7 +9,7 @@ Je pose mes affaires
 
 - Obtenir une adresse `@beta.gouv.fr`.
 
-> Demande à **@fpagnoux** ou **@Morendil**, par exemple. Si tu le souhaites, tu peux choisir de rediriger tes mails vers une adresse de ton choix. Dans tous les cas, un compte mail complet avec mot de passe te sera nécessaire pour pouvoir envoyer des mails depuis ton adresse `@beta.gouv.fr`.
+> Demande à un·e membre de l'incubateur ou envoie un email à `infra@beta.gouv.fr`. Si tu le souhaites, tu peux choisir de rediriger tes mails vers une adresse de ton choix. Dans tous les cas, un compte mail complet avec mot de passe te sera nécessaire pour pouvoir envoyer des mails depuis ton adresse `@beta.gouv.fr`.
 
 - Configurer la signature de ton mail `@beta.gouv.fr`.
 
