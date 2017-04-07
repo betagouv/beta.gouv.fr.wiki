@@ -1,4 +1,4 @@
-Tous les mercredis à 14h à [Mirabeau | Locaux], on fait le point sur les Start-up d’État en prospection. 
+Tous les mercredis à 14h à [[ Mirabeau | Locaux ]], on fait le point sur les Start-up d’État en prospection. 
 
 L'objectif est de : 
 * partager les opportunités ou les contacts entrants qui pourraient donner naissance à une Start-up d’État ,
