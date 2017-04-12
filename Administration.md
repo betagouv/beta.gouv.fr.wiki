@@ -50,34 +50,11 @@ Laissez cochée la case "Traiter comme un alias". Laissez les paramètres par d�
 Slack
 -----
 
-### Conventions de nommage
+Le Slack de l'incubateur est accessible via https://startups-detat.slack.com. Nous utilisons la version gratuite du service. Les administrateurs et _owners_ du service sont signalés sur la [liste des membres](https://startups-detat.slack.com/account/team) du chat.
 
-Voir https://github.com/sgmap/beta.wip/pull/1 pour tout l'historique de ces conventions.
+Le bot glossaire de Slack (`/trad`) est une instance de [`glossary-bot`](https://github.com/codeforamerica/glossary-bot) hébergée sur Heroku (id : glossaire-betagouvfr) sur le compte de @MattiSG.
 
-#### Préfixes
-
-Pour améliorer la découvrabilité, chaque canal est préfixé d'une catégorie.
-
-- `startup-` : canaux liés à des produits.
-- `api-` : canaux liés à des API.
-- `incubateur-` : canaux d'organisation interne.
-- `bureaux-` : canaux liés à des espaces physiques.
-- `bruit-` : canaux de discussion sans but productif.
-- `domaine-` : canaux de discussion liés à des pratiques / compétences.
-
-#### Doubles canaux des Startups
-
-Les canaux de startups sont préfixés par `startup-`. Lorsqu'ils atteignent un haut volume, un second canal est créé, du même nom suffixé par `-info`. Les membres intéressés par l'évolution du produit mais pas par ses changements quotidiens peuvent ainsi échanger sur un canal à faible volume.
-
-> Cela correspond plus à la croissance d'une startup que l'ancienne organisation qui suffixait le canal à fort volume par `-internals`.
-
-#### Nommage
-
-Les préfixes et suffixes sont séparés par des `-`. Les noms de base sont joints par des `_`.
-
-### `/trad`
-
-Le bot glossaire de Slack est une instance de [`glossary-bot`](https://github.com/codeforamerica/glossary-bot) hébergée sur Heroku (id : glossaire-betagouvfr) sur le compte de @MattiSG.
+_Plus d'informations sur [[notre usage de Slack|Slack]]._
 
 Mots de passe
 -------------
