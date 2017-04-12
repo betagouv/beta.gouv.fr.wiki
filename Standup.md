@@ -29,7 +29,7 @@ L’équipe prépare son intervention en affichant son actualité sur le mur des
 ### Pendant
 
 - Startups : c’est **<1 min** par **produit**, dont **5-10 sec** pour le _pitcher_
-- Nouveaux·elles : présentez-vous :)
+- Nouveaux·elles : **présentez-vous** :)
 - Annonces transverses : c’est **<3 min** par **personne**
 - Évitez les **acronymes**. Si vous ne pouvez pas, traduisez-les
 - **Ne comblez pas** les minutes
@@ -41,3 +41,7 @@ L’équipe prépare son intervention en affichant son actualité sur le mur des
 - **Remerciez** les participants
 - **Dialoguez**, si vous voulez, avec qui vous voulez, comme vous voulez
 - Va-t-on **manger** ?
+
+## Amélioration continue
+
+Tout ce qui est décrit ci-dessus peut être modifié en [[séminaire]].
