@@ -1,22 +1,22 @@
-L’incubateur, en tant qu’organisation, est un produit vivant construit par ses membres. La revue de portfolio, aka « le standup », en est l'instance officielle pour partager avec ses pairs sur les avancées des produits de tout·e·s et de chacun·e, aka « l'impact sur le réel », aussi bien que sur les aspects transverses et stratégiques du collectif.
+L’incubateur, en tant qu’organisation, est un produit vivant construit par ses membres. La revue de portfolio, aka « le standup », en est l’instance officielle pour partager avec ses pairs sur les avancées des produits de tout·e·s et de chacun·e, aka « l’impact sur le réel », aussi bien que sur les aspects transverses et stratégiques du collectif.
 
 [[illustrations/standup.jpg]]
 
 ## Horaire et lieu
 
-Tous les mercredis à 12h dans l'[[open space]] à [[Mirabeau | Locaux#mirabeau]], pour une durée variable selon le nombre de produits et de sujets transverses.
+Tous les mercredis à 12h dans l’[[open space]] à [[Mirabeau | Locaux#mirabeau]], pour une durée variable selon le nombre de produits et de sujets transverses.
 
 > À titre indicatif, la durée est généralement comprise entre 12 et 32 minutes.
 
 ## Objectif
 
-Partager les avancées hebdomadaires de chaque service et de l'incubateur de manière à éviter les silos et à rester focalisé·e·s sur l'usager.
+Partager les avancées hebdomadaires de chaque service et de l'incubateur de manière à éviter les silos et à rester focalisé·e·s sur l’usager.
 
-_Note : le standup n'est pas une instance de contrôle où vous faites du reporting à un·e leader quelconque. Vos cheff·e·s sont les usagers._
+_Note : le standup n’est pas une instance de contrôle où vous faites du reporting à un·e leader quelconque. Vos cheff·e·s sont les usagers._
 
 ## Stand-up « How-to »
 
-L'équipe prépare son intervention en affichant son actualité sur le mur des Startups d’État.
+L’équipe prépare son intervention en affichant son actualité sur le mur des Startups d’État.
 
 ### Avant
 - Collez vos **post-its** avant midi :
@@ -29,6 +29,7 @@ L'équipe prépare son intervention en affichant son actualité sur le mur des S
 ### Pendant
 
 - Startups : c’est **<1 min** par **produit**, dont **5-10 sec** pour le _pitcher_
+- Nouveaux·elles : présentez-vous :)
 - Annonces transverses : c’est **<3 min** par **personne**
 - Évitez les **acronymes**. Si vous ne pouvez pas, traduisez-les
 - **Ne comblez pas** les minutes
