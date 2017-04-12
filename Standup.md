@@ -1,13 +1,20 @@
-Une revue de portfolio (« le standup ») a lieu tous les mercredi à 12h00 à [[Mirabeau | Locaux]]. L'équipe prépare son intervention en affichant son actualité sur le mur des Startups d’État.
+L’incubateur, en tant qu’organisation, est un produit vivant construit par ses membres. La revue de portfolio, aka « le standup », en est l'instance officielle pour partager avec ses pairs sur les avancées des produits de tout·e·s et de chacun·e, aka « l'impact sur le réel », aussi bien que sur les aspects transverses et stratégiques du collectif.
 
 [[illustrations/standup.jpg]]
 
+## Horaire et lieu
+
+> À titre indicatif, la durée est généralement comprise entre 12 et 32 minutes.
+
 ## Objectif
 
-Partager les avancées hebdomadaires de chaque service de manière à éviter les silos et à rester focalisé·e·s sur l'usager.
+Partager les avancées hebdomadaires de chaque service et de l'incubateur de manière à éviter les silos et à rester focalisé·e·s sur l'usager.
 
+_Note : le standup n'est pas une instance de contrôle où vous faites du reporting à un·e leader quelconque. Vos cheff·e·s sont les usagers._
 
 ## Stand-up « How-to »
+
+L'équipe prépare son intervention en affichant son actualité sur le mur des Startups d’État.
 
 ### Avant
 - Collez vos **post-its** avant midi :
