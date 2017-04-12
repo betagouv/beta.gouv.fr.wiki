@@ -42,6 +42,12 @@ L’équipe prépare son intervention en affichant son actualité sur le mur des
 - **Dialoguez**, si vous voulez, avec qui vous voulez, comme vous voulez
 - Va-t-on **manger** ?
 
+## Rôles nécessaires
+
+- **Facilitation** : animer le standup, en rappeler les règles et les faire respecter
+- **Gestion du temps** : gérer un chronomètre, s'assurer qu'il est visible par tou·te·s les participant·e·s
+- **Comptabilisation** : écrire sur les « Standup Stats » l'heure de début, le nombre de participants et de produits, et cetera
+
 ## Amélioration continue
 
 Tout ce qui est décrit ci-dessus peut être modifié en [[séminaire]].
