@@ -32,4 +32,6 @@ _Voir https://github.com/sgmap/beta.wip/pull/1 pour tout l'historique de ces con
 
 ## `/trad`
 
-Le bot glossaire de Slack est une instance de [`glossary-bot`](https://github.com/codeforamerica/glossary-bot) hébergée sur Heroku (id : glossaire-betagouvfr) sur le compte de @MattiSG.
+Pour documenter les acronymes administratifs étranges, la commande /trad est disponible sur Slack ! N'hésite pas à enrichir ce glossaire partagé au fur et à mesure de tes découvertes :wink:
+
+_Le bot glossaire de Slack est une instance de [`glossary-bot`](https://github.com/codeforamerica/glossary-bot) hébergée sur Heroku (id : glossaire-betagouvfr) sur le compte de @MattiSG._
