@@ -35,3 +35,21 @@ _Voir https://github.com/sgmap/beta.wip/pull/1 pour tout l'historique de ces con
 Pour documenter les acronymes administratifs étranges, la commande /trad est disponible sur Slack ! N'hésite pas à enrichir ce glossaire partagé au fur et à mesure de tes découvertes :wink:
 
 _Le bot glossaire de Slack est une instance de [`glossary-bot`](https://github.com/codeforamerica/glossary-bot) hébergée sur Heroku (id : glossaire-betagouvfr) sur le compte de @MattiSG._
+
+## Partager les succès 🚀 
+
+Pour partager une avancée, un succès ou une release avec le reste de l'incubateur, postez un petit message dans [#general](https://startups-detat.slack.com/messages/general) – en ajoutant une `:rocket:` 🚀 au début du texte.
+
+Pas besoin d’être bien long ; c'est juste pour signaler aux autres ce dont vous êtes heureux ou fier (et pour recueillir les applaudissements).
+
+Par exemple :
+
+- 🚀 _Les utilisateurs du site peuvent enfin modifier leur adresse email de contact._
+- 🚀 _On a sorti OpenFisca 9, avec la nouvelle version de l’API web et les données du RSI_
+- 🚀 _Nos affiches sont visibles dans le métro depuis ce matin !_
+- 🚀 _C’est confirmé, Eva nous rejoindra en mars comme data-scientist_
+
+Évidemment ne pas hésiter à rajouter ensuite un lien, une photo, une capture d'écran, un gif animé, etc.
+
+_Cette convention est encore neuve, et en cours d'expérimentation (avril 2017).<br>
+Plus de détails [par ici](http://kemenaran.winosx.com/posts/partager-les-succes/)._
