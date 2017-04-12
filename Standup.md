@@ -30,7 +30,7 @@ L’équipe prépare son intervention en affichant son actualité sur le mur des
 
 - Startups : c’est **<1 min** par **produit**, dont **5-10 sec** pour le _pitcher_
 - Nouveaux·elles : **présentez-vous** :)
-- Annonces transverses : c’est **<3 min** par **personne**
+- Annonces transverses : c’est **<10 min** par **incubateur**
 - Évitez les **acronymes**. Si vous ne pouvez pas, traduisez-les
 - **Ne comblez pas** les minutes
 - Si vous n’avez rien à dire, dites-le !
