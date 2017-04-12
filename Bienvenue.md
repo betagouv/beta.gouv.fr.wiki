@@ -32,7 +32,7 @@ Je pose mes affaires
 
 > Avec une adresse `@beta.gouv.fr`, ça devrait rouler tout seul. Sinon, demande à **@MattiSG**, par exemple.
 
-- Prendre connaissance des [conventions de nommage](https://github.com/sgmap/beta.gouv.fr/wiki/Administration#conventions-de-nommage) des canaux.
+- Prendre connaissance des [conventions de nommage](https://github.com/sgmap/beta.gouv.fr/wiki/Slack#conventions-de-nommage-des-canaux) des canaux de discussion.
 
 ### GitHub
 
