@@ -36,7 +36,7 @@ On parle de personne « en situation de [handicap](http://www.legifrance.gouv.f
 Syntaxe
 -------
 
-### Construction épicène
+### Écriture épicène
 
 Nos outils s'adressent à tou·te·s les citoyen·ne·s, mais la langue française impose souvent de faire des choix de genre (féminin ou masculin), avec une préférence pour le masculin « qui l'emporte » dans un groupe.
 
