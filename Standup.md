@@ -8,7 +8,7 @@ Tous les mercredis à 12h dans l’[[open space]] à [[Mirabeau | Locaux#mirabea
 
 > À titre indicatif, la durée est généralement comprise entre 12 et 32 minutes.
 
-## Objectif
+## Stand-up « Why »
 
 Partager les avancées hebdomadaires de chaque service et de l'incubateur de manière à éviter les silos et à rester focalisé·e·s sur l’usager.
 
@@ -25,16 +25,16 @@ L’équipe prépare son intervention en affichant son actualité sur le mur des
 - Vous n’êtes pas là ? Faites passer votre message sur Slack
 - **Présentez le mur** aux nouveaux·elles
 - Dites **bonjour** aux nouveaux·elles
+- Invitez les nouveaux·elles à se présenter
+- Nouveaux·elles : **présentez-vous** :)
 
 ### Pendant
 
-- Startups : c’est **<1 min** par **produit**, dont **5-10 sec** pour le _pitcher_
-- Nouveaux·elles : **présentez-vous** :)
-- Annonces transverses : c’est **<10 min**, tout le monde compris
+- Startups : c’est **30s-1m** par **produit**, dont **5-10s** pour le _pitcher_
+- Annonces transverses : c’est **5-10m**, tout le monde compris
 - Évitez les **acronymes**. Si vous ne pouvez pas, traduisez-les
-- **Ne comblez pas** les minutes
 - Si vous n’avez rien à dire, dites-le !
-- **Évitez le dialogue**
+- **Évitez le dialogue** pendant le standup
 
 ### Après
 
@@ -46,7 +46,9 @@ L’équipe prépare son intervention en affichant son actualité sur le mur des
 
 - **Facilitation** : animer le standup, en rappeler les règles et les faire respecter
 - **Gestion du temps** : gérer un chronomètre, s'assurer qu'il est visible par tou·te·s les participant·e·s
-- **Comptabilisation** : écrire sur les « Standup Stats » l'heure de début, le nombre de participants et de produits, et cetera
+- **Comptabilisation** : écrire sur les « Standup Stats » le nombre de participants, de produits, le temps passé sur les produits et le temps total
+
+_Note : les stats nous permettent d'améliorer l'expérience du standup en continu._
 
 ## Amélioration continue
 
