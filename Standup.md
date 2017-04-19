@@ -30,8 +30,9 @@ L’équipe prépare son intervention en affichant son actualité sur le mur des
 
 ### Pendant
 
-- Startups : c’est **30s-1m** par **produit**, dont **5-10s** pour le _pitcher_
-- Annonces transverses : c’est **5-10m**, tout le monde compris
+- Startups : c’est au max **1m** par **produit**, dont **5-10s** pour le _pitcher_
+- Pensez à préparer votre pitch et vos sujets à l'avance
+- Annonces transverses : c’est au max **5m**, tout le monde compris
 - Évitez les **acronymes**. Si vous ne pouvez pas, traduisez-les
 - Si vous n’avez rien à dire, dites-le !
 - **Évitez le dialogue** pendant le standup
