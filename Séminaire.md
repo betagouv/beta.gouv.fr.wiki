@@ -42,6 +42,10 @@ Au début du séminaire, chaque post-it est pitché par une présentation d'une 
 - **Gestion du temps** : gérer un chronomètre, s'assurer qu'il est visible par tou·te·s les participant·e·s, et faire respecter les règles de gestion du temps définies plus bas.
 - **Rédaction** : pour permettre l'historisation des décisions et leur publicité auprès des membres non présents physiquement, les conclusions des sujets traités doivent être indiquées dans [🔒#incubateur-strategie](https://startups-detat.slack.com/messages/incubateur-strategie/).
 
+_Note #1 : si vous facilitez le séminaire, vous serez probablement contraint·e de ne pas pouvoir participer._
+
+_Note #2 : assurez-vous que le timer soit visible pour tout le monde._
+
 ## Amélioration continue
 
 Tout ce qui est décrit ci-dessus peut être modifié en séminaire.
