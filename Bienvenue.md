@@ -52,7 +52,17 @@ Je pose mes affaires
 
 ### Badge
 
-- Faire une demande de badge d'accès à l'open-space.
+Dans les locaux administratifs, il faut montrer patte blanche à l'accueil: c'est le cas de notre open-space à la Tour Mirabeau. Si tu es amené à venir souvent, tu peux aussi demander un badge pour accélérer l'accès. Il y a deux façons de demander un badge.
+
+- (Version beta.) Laisse le secrétariat virtuel s'en occuper
+
+Quand tu créées ta [fiche personnelle](https://github.com/sgmap/beta.gouv.fr/blob/master/CONTRIBUTING.md#ajouter-un-membre-à-léquipe-incubateur), renseigne le champ idoine comme suit: `office: dinsic`. Dans les 24h suivant la publication de ta fiche sur [la page Communauté](https://beta.gouv.fr/communaute), un mail sera envoyé à l'accueil de la Tour. Tu recevras une réponse et devras ensuite te présenter au rez-de chaussée de 11h à 12h ou de 15h à 16h pour qu'on te fasse dire "cheese" devant l'appareil photo.
+
+En cas de renouvellement, il suffit de mettre à jour ta fiche avec ta nouvelle date de fin de contrat.
+
+_Cette procédure est implémentée depuis peu dans betaGouvBot, le secrétariat virtuel de l'Incubateur, tu sers donc de cobaye: merci de prévenir @Morendil sur Slack, channel #incubateur-secretaria, pour qu'on puisse observer comment ça fonctionne, et d'être indulgent s'il y a un bug._
+
+- (A l'ancienne.) Faire une demande par mail
 
 Envoie un mail comme ci-dessous **depuis ton adresse @beta.gouv.fr** :
 
@@ -67,7 +77,7 @@ Envoie un mail comme ci-dessous **depuis ton adresse @beta.gouv.fr** :
 
 En cas de **renouvellement ou de perte** de badge, adresser une demande de renouvellement à la même adresse.
 
-- Une fois la réponse positive à l'email reçue, aller chercher son badge à l'accueil entre 11 h et 12 h.
+- Une fois la réponse positive à l'email reçue, aller chercher son badge à l'accueil comme indiqué ci-dessus.
 
 ### Charte
 
