@@ -56,9 +56,13 @@ Dans les locaux administratifs, il faut montrer patte blanche à l'accueil: c'es
 
 - (Version beta.) Laisse le secrétariat virtuel s'en occuper
 
-Quand tu créées ta [fiche personnelle](https://github.com/sgmap/beta.gouv.fr/blob/master/CONTRIBUTING.md#ajouter-un-membre-à-léquipe-incubateur), renseigne le champ idoine comme suit: `office: dinsic`. Dans les 24h suivant la publication de ta fiche sur [la page Communauté](https://beta.gouv.fr/communaute), un mail sera envoyé à l'accueil de la Tour. Tu recevras une réponse et devras ensuite te présenter au rez-de chaussée de 11h à 12h ou de 15h à 16h pour qu'on te fasse dire "cheese" devant l'appareil photo.
+Il faut au préalable avoir créé ta [fiche personnelle](https://github.com/sgmap/beta.gouv.fr/blob/master/CONTRIBUTING.md#ajouter-un-membre-à-léquipe-incubateur) et que tu ais rejoint Slack (sinon, tu peux demander à quelqu'un qui est inscrit sur Slack).
 
-En cas de renouvellement, il suffit de mettre à jour ta fiche avec ta nouvelle date de fin de contrat.
+Sur le channel #incubateur-secretaria (afin qu'on puisse tracer les demandes et pour éviter de polluer les autres channels), tape la commande `/badge prenom.nom`
+
+Un mail sera envoyé à l'accueil de la Tour. A partir du lendemain, tu pourras te présenter au rez-de chaussée de 11h à 12h ou de 15h à 16h pour qu'on te fasse dire "cheese" devant l'appareil photo.
+
+En cas de renouvellement, il suffit de mettre à jour ta fiche avec ta nouvelle date de fin de contrat et d'exécuter la même commande.
 
 _Cette procédure est implémentée depuis peu dans betaGouvBot, le secrétariat virtuel de l'Incubateur, tu sers donc de cobaye: merci de prévenir @Morendil sur Slack, channel #incubateur-secretaria, pour qu'on puisse observer comment ça fonctionne, et d'être indulgent s'il y a un bug._
 
