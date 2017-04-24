@@ -58,7 +58,9 @@ Dans les locaux administratifs, il faut montrer patte blanche à l'accueil: c'es
 
 Il faut au préalable avoir créé ta [fiche personnelle](https://github.com/sgmap/beta.gouv.fr/blob/master/CONTRIBUTING.md#ajouter-un-membre-à-léquipe-incubateur) et que tu ais rejoint Slack (sinon, tu peux demander à quelqu'un qui est inscrit sur Slack).
 
-Sur le channel #incubateur-secretaria (afin qu'on puisse tracer les demandes et pour éviter de polluer les autres channels), tape la commande `/badge prenom.nom`
+Sur le channel #incubateur-secretaria (afin qu'on puisse tracer les demandes et pour éviter de polluer les autres channels), tape la commande ci-dessous en remplaçant `prenom.nom` par ton identifiant:
+
+`/badge <prenom.nom>`
 
 Un mail sera envoyé à l'accueil de la Tour. A partir du lendemain, tu pourras te présenter au rez-de chaussée de 11h à 12h ou de 15h à 16h pour qu'on te fasse dire "cheese" devant l'appareil photo.
 
