@@ -7,7 +7,7 @@
 * Qui a compris la démarche de construction avec une bêta au bout de 6 mois + des retours quanti et quali qui prouvent (ou pas) qu’il y a un marché.
 * Qui s’engage à revoir la Startup 6 mois après son lancement pour décider de quitter ou doubler l’investissement, à la vue des retours d’usage qualitatifs et quantitatifs de la version bêta.
 
-# On a un intrapreneur
+## On a un intrapreneur
 Ces conditions issues de l’article de blog [Intrapreneur de Startup d’Etat : les conditions du succès](https://beta.gouv.fr/2017/03/06/intrapreneur-les-conditions-du-succes.html)
 
 * Elle est opiniâtre et tenace.
