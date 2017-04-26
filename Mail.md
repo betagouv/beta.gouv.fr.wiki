@@ -12,7 +12,7 @@ Si tu n'as pas de redirection, tu peux consulter tes mails sur [RoundCube](https
 
 Configure un compte d'envoi sur ton client mail, en le reliant au serveur `mail.ovh.net` avec ton adresse mail comme identifiant et le mot de passe que tu as choisi à la création.
 
-## Configurer la signature de ton mail `@beta.gouv.fr`.
+## Configurer la signature de ton mail @beta.gouv.fr
 
 > Suggestion :
 >
