@@ -11,3 +11,14 @@ Si tu n'as pas de redirection, tu peux consulter tes mails sur [RoundCube](https
 ## Envoyer des mails
 
 Configure un compte d'envoi sur ton client mail, en le reliant au serveur `ssl0.ovh.net` avec ton adresse mail comme identifiant et le mot de passe que tu as choisi à la création.
+
+## Configurer la signature de ton mail `@beta.gouv.fr`.
+
+> Suggestion :
+>
+> _Prénom Nom_ <br/>
+> Équipe _Nom de ta Startup_ <br/>
+> Incubateur de Services Numériques / beta.gouv.fr <br/>
+> Secrétariat Général pour la Modernisation de l'Action Publique <br/>
+> Service du Premier Ministre <br/>
+> 39 quai André Citroën, 75015 Paris
