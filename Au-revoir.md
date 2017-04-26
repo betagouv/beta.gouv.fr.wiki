@@ -13,8 +13,6 @@ Checklist de départ
 
 - [ ] Rejoindre la team `alumni` sur l'[organisation SGMAP](https://github.com/sgmap) de GitHub et quitter toute les autres.
 
-- [ ] Te retirer de la liste de diffusion `incubateur` et rejoindre la liste `alumni`.
-
 - [ ] Te retirer les droits d'écriture de [l'agenda public de l'incubateur](https://calendar.google.com/calendar/embed?src=0ieonqap1r5jeal5ugeuhoovlg%40group.calendar.google.com&ctz=Europe/Paris).
 
 - [ ] Faire un debrief d'une demi-heure de ton passage à l'Incubateur avec un·e permanent·e, pour qu'on puisse s'améliorer.
