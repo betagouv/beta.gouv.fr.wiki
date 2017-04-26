@@ -7,20 +7,9 @@ Je pose mes affaires
 
 ### Compte email
 
-- Obtenir une adresse `@beta.gouv.fr`.
+- Obtenir une [adresse](https://github.com/sgmap/beta.gouv.fr/wiki/Mail) `@beta.gouv.fr`.
 
-> Demande à un·e membre de l'incubateur ou envoie un email à `infra@beta.gouv.fr`. Si tu le souhaites, tu peux choisir de rediriger tes mails vers une adresse de ton choix. Dans tous les cas, un compte mail complet avec mot de passe te sera nécessaire pour pouvoir envoyer des mails depuis ton adresse `@beta.gouv.fr`.
-
-- Configurer la signature de ton mail `@beta.gouv.fr`.
-
-> Suggestion :
->
-> _Prénom Nom_ <br/>
-> Équipe _Nom de ta Startup_ <br/>
-> Incubateur de Services Numériques / beta.gouv.fr <br/>
-> Secrétariat Général pour la Modernisation de l'Action Publique <br/>
-> Service du Premier Ministre <br/>
-> 39 quai André Citroën, 75015 Paris
+> Demande à un·e membre de l'incubateur ou envoie un email à `infra@beta.gouv.fr`.
 
 - [Ajoute-toi](https://github.com/sgmap/beta.gouv.fr/blob/master/CONTRIBUTING.md#ajouter-un-membre-à-léquipe-incubateur) sur la page Communauté :camera:
 
