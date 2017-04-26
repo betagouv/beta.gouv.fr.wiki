@@ -6,11 +6,11 @@ Ton adresse peut être une redirection ou un compte à part entière. La différ
 
 Si tu as opté pour une redirection, tes mails sont retransmis à ton adresse principale.
 
-Si tu n'as pas de redirection, tu peux consulter tes mails sur [RoundCube](https://mail.ovh.net/roundcube/) ou connecter un client mail en IMAP sur le serveur `ssl0.ovh.net` avec ton adresse mail comme identifiant et le mot de passe que tu as choisi à la création.
+Si tu n'as pas de redirection, tu peux consulter tes mails sur [RoundCube](https://mail.ovh.net/roundcube/) ou connecter un client mail en IMAP sur le serveur `mail.ovh.net` avec ton adresse mail comme identifiant et le mot de passe que tu as choisi à la création.
 
 ## Envoyer des mails
 
-Configure un compte d'envoi sur ton client mail, en le reliant au serveur `ssl0.ovh.net` avec ton adresse mail comme identifiant et le mot de passe que tu as choisi à la création.
+Configure un compte d'envoi sur ton client mail, en le reliant au serveur `mail.ovh.net` avec ton adresse mail comme identifiant et le mot de passe que tu as choisi à la création.
 
 ## Configurer la signature de ton mail `@beta.gouv.fr`.
 
