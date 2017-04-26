@@ -30,11 +30,9 @@ Les préfixes et suffixes sont séparés par des `-`. Les noms de base sont join
 
 _Voir https://github.com/sgmap/beta.wip/pull/1 pour tout l'historique de ces conventions._
 
-## `/trad`
+## Commandes
 
-Pour documenter les acronymes administratifs étranges, la commande /trad est disponible sur Slack ! N'hésite pas à enrichir ce glossaire partagé au fur et à mesure de tes découvertes :wink:
-
-_Le bot glossaire de Slack est une instance de [`glossary-bot`](https://github.com/codeforamerica/glossary-bot) hébergée sur Heroku (id : glossaire-betagouvfr) sur le compte de @MattiSG._
+Nous avons créé des [commandes](https://github.com/sgmap/beta.gouv.fr/wiki/Slack-et-ses-commandes) pour nous faciliter la vie.
 
 ## Partager les succès 🚀 
 
