@@ -7,9 +7,9 @@ Je pose mes affaires
 
 ### Compte email
 
-- Obtenir une [adresse](https://github.com/sgmap/beta.gouv.fr/wiki/Mail) `@beta.gouv.fr`.
+- Obtenir une adresse `@beta.gouv.fr`.
 
-> Demande à un·e membre de l'incubateur ou envoie un email à `infra@beta.gouv.fr`.
+> Demande à un·e membre de l'incubateur ou envoie un email à `infra@beta.gouv.fr` après avoir découvert [comment fonctionnera ton adresse mail](https://github.com/sgmap/beta.gouv.fr/wiki/Mail) (spoiler: tout à fait normalement, mais il y a un choix à faire).
 
 - [Ajoute-toi](https://github.com/sgmap/beta.gouv.fr/blob/master/CONTRIBUTING.md#ajouter-un-membre-à-léquipe-incubateur) sur la page Communauté :camera:
 
