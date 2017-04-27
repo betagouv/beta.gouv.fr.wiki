@@ -22,7 +22,7 @@ Ces conditions issues de l’article de blog [Intrapreneur de Startup d’Etat :
 
 ## On a un bon problème
 * Qui est une douleur perçue par l’usager du service public, c’est-à-dire qui impacte directement le citoyen
-* Pour lequel le numérique est un levier puissant, c'est à dire qui permettrait à l’administration de mieux servir le citoyen
+* Pour lequel le numérique est un levier puissant, c’est-à-dire qui permettrait à l’administration de mieux servir le citoyen
 * Avec des incertitudes et des risques qui sont plus forts que dans les projets habituels de la structure :
     * incertitudes sur l’usage
     * incertitudes sur l’impact
