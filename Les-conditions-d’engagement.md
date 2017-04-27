@@ -1,4 +1,4 @@
-# Les Conditions d’engagement d’une Startup d’État – Une Startup d'Etat peut être lancée si
+# Les Conditions d’engagement d’une Startup d’État – Une Startup d’État peut être lancée si
 
 ## On a un sponsor
 * De niveau Directeur d’Administration Centrale ou Directeur Général des Services dans les Collectivités. Le sponsoring d'un élu (resp. Ministre ou Maire/Président) est un plus, mais pas une condition suffisante, car il ne pourra pas réellement protéger l'initiative dans l'administration.
