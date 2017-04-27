@@ -2,7 +2,7 @@
 
 ## On a un sponsor
 * De niveau Directeur d’Administration Centrale ou Directeur Général des Services dans les Collectivités. Le sponsoring d'un élu (resp. Ministre ou Maire/Président) est un plus, mais pas une condition suffisante, car il ne pourra pas réellement protéger l'initiative dans l'administration.
-* Qui autorise et garantit l’autonomie et la liberté dans : l’organisation et la gouvernance de la Startup, les choix produit, technique et marketing. Autonomie et liberté à condition que l’équipe poursuit l’objet de la Startup (cf la partie irritant/problème dans la fiche produit). Concrètement l’intrapreneur rapporte directement au sponsor plutôt qu’à sa hiérarchie habituelle dans le cadre de la Startup.
+* Qui autorise et garantit l’autonomie et la liberté dans le respect du but convenu : l’organisation et la gouvernance de la Startup, les choix produit, technique et marketing. Concrètement l’intrapreneur rapporte directement au sponsor plutôt qu’à sa hiérarchie habituelle dans le cadre de la Startup.
 * Qui communique largement dans sa structure sur la Startup d’État comme nouvelle façon de faire du logiciel au service du citoyen + explique et rappelle quand c’est nécessaire cette autonomie.
 * Qui a compris la démarche de construction avec une bêta au bout de 6 mois + des retours quanti et quali qui prouvent (ou pas) qu’il y a un marché.
 * Qui s’engage à revoir la Startup 6 mois après son lancement pour décider de quitter ou doubler l’investissement, à la vue des retours d’usage qualitatifs et quantitatifs de la version bêta.
