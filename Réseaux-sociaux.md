@@ -32,7 +32,7 @@ La solution est d’entrer en contact, via le service communication du SGMAP, av
 
 Cette ligne éditoriale détaille à la fois votre stratégie (ce que vous publiez, pourquoi vous le publiez, à quelle fréquence, votre public…) et votre ton (quel style vous adoptez, quels contenus vous préférez…). Il est aussi important de préciser quel but vous souhaitez atteindre à travers vos réseaux sociaux et comment ils s’inscrivent dans votre projet.
 
-> Ne vous lancez pas dans cette étape tête baissée ! Prenez d’abord contact avec une autre startup d’État qui a fait certifier ses comptes pour avoir son retour d’expérience. Je vous recommande également de faire appel à un expert des réseaux sociaux pour définir votre ligne éditoriale. Vous gagnerez du temps à demander à quelqu'un du milieu son aide, surtout si les réseaux sociaux ne sont pas votre spécialité - Sylvain, suite à la certification des comptes de Mes Aides
+> Ne vous lancez pas dans cette étape tête baissée ! Prenez d’abord contact avec une autre Startup d’État qui a fait certifier ses comptes pour avoir son retour d’expérience. Je vous recommande également de faire appel à un expert des réseaux sociaux pour définir votre ligne éditoriale. Vous gagnerez du temps à demander à quelqu'un du milieu son aide, surtout si les réseaux sociaux ne sont pas votre spécialité - Sylvain, suite à la certification des comptes de Mes Aides
 
 
 Pour Facebook :
