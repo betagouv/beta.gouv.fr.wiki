@@ -24,6 +24,8 @@ Twitter
 
 Si les réseaux sociaux de votre projet prennent de plus en plus d’importance ou sont menacés par des usurpateurs, alors une certification est peut-être une solution. Elle consiste à demander aux équipes de modération de vos réseaux sociaux de vérifier votre identité. Vous obtenez alors un signe distinctif visuel, comme un badge bleu sur Twitter, assurant les utilisateurs que vous êtes le bon interlocuteur pour votre Startup d’État sur cette plateforme.
 
+> Une veille régulière de votre renommée est un bon moyen de savoir si quelqu'un essaie de se faire passer pour votre startup d'Etat. Par exemple, faites une recherche avec le nom de votre projet dans le moteur de recherche d'un réseau : si vous découvrez des comptes aux noms approchants, faites très attention.
+
 ### Comment faire certifier vos comptes ?
 
 La plupart des réseaux possèdent un formulaire à remplir pour demander la certification. Cependant, une Startup d’État n’étant pas une entreprise, l’obtenir peut demander des efforts supplémentaires.
