@@ -22,11 +22,11 @@ Twitter
 ## Certification des comptes des réseaux sociaux
 ### Pourquoi faire certifier vos comptes ?
 
-Si les réseaux sociaux de votre projet prennent de plus en plus d’importance ou sont menacés par des usurpateurs, alors une certification est peut-être une solution. Elle consiste à demander aux équipes de modération de vos réseaux sociaux de vérifier votre identité. Vous obtenez alors un signe distinctif visuel, comme un badge bleu sur Twitter, assurant les utilisateurs que vous êtes le bon interlocuteur pour votre stratup d’État sur cette plateforme.
+Si les réseaux sociaux de votre projet prennent de plus en plus d’importance ou sont menacés par des usurpateurs, alors une certification est peut-être une solution. Elle consiste à demander aux équipes de modération de vos réseaux sociaux de vérifier votre identité. Vous obtenez alors un signe distinctif visuel, comme un badge bleu sur Twitter, assurant les utilisateurs que vous êtes le bon interlocuteur pour votre Startup d’État sur cette plateforme.
 
 ### Comment faire certifier vos comptes ?
 
-La plupart des réseaux possèdent un formulaire à remplir pour demander la certification. Cependant, une stratup d’État n’étant pas une entreprise, l’obtenir peut demander des efforts supplémentaires.
+La plupart des réseaux possèdent un formulaire à remplir pour demander la certification. Cependant, une Startup d’État n’étant pas une entreprise, l’obtenir peut demander des efforts supplémentaires.
 
 La solution est d’entrer en contact, via le service communication du SGMAP, avec le SIG, pour faire votre demande de certification. Pour appuyer votre cas, il est nécessaire de présenter votre ligne éditoriale et de la commenter.
 
