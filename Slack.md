@@ -36,7 +36,7 @@ Nous avons créé des [commandes](https://github.com/sgmap/beta.gouv.fr/wiki/Sla
 
 ## Partager les succès 🚀 
 
-Pour partager une avancée, un succès ou une release avec le reste de l'incubateur, postez un petit message dans [#general](https://startups-detat.slack.com/messages/general) – en ajoutant une `:rocket:` 🚀 au début du texte.
+Pour partager une avancée, un succès ou une release avec le reste de l'incubateur, postez un petit message dans [#incubateur-annonces](https://startups-detat.slack.com/messages/incubateur-annonces) – en ajoutant une `:rocket:` 🚀 au début du texte.
 
 Pas besoin d’être bien long ; c'est juste pour signaler aux autres ce dont vous êtes heureux ou fier (et pour recueillir les applaudissements).
 
