@@ -13,7 +13,8 @@ Pour améliorer la découvrabilité, chaque canal est préfixé d'une catégorie
 
 - `startup-` : canaux liés à des produits.
 - `api-` : canaux liés à des API.
-- `incubateur-` : canaux d'organisation interne.
+- `incubateur-` : canaux d'organisation interne à l'Incubateur.
+- `etalab-` : canaux d'organisation interne à Étalab.
 - `bureaux-` : canaux liés à des espaces physiques.
 - `bruit-` : canaux de discussion sans but productif.
 - `domaine-` : canaux de discussion liés à des pratiques / compétences.
