@@ -36,7 +36,9 @@ _Voir https://github.com/sgmap/beta.wip/pull/1 pour tout l'historique de ces con
 
 Nous avons créé des [commandes](https://github.com/sgmap/beta.gouv.fr/wiki/Slack-et-ses-commandes) pour nous faciliter la vie.
 
-## Partager les succès 🚀 
+## Conventions emojis
+
+### 🚀 : succès !
 
 Pour partager une avancée, un succès ou une release avec le reste de l'incubateur, postez un petit message dans [#incubateur-annonces](https://startups-detat.slack.com/messages/incubateur-annonces) – en ajoutant une `:rocket:` 🚀 au début du texte.
 
@@ -44,10 +46,10 @@ Pas besoin d’être bien long ; c'est juste pour signaler aux autres ce dont vo
 
 Par exemple :
 
-- 🚀 _Les utilisateurs du site peuvent enfin modifier leur adresse email de contact._
-- 🚀 _On a sorti OpenFisca 9, avec la nouvelle version de l’API web et les données du RSI_
-- 🚀 _Nos affiches sont visibles dans le métro depuis ce matin !_
-- 🚀 _C’est confirmé, Eva nous rejoindra en mars comme data-scientist_
+> - 🚀 _Les utilisateurs du site peuvent enfin modifier leur adresse email de contact._
+> - 🚀 _On a sorti OpenFisca 9, avec la nouvelle version de l’API web et les données du RSI_
+> - 🚀 _Nos affiches sont visibles dans le métro depuis ce matin !_
+> - 🚀 _C’est confirmé, Eva nous rejoindra en mars comme data-scientist_
 
 Évidemment ne pas hésiter à rajouter ensuite un lien, une photo, une capture d'écran, un gif animé, etc.
 
@@ -55,3 +57,14 @@ Pour recevoir une notification de Slack à chaque "🚀", vous pouvez également
 
 _Cette convention est encore neuve, et en cours d'expérimentation (avril 2017).<br>
 Plus de détails [par ici](http://kemenaran.winosx.com/posts/partager-les-succes/)._
+
+### 💩 : négativité inutile.
+
+Pour faire remarquer qu’un message peut être interprété comme particulièrement négatif, voire qu’il serait dommageable pour le collectif que ce qui a été écrit soit cité, une réaction par 💩 permet de signaler à son auteur qu’on se sent mal à l’aise avec le texte. Il s’agit d'une évaluation personnelle, et l'usage recommandé en est la réaction, afin de ne pas détourner la conversation sur le fond mais de suggérer une amélioration de la forme.
+
+Par exemple :
+
+> les informaticiens de la DRFTAPS sont vraiment des abrutis, ils ont encore réussi à planter le serveur de leur API, ÇA ME SAOULE
+> +💩
+>
+> → le serveur de l'API de la DRFTAPS est encore en rade, ÇA ME SAOULE _(edited)_
