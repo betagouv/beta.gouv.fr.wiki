@@ -20,6 +20,8 @@ Ces conditions issues de l’article de blog [Intrapreneur de Startup d’Etat :
 * Il sait se remettre en question.
 * C’est une empêcheuse de tourner en rond, mais avec le sourire.
 
+Un bon moyen de l'identifier consiste à [[organiser un hackathon]].
+
 ## On a un bon problème
 * Qui est une douleur perçue par l’usager du service public, c’est-à-dire qui impacte directement le citoyen
 * Pour lequel le numérique est un levier puissant, c’est-à-dire qui permettrait à l’administration de mieux servir le citoyen
