@@ -1,6 +1,3 @@
-Comment organiser un hackathon
-==============================
-
 _Le contenu ci-dessous a originalement été consolidé par [Étalab](https://semestriel.framapad.org/p/Retours_XP_Hackathons)_
 
 Préparation
