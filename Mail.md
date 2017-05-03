@@ -1,12 +1,16 @@
 # Comment fonctionnent les adresses mail @beta.gouv.fr ?
 
+> Nous utilisons OVH pour le service de courrier électronique.
+
 Ton adresse peut être une redirection ou un compte à part entière. La différence tient à la façon de _recevoir_ des mails à cette adresse; dans les deux cas tu pourras _envoyer_ des mails à partir de cette adresse et la façon de le faire sera la même.
+
 
 ## Comment recevoir des mails ?
 
 Si tu as opté pour une redirection, tes mails sont retransmis à ton adresse principale.
 
-Si tu n'as pas de redirection, tu peux consulter tes mails sur [RoundCube](https://mail.ovh.net/roundcube/) ou connecter un client mail en IMAP sur le serveur `ssl0.ovh.net` avec ton adresse mail comme identifiant et le mot de passe que tu as choisi à la création.
+Si tu as un compte à part entière, tu peux consulter tes mails sur [RoundCube](https://mail.ovh.net/roundcube/). Des informations complémentaires pour la [Configuration IMAP](https://docs.ovh.com/fr/fr/web/emails/mail-mutualise-guide-configuration-outlook-2013/#configuration-imap) sont disponibles sur le site d'OVH.
+
 
 ## Comment envoyer des mails ?
 
