@@ -18,6 +18,7 @@ Pour améliorer la découvrabilité, chaque canal est préfixé d'une catégorie
 - `bureaux-` : canaux liés à des espaces physiques.
 - `bruit-` : canaux de discussion sans but productif.
 - `domaine-` : canaux de discussion liés à des pratiques / compétences.
+- `tmp-` : canaux liés à un événement ponctuel et destinés à être archivés rapidement.
 
 ### Doubles canaux des Startups
 
