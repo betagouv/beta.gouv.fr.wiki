@@ -70,7 +70,10 @@ Attention, la réunion est très politique. Quelques conseils :
 - Ne pas s'engager au nom de l'Incubateur sans avoir préalablement discuté le sujet en interne.
 - S'assurer d'avoir de la batterie et un accès internet mobile, pour rester connecté par messagerie.
 
-## Le Comité Exécutif
+COMEX
+=====
+
+*Comité Exécutif*
 
 Le Comité Exécutif (COMEX) est une instance similaire au CODIR qui réunit les représentants de toutes les équipes du SGMAP et est présidé par la SGMAP. Le COMEX a lieu toutes les deux semaines. 
 
