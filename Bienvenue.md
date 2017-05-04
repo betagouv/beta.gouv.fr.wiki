@@ -9,7 +9,7 @@ Je pose mes affaires
 
 - Obtenir une adresse `@beta.gouv.fr`.
 
-> Demande à un·e membre de l'incubateur d'utiliser la commande [`/compte`](https://github.com/sgmap/beta.gouv.fr/wiki/Slack-et-ses-commandes#compte) sur Slack. Il est aussi possible d'envoyer un email à `infra@beta.gouv.fr` après avoir découvert [comment fonctionnera ton adresse mail](https://github.com/sgmap/beta.gouv.fr/wiki/Mail) (spoiler: tout à fait normalement, mais il y a un choix à faire).
+> Demande à un·e membre de l'incubateur d'utiliser la commande [`/compte`](https://github.com/sgmap/beta.gouv.fr/wiki/Slack#compte) sur Slack. Il est aussi possible d'envoyer un email à `infra@beta.gouv.fr` après avoir découvert [comment fonctionnera ton adresse mail](https://github.com/sgmap/beta.gouv.fr/wiki/Mail) (spoiler: tout à fait normalement, mais il y a un choix à faire).
 
 - [Ajoute-toi](https://github.com/sgmap/beta.gouv.fr/blob/master/CONTRIBUTING.md#ajouter-un-membre-à-léquipe-incubateur) sur la page Communauté :camera:
 
