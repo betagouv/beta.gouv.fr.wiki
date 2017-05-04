@@ -45,7 +45,7 @@ Nous nous retrouvons :
 
 Nous avons également ces opportunités régulières de lien avec le reste de l'administration :
 
-- Tous les mercredis de 9 h 30 à 12 h avec la DINSIC pour le [[CODIR]].
+- Tous les mercredis de 9 h 30 à 12 h avec la DINSIC pour le [CODIR](https://github.com/sgmap/beta.gouv.fr/wiki/Lien-avec-la-DINSIC#CODIR).
 - Tous les troisièmes mercredis du mois avec les DSI des ministères au [[CSIC-T]].
 
 
