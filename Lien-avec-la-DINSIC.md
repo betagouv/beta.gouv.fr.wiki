@@ -75,7 +75,7 @@ COMEX
 
 *Comité Exécutif*
 
-Le Comité Exécutif (COMEX) est une instance similaire au CODIR qui réunit les représentants de toutes les équipes du SGMAP et est présidé par la SGMAP. Le COMEX a lieu toutes les deux semaines. 
+Le Comité Exécutif (COMEX) est une instance similaire au CODIR qui réunit les représentants de toutes les équipes du SGMAP et est présidé par la SGMAP. Le COMEX a lieu un lundi sur deux, de 9 h à 11 h. 
 
 C'est une réunion de reporting très politique mais ça peut être l'occasion de demander de l'aide si tu as : 
 
