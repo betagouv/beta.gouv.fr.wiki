@@ -51,7 +51,7 @@ Sur le channel #incubateur-secretaria (afin qu'on puisse tracer les demandes et 
 
 `/badge prenom.nom`
 
-Un mail sera envoyé à l'accueil de la Tour. A partir du lendemain, tu pourras te présenter au rez-de chaussée de 11h à 12h ou de 15h à 16h pour qu'on te fasse dire "cheese" devant l'appareil photo.
+Un mail sera envoyé à l'accueil de la Tour. A partir du lendemain, tu pourras te présenter au rez-de chaussée de 11 h à 12 h ou de 15 h à 16 h pour qu'on te fasse dire "cheese" devant l'appareil photo.
 
 En cas de renouvellement, il suffit de mettre à jour ta fiche avec ta nouvelle date de fin de contrat et d'exécuter la même commande.
 

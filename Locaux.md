@@ -6,7 +6,7 @@ L'appartenance à la communauté `beta.gouv.fr` t'ouvre l'accès à [trois locau
 
 Environ 18 places dans le QG de la DINSIC, à la Tour Mirabeau, 39-43 quai André Citroën, 75015 Paris.
 
-Ouvert du lundi au vendredi au moins de 7h à 22h.
+Ouvert du lundi au vendredi au moins de 7 h à 22 h.
 
 Le local de l'incubateur est au 4<sup>ème</sup> étage, salles 4.001 et 4.140, tout au bout du bras sud-ouest de la tour (coté aval de la Seine).
 
@@ -32,7 +32,7 @@ Il est préférable que vous ayez le numéro de téléphone de votre contact pou
 
 Environ 6 places au QG du SGMAP, au 86 allée de Bercy, 75012 Paris.
 
-Ouvert de 7h à 20h (sortie possible jusqu'à 22h) du lundi ou vendredi.
+Ouvert de 7 h à 20 h (sortie possible jusqu'à 22 h) du lundi ou vendredi.
 
 Le local de l'incubateur est au 2<sup>ème</sup> étage, salle 230R.
 
@@ -58,7 +58,7 @@ Le local de l'incubateur est au 2<sup>ème</sup> étage, salle 230R.
 >
 > Environ 12 places au 29 Rue de Meaux, 75019 Paris.
 >
-> Ouvert de 9h à 21h du lundi ou vendredi
+> Ouvert de 9 h à 21 h du lundi ou vendredi
 >
 > Le code de la porte extérieure est accessible dans [:lock:`#bureaux-mutinerie`](https://startups-detat.slack.com/messages/bureaux-mutinerie/).
 >
