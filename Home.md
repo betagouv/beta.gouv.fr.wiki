@@ -46,8 +46,8 @@ Nous nous retrouvons :
 
 Nous avons également ces opportunités régulières de lien avec le reste de l'administration :
 
-- Un lundi sur deux de 9 h à 11 h avec le SGMAP pour le [COMEX](https://github.com/sgmap/beta.gouv.fr/wiki/Lien-avec-la-DINSIC#COMEX).
-- Tous les mercredis de 9 h 30 à 12 h avec la DINSIC pour le [CODIR](https://github.com/sgmap/beta.gouv.fr/wiki/Lien-avec-la-DINSIC#CODIR).
+- Un lundi sur deux de 9 h à 11 h avec le SGMAP pour le [COMEX](https://github.com/sgmap/beta.gouv.fr/wiki/Lien-avec-la-DINSIC#comex).
+- Tous les mercredis de 9 h 30 à 12 h avec la DINSIC pour le [CODIR](https://github.com/sgmap/beta.gouv.fr/wiki/Lien-avec-la-DINSIC#codir).
 - Tous les troisièmes mercredis du mois avec les DSI des ministères au [[CSIC-T]].
 
 

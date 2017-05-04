@@ -11,4 +11,4 @@ Réunion des DSI de tous les ministères. Opportunité de faire passer des messa
 
 Les slots sont de 10 ou 20 minutes, questions-réponses compris.
 
-Réserver le slot lors des [CODIR](https://github.com/sgmap/beta.gouv.fr/wiki/Lien-avec-la-DINSIC#CODIR) précédents.
+Réserver le slot lors des [CODIR](https://github.com/sgmap/beta.gouv.fr/wiki/Lien-avec-la-DINSIC#codir) précédents.
