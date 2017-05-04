@@ -77,5 +77,3 @@ C'est une réunion de reporting très politique mais ça peut être l'occasion d
 - Besoin d'un appui politique de la direction pour résoudre une tension avec un partenaire extérieur.
 - Un problème budgétaire ou RH, qui n'a pas pu être résolu avec l'équipe Soutien du SGMAP. 
 - Un enjeu de coordination avec une autre composante du SGMAP.
-
- 
