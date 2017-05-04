@@ -9,9 +9,9 @@ Prise en charge des déplacements
 
 En cas de déplacement, sont pris en charge :
 
-- Les déplacements en seconde classe à 100%.
-- L'hébergement sur un forfait de 60€ / nuit.
-- La nourriture sur un forfait de 15,25€ / repas.
+- Les déplacements en seconde classe à 100 %.
+- L'hébergement sur un forfait de 60 € / nuit.
+- La nourriture sur un forfait de 15,25 € / repas.
 
 
 ### Préconditions
@@ -30,7 +30,7 @@ Il n'est pas possible d'utiliser de carte de réduction ou de fidélité.
 
 Envoyer les factures ou reçus d'hébergement à `dinsic-sec.sgmap@modernisation.gouv.fr` cc `chef·fe de cabinet`.
 
-AirBnB : récupérer le reçu (dans « Mes Voyages »). Un seul nom doit figurer sur le reçu.
+Airbnb : récupérer le reçu (dans « Mes Voyages »). Un seul nom doit figurer sur le reçu.
 
 
 ### Repas
@@ -68,9 +68,9 @@ Apparition des jours de récupération sur eTemptation dans les 7 jours suivant 
 Commandes
 ---------
 
-### Montants supérieurs à 100K€
+### Montants supérieurs à 100 K€
 
-Pour les montants supérieurs à 100K€ (achats de prestation en général), présenter une fiche d'engagement au comité d'engagement du SGMAP, préalablement au début des travaux.
+Pour les montants supérieurs à 100 K€ (achats de prestation en général), présenter une fiche d'engagement au comité d'engagement du SGMAP, préalablement au début des travaux.
 
 ### Fournitures
 

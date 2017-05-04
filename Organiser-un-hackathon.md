@@ -1,7 +1,4 @@
-Retours d'expérience organisation de hackathons
-===============================================
-
-_Contenu originalement consolidé par [Étalab](https://semestriel.framapad.org/p/Retours_XP_Hackathons)_
+_Le contenu ci-dessous a originalement été consolidé par [Étalab](https://semestriel.framapad.org/p/Retours_XP_Hackathons)_
 
 Préparation
 -----------
@@ -9,6 +6,7 @@ Préparation
 ### Équipe
 
 - Constituer une vraie équipe-projet dès le debut : un·e responsable salle et matériel, un·e responsable data, un·e responsable accès aux données, un·e responsable com'/participants, un·e responsable déroulé de l'évenement.
+- Exemple de [note de cadrage](https://drive.google.com/open?id=0B4-Ku7NUunvXYXF6VjlvOFJzRzA) pour l'organisation d'un hackathon.
 
 ### Logistique / matériel
 
@@ -37,7 +35,6 @@ Préparation
 - Communiquer sur l'événement (blog d'Étalab, Twitter…).
 - Ouvrir systématiquement un pad pour que les gens puissent se préparer avant sur certains sujets.
 - Vérifier qu'il n'y a pas de collision avec un autre événement sur le même créneau pour la même communauté.
-
 
 Déroulement
 -----------

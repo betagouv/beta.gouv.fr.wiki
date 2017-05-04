@@ -6,7 +6,7 @@ L’incubateur, en tant qu’organisation, est un produit vivant construit par s
 
 ## Horaire et lieu
 
-Un mercredi sur deux à 15h dans la [[salle canapé]] à [[Mirabeau | Locaux#mirabeau]], pour une durée variable selon le nombre de sujets.
+Un mercredi sur deux à 15 h dans la [[salle canapé]] à [[Mirabeau | Locaux#mirabeau]], pour une durée variable selon le nombre de sujets.
 
 > À titre indicatif, la durée est généralement comprise entre 30 et 90 minutes.
 
@@ -41,6 +41,10 @@ Au début du séminaire, chaque post-it est pitché par une présentation d'une 
 - **Facilitation** : rappeler l'heure du séminaire, rappeler les règles du séminaire, tenir la liste des sujets, s'assurer que tous sont traités et rendre visible s'ils sont traités ou non.
 - **Gestion du temps** : gérer un chronomètre, s'assurer qu'il est visible par tou·te·s les participant·e·s, et faire respecter les règles de gestion du temps définies plus bas.
 - **Rédaction** : pour permettre l'historisation des décisions et leur publicité auprès des membres non présents physiquement, les conclusions des sujets traités doivent être indiquées dans [🔒#incubateur-strategie](https://startups-detat.slack.com/messages/incubateur-strategie/).
+
+_Note #1 : si vous facilitez le séminaire, vous serez probablement contraint·e de ne pas pouvoir participer._
+
+_Note #2 : assurez-vous que le timer soit visible pour tout le monde._
 
 ## Amélioration continue
 

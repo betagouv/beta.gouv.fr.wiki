@@ -1,11 +1,13 @@
-Comité de direction
-===================
+CODIR
+=====
+
+*Comité de direction*
 
 Bien que nous cherchions systématiquement à minimiser le temps passé à des activités non directement productives, notre présence au sein d'une administration nous mène à régulièrement accepter des compromis, notamment losqu'ils permettent de créer des synergies avec des personnes plus éloignées de l'Incubateur.
 
 Notre participation au comité de direction fait partie de ces compromis.
 
-Il s'agit d'une réunion d'une heure et demie qui a lieu une fois par semaine, le mercredi, de 9h30 à 11h. Elle réunit un représentant pour chaque composante de la DINSIC, et est structurée autour d'un document partagé rempli à l'avance par chacun de ces représentants, le CRAH.
+Il s'agit d'une réunion d'une heure et demie qui a lieu une fois par semaine, le mercredi, de 9 h 30 à 11 h. Elle réunit un représentant pour chaque composante de la DINSIC, et est structurée autour d'un document partagé rempli à l'avance par chacun de ces représentants, le CRAH.
 
 Nous maximisons l'efficacité de notre participation, et limitons notre propre bureaucratisation, par les manières suivantes :
 
@@ -68,14 +70,15 @@ Attention, la réunion est très politique. Quelques conseils :
 - Ne pas s'engager au nom de l'Incubateur sans avoir préalablement discuté le sujet en interne.
 - S'assurer d'avoir de la batterie et un accès internet mobile, pour rester connecté par messagerie.
 
-## Le Comité Exécutif
+COMEX
+=====
 
-Le Comité Exécutif (COMEX) est une instance similaire au CODIR qui réunit les représentants de toutes les équipes du SGMAP et est présidé par la SGMAP. Le COMEX a lieu toutes les deux semaines. 
+*Comité Exécutif*
+
+Le Comité Exécutif (COMEX) est une instance similaire au CODIR qui réunit les représentants de toutes les équipes du SGMAP et est présidé par la SGMAP. Le COMEX a lieu un lundi sur deux, de 9 h à 11 h. 
 
 C'est une réunion de reporting très politique mais ça peut être l'occasion de demander de l'aide si tu as : 
 
 - Besoin d'un appui politique de la direction pour résoudre une tension avec un partenaire extérieur.
 - Un problème budgétaire ou RH, qui n'a pas pu être résolu avec l'équipe Soutien du SGMAP. 
 - Un enjeu de coordination avec une autre composante du SGMAP.
-
- 

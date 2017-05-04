@@ -9,18 +9,7 @@ Je pose mes affaires
 
 - Obtenir une adresse `@beta.gouv.fr`.
 
-> Demande à **@fpagnoux** ou **@Morendil**, par exemple. Si tu le souhaites, tu peux choisir de rediriger tes mails vers une adresse de ton choix. Dans tous les cas, un compte mail complet avec mot de passe te sera nécessaire pour pouvoir envoyer des mails depuis ton adresse `@beta.gouv.fr`.
-
-- Configurer la signature de ton mail `@beta.gouv.fr`.
-
-> Suggestion :
->
-> _Prénom Nom_ <br/>
-> Équipe _Nom de ta Startup_ <br/>
-> Incubateur de Services Numériques / beta.gouv.fr <br/>
-> Secrétariat Général pour la Modernisation de l'Action Publique <br/>
-> Service du Premier Ministre <br/>
-> 39 quai André Citroën, 75015 Paris
+> Demande à un·e membre de l'incubateur d'utiliser la commande [`/compte`](https://github.com/sgmap/beta.gouv.fr/wiki/Slack#compte) sur Slack. Il est aussi possible d'envoyer un email à `infra@beta.gouv.fr` après avoir découvert [comment fonctionnera ton adresse mail](https://github.com/sgmap/beta.gouv.fr/wiki/Mail) (spoiler: tout à fait normalement, mais il y a un choix à faire).
 
 - [Ajoute-toi](https://github.com/sgmap/beta.gouv.fr/blob/master/CONTRIBUTING.md#ajouter-un-membre-à-léquipe-incubateur) sur la page Communauté :camera:
 
@@ -32,7 +21,7 @@ Je pose mes affaires
 
 > Avec une adresse `@beta.gouv.fr`, ça devrait rouler tout seul. Sinon, demande à **@MattiSG**, par exemple.
 
-- Prendre connaissance des [conventions de nommage](https://github.com/sgmap/beta.gouv.fr/wiki/Administration#conventions-de-nommage) des canaux.
+- Prendre connaissance des [conventions de nommage](https://github.com/sgmap/beta.gouv.fr/wiki/Slack#conventions-de-nommage-des-canaux) des canaux de discussion.
 
 ### GitHub
 
@@ -52,7 +41,23 @@ Je pose mes affaires
 
 ### Badge
 
-- Faire une demande de badge d'accès à l'open-space.
+Dans les locaux administratifs, il faut montrer patte blanche à l'accueil: c'est le cas de notre open-space à la Tour Mirabeau. Si tu es amené à venir souvent, tu peux aussi demander un badge pour accélérer l'accès. Il y a deux façons de demander un badge.
+
+- (Version beta.) Laisse le secrétariat virtuel s'en occuper
+
+Il faut au préalable avoir créé ta [fiche personnelle](https://github.com/sgmap/beta.gouv.fr/blob/master/CONTRIBUTING.md#ajouter-un-membre-à-léquipe-incubateur) et que tu ais rejoint Slack (sinon, tu peux demander à quelqu'un qui est inscrit sur Slack).
+
+Sur le channel #incubateur-secretaria (afin qu'on puisse tracer les demandes et pour éviter de polluer les autres channels), tape la commande ci-dessous en remplaçant `prenom.nom` par ton identifiant:
+
+`/badge prenom.nom`
+
+Un mail sera envoyé à l'accueil de la Tour. A partir du lendemain, tu pourras te présenter au rez-de chaussée de 11 h à 12 h ou de 15 h à 16 h pour qu'on te fasse dire "cheese" devant l'appareil photo.
+
+En cas de renouvellement, il suffit de mettre à jour ta fiche avec ta nouvelle date de fin de contrat et d'exécuter la même commande.
+
+_Cette procédure est implémentée depuis peu dans betaGouvBot, le secrétariat virtuel de l'Incubateur, tu sers donc de cobaye: merci de prévenir @Morendil sur Slack, channel #incubateur-secretaria, pour qu'on puisse observer comment ça fonctionne, et d'être indulgent s'il y a un bug._
+
+- (A l'ancienne.) Faire une demande par mail
 
 Envoie un mail comme ci-dessous **depuis ton adresse @beta.gouv.fr** :
 
@@ -67,7 +72,7 @@ Envoie un mail comme ci-dessous **depuis ton adresse @beta.gouv.fr** :
 
 En cas de **renouvellement ou de perte** de badge, adresser une demande de renouvellement à la même adresse.
 
-- Une fois la réponse positive à l'email reçue, aller chercher son badge à l'accueil entre 11 h et 12 h.
+- Une fois la réponse positive à l'email reçue, aller chercher son badge à l'accueil comme indiqué ci-dessus.
 
 ### Charte
 

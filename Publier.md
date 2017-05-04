@@ -36,13 +36,13 @@ On parle de personne « en situation de [handicap](http://www.legifrance.gouv.f
 Syntaxe
 -------
 
-### Féminin ou masculin ?
+### Écriture épicène
 
-Nos outils s'adressent à tou·te·s les citoyen·ne·s, mais la langue française impose de faire des choix de genre (féminin ou masculin), avec une préférence pour le masculin « qui l'emporte » dans un groupe.
+Nos outils s'adressent à tou·te·s les citoyen·ne·s, mais la langue française impose souvent de faire des choix de genre (féminin ou masculin), avec une préférence pour le masculin « qui l'emporte » dans un groupe.
 
-Pour éviter de genrer les outils et ainsi faire du design inclusif, construisez des phrases **neutres en genre**.
+Pour éviter de genrer les outils et les rendre ainsi plus inclusifs, construisez des phrases **neutres en genre**.
 
-Vous pouvez par exemple expliciter le sujet, en utilisant des termes génériques tels que « personne ».
+Vous pouvez par exemple expliciter le sujet, en utilisant des termes génériques ([épicènes](https://fr.wikipedia.org/wiki/Épicène)) tels que « personne ».
 
 En désespoir de cause, faites apparaître les formulations masculines et féminines dans la même phrase, comme le classique « né(e) en ».
 Cependant, pour fluidifier la lecture, plutôt que des parenthèses, utilisez le [point médian](https://fr.wikipedia.org/wiki/Point_médian#Utilisation_dans_le_langage_non_sexiste) : `·` (`U+00B7`, raccourci sous macOS : `⎇⇧F`).

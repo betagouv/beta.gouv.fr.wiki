@@ -13,6 +13,7 @@ Atterissage
 - Tu viens de nous rejoindre ? On commence [[ici | Bienvenue]] !
 - Lis donc notre [[charte]]. Ça parle de ce qu'on a le droit de faire plutôt que ce qu'on n'a pas le droit de faire  :)
 - Tu as un contrat directement avec le SGMAP ? Voici quelques conseils pour les [[contractuels SGMAP]].
+- Tu as indépendant ? Va voir [[la page qui t'est dédiée | Indépendants]].
 - Tu es développeur·se ? Quelques infos sur les [[contraintes de développement | developpement]].
 
 
@@ -40,12 +41,14 @@ Rituels
 
 Nous nous retrouvons :
 
-- Tous les mercredis de 12h à 12h30 à Mirabeau pour le [[standup]].
-- Un mercredi sur deux de 15h à 16h30 à Mirabeau pour le [[séminaire]].
+- Tous les mercredis de 12 h à 12 h 30 à Mirabeau pour le [[standup]].
+- Tous les mercredis de 14 h 30 à 15 h à Mirabeau pour le [[suivi commercial]].
+- Un mercredi sur deux de 15 h à 16 h 30 à Mirabeau pour le [[séminaire]].
 
 Nous avons également ces opportunités régulières de lien avec le reste de l'administration :
 
-- Tous les mercredis de 9h30 à 12h avec la DINSIC pour le [[CODIR]].
+- Un lundi sur deux de 9 h à 11 h avec le SGMAP pour le [COMEX](https://github.com/sgmap/beta.gouv.fr/wiki/Lien-avec-la-DINSIC#comex).
+- Tous les mercredis de 9 h 30 à 12 h avec la DINSIC pour le [CODIR](https://github.com/sgmap/beta.gouv.fr/wiki/Lien-avec-la-DINSIC#codir).
 - Tous les troisièmes mercredis du mois avec les DSI des ministères au [[CSIC-T]].
 
 

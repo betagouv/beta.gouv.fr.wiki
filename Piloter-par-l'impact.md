@@ -33,7 +33,7 @@ A court terme :
 * Faire des sondages en ligne (ou IRL) avant et après
 * Inciter les usagers à revenir quand ils ont « gagné ». Il faut alors prévoir un bénéfice pour eux ... Exemple : dans Boomerang, si l'on décroche un job, le conseiller est averti.
 * Suivre les métriques d'audience, même si elles sont d'ordre 2 la plupart du temps.
-* Afficher en permanence ces métriques sur une page mastartup/stats
+* Afficher en permanence ces métriques sur une page mastartup/stats compréhensible par son sponsor. **Cette page est obligatoire pour toute startup en phase de consolidation**.
 
 A long terme :
 * Construire une cohorte que l’on suit dans le temps en s’y prenant très en amont. Pour cela mesurer la différence “avec” et “sans” sur 2 groupes les plus similaires possibles (entre 100 et 100 000 personnes suivant l’importance de la précision). Un service statistique dans l'administration est souvent nécessaire.
