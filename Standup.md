@@ -48,8 +48,6 @@ L’équipe prépare son intervention en affichant son actualité sur le mur des
 - **Facilitation** : animer le standup, en rappeler les règles et les faire respecter
 - **Gestion du temps** : gérer un chronomètre, s'assurer qu'il est visible par tou·te·s les participant·e·s
 
-_Note : les stats nous permettent d'améliorer l'expérience du standup en continu._
-
 ## Amélioration continue
 
 Tout ce qui est décrit ci-dessus peut être modifié en [[séminaire]].
