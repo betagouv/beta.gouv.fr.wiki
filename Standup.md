@@ -47,7 +47,6 @@ L’équipe prépare son intervention en affichant son actualité sur le mur des
 
 - **Facilitation** : animer le standup, en rappeler les règles et les faire respecter
 - **Gestion du temps** : gérer un chronomètre, s'assurer qu'il est visible par tou·te·s les participant·e·s
-- **Comptabilisation** : écrire sur les « Standup Stats » le nombre de participants, de produits, le temps passé sur les produits et le temps total
 
 _Note : les stats nous permettent d'améliorer l'expérience du standup en continu._
 
