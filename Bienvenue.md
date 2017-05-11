@@ -17,6 +17,10 @@ Je pose mes affaires
 
 - N.B. tu seras automatiquement inscrit sur la mailing list `incubateur@beta.gouv.fr` dans les 24 h. Tu pourras aussi recevoir des rappels pour certains événements importants (renouvellement de contrat), et autres prestations de notre [secrétariat automatisé](https://github.com/sgmap/betaGouvBot).
 
+- Tu peux lier ton compte Github à ta fiche personnelle en incluant une ligne de la forme ```github: moncompte``` parmi les données te concernant. Tu seras alors invité automatiquement, dans les 24h, à rejoindre l'[organisation `sgmap`](https://github.com/sgmap/); tu peux à ta convenance [rendre publique](https://help.github.com/articles/publicizing-or-hiding-organization-membership/) ton appartenance à l'organisation.
+
+> Pas obligatoire si tu préfères rester anonyme, mais montrer qu'on est nombreux a [du sens](https://emanuelfeld.github.io/blog/2016/04/27/government-github-ecosystem.html) !
+
 ### Compte email
 
 - Obtenir une adresse `@beta.gouv.fr`.
@@ -31,13 +35,7 @@ Je pose mes affaires
 
 - Prendre connaissance des [conventions de nommage](https://github.com/sgmap/beta.gouv.fr/wiki/Slack#conventions-de-nommage-des-canaux) des canaux de discussion.
 
-### GitHub (partie 2)
-
-- Rejoindre l'[organisation `sgmap`](https://github.com/sgmap/) : fais ta demande sur [`#incubateur-secretaria`](https://startups-detat.slack.com/messages/secretaria).
-
-- [Rendre publique](https://help.github.com/articles/publicizing-or-hiding-organization-membership/) ton appartenance à l'organisation.
-
-> Pas obligatoire si tu préfères rester anonyme, mais montrer qu'on est nombreux a [du sens](https://emanuelfeld.github.io/blog/2016/04/27/government-github-ecosystem.html) !
+- Pour tout problème ou toute question concernant une des étapes de ton intégration, tu es invité à envoyer un message sur ```#incubateur-secretaria```
 
 ### Google Calendar
 
