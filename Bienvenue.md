@@ -5,15 +5,27 @@ Tu nous rejoins ? Bienvenue à bord ! C'est l'heure de découvrir beta.gouv.fr
 Je pose mes affaires
 --------------------
 
+### GitHub (partie 1)
+
+- Se créer un compte GitHub
+
+- [Activer l'authentification double facteur](https://github.com/settings/security) sur GitHub.
+
+> Notre organisation gagne en visibilité, plusieurs de nos dépôts sont déployés automatiquement… Bref, notre aspect DevOps combiné au fait de travailler au sein de l'État nécessite un durcissement des accès pour éviter une publication malicieuse sur un service en production.
+
+- [Ajoute-toi](https://github.com/sgmap/beta.gouv.fr/blob/master/CONTRIBUTING.md#ajouter-un-membre-à-léquipe-incubateur) sur la page Communauté :camera:
+
+- N.B. tu seras automatiquement inscrit sur la mailing list `incubateur@beta.gouv.fr` dans les 24 h. Tu pourras aussi recevoir des rappels pour certains événements importants (renouvellement de contrat), et autres prestations de notre [secrétariat automatisé](https://github.com/sgmap/betaGouvBot).
+
+- Tu peux lier ton compte Github à ta fiche personnelle en incluant une ligne de la forme ```github: moncompte``` parmi les données te concernant. Tu seras alors invité automatiquement, dans les 24h, à rejoindre l'[organisation `sgmap`](https://github.com/sgmap/); tu peux à ta convenance [rendre publique](https://help.github.com/articles/publicizing-or-hiding-organization-membership/) ton appartenance à l'organisation.
+
+> Pas obligatoire si tu préfères rester anonyme, mais montrer qu'on est nombreux a [du sens](https://emanuelfeld.github.io/blog/2016/04/27/government-github-ecosystem.html) !
+
 ### Compte email
 
 - Obtenir une adresse `@beta.gouv.fr`.
 
 > Demande à un·e membre de l'incubateur d'utiliser la commande [`/compte`](https://github.com/sgmap/beta.gouv.fr/wiki/Slack#compte) sur Slack. Il est aussi possible d'envoyer un email à `infra@beta.gouv.fr` après avoir découvert [comment fonctionnera ton adresse mail](https://github.com/sgmap/beta.gouv.fr/wiki/Mail) (spoiler: tout à fait normalement, mais il y a un choix à faire).
-
-- [Ajoute-toi](https://github.com/sgmap/beta.gouv.fr/blob/master/CONTRIBUTING.md#ajouter-un-membre-à-léquipe-incubateur) sur la page Communauté :camera:
-
-- N.B. tu seras automatiquement inscrit sur la mailing list `incubateur@beta.gouv.fr` dans les 24 h. Tu pourras aussi recevoir des rappels pour certains événements importants (renouvellement de contrat), et autres prestations de notre [secrétariat automatisé](https://github.com/sgmap/betaGouvBot).
 
 ### Slack
 
@@ -23,17 +35,7 @@ Je pose mes affaires
 
 - Prendre connaissance des [conventions de nommage](https://github.com/sgmap/beta.gouv.fr/wiki/Slack#conventions-de-nommage-des-canaux) des canaux de discussion.
 
-### GitHub
-
-- [Activer l'authentification double facteur](https://github.com/settings/security) sur GitHub.
-
-> Notre organisation gagne en visibilité, plusieurs de nos dépôts sont déployés automatiquement… Bref, notre aspect DevOps combiné au fait de travailler au sein de l'État nécessite un durcissement des accès pour éviter une publication malicieuse sur un service en production.
-
-- Rejoindre l'[organisation `sgmap`](https://github.com/sgmap/) : fais ta demande sur [`#incubateur-secretaria`](https://startups-detat.slack.com/messages/secretaria).
-
-- [Rendre publique](https://help.github.com/articles/publicizing-or-hiding-organization-membership/) ton appartenance à l'organisation.
-
-> Pas obligatoire si tu préfères rester anonyme, mais montrer qu'on est nombreux a [du sens](https://emanuelfeld.github.io/blog/2016/04/27/government-github-ecosystem.html) !
+- Pour tout problème ou toute question concernant une des étapes de ton intégration, tu es invité à envoyer un message sur ```#incubateur-secretaria```
 
 ### Google Calendar
 

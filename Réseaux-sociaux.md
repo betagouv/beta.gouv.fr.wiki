@@ -1,23 +1,40 @@
-Bonnes pratiques d'usage des réseaux sociaux pour les Startups d'État.
+## Faites le point sur votre stratégie grâce au BuzzForm
 
-Twitter
--------
+Afin de faire le point sur vos réseaux sociaux, à qui ils s’adressent, ce que vous allez en retirer, un formulaire va vous aider : le [BuzzForm](files/BuzzForm-Interactif.pdf "BuzzForm").
 
-- Pour un usage en équipe, utilisez [Tweetdeck](https://tweetdeck.twitter.com) pour déléguer les droits de publier à d'autres comptes.
+Sans remplacer un `plan social media` poussé créé par un expert, il vous permet de définir les contours de votre stratégie. Vous pourrez alors vous y référer en cas de doute sur l’utilisation de vos réseaux sociaux. Le BuzzForm a été optimisé pour des projets disposants de quelques réseaux sociaux avec une stratégie similaire.
 
-> Cela permet d'éviter de partager le mot de passe à de nombreux utilisateurs, et évitera les tweets accidentels.
+>Vous souhaitez communiquer les avancées de votre projet à travers Facebook et Twitter en ciblant plus ou moins les mêmes personnes : le BuzzForm est fait pour vous.
 
-- Ne pas RT les contenus laudatifs.
+>Vous souhaitez communiquer sur Twitter uniquement des articles de blog, sur Instagram des photos de vos partenaires, sur Linkedin de la veille documentaire pour vos prospects : le BuzzForm n’est pas totalement adapté, un format sur papier libre est plus judicieux, idéalement par un expert social media.
 
-> Les abonnés sont intéressés par du contenu pertinent par rapport à la mission, ou par des évolutions fonctionnelles. S'ils suivent le compte, c'est qu'ils sont déjà convaincus qu'on a de la valeur à apporter.
+### Prérequis :
 
-- Suivre des comptes permettant de naviguer l'écosystème, pas des influenceurs.
+- un ou des comptes ouverts sur les réseaux sociaux
+- le plus possible, des liens personnalisées sur les plateformes
+- 20 minutes devant vous
+- (conseillé) Quelqu’un qui a déjà rempli ce formulaire et pourra vous donner ses conseils et retours
 
-> On ne suit pas les journalistes ou les influenceurs pour générer du trafic. C’est une pratique dépréciée depuis un moment déjà, qui fait au contraire baisser notre réputation. En exploitant les recommandations que Twitter présente quand on s’abonne à un compte, les nouveaux followers peuvent naviguer le graphe social.
+### Télécharger le BuzzForm
 
-- On peut être impertinent, pas agressif.
+[Télécharger le BuzzForm](files/BuzzForm-Interactif.pdf "BuzzForm")
 
-> En cas de doute sur l'acceptabilité d'un tweet, basculez sur votre compte personnel.
+Une fois ce document complété et que vous avez une meilleure vision de vos réseaux sociaux, pensez à l’envoyer au service communication du SGMAP.
+
+### Pourquoi envoyer une copie de ce document au service communication du SGMAP ?
+
+Votre projet a de fortes chances de prendre de l’ampleur au cours de sa conception. Des communications institutionnelles seront peut-être prévues, que ce soit à travers des campagnes nationales ou bien des annonces à la presse. Informer le service communication du SGMAP permet d’anticiper ces moments : cela facilitera les négociations pour, par exemple, avoir vos contenus partagés par de grands comptes et vous ramener du trafic.
+
+De plus, afin de vous aider à gérer au quotidien vos réseaux sociaux, voici les situations à remonter au service communication du SGMAP afin d’obtenir une assistance :
+
+- En cas de mauvais ramdam ou « bad buzz ».
+>Depuis ce matin, une image circule sur Mastodon avec votre logo et des propos diffamatoires sur un ministre. Contactez le service communication du SGMAP afin de définir les éléments de langage et la stratégie pour réagir efficacement.
+
+- Quand un journaliste vous contacte.
+>Suite à la parution de cette image, votre projet a été remarqué par les médias. Un journaliste vient de vous envoyer un pouet sur Mastodon : on souhaite vous interviewer dans vos locaux. Contactez le service communication du SGMAP afin de pouvoir obtenir les autorisations de tournage. Vous aurez également son soutien et son appui en cas de traitement médiatique défavorable ou si vos propos sont repris à tort.
+
+- Lorsqu’on vous demande de mettre en place même partiellement un événement ou une campagne de communication.
+>Suite à ce reportage télévisé, votre projet intéresse le grand public. Une institution souhaite lancer une campagne de communication vantant vos services à l’occasion d’une conférence de presse. Vous recevez un message privé sur Mastodon vous demandant de régler les détails. Contactez le service communication du SGMAP : ils pourront prendre le relais.
 
 ## Certification des comptes des réseaux sociaux
 ### Pourquoi faire certifier vos comptes ?
@@ -40,5 +57,25 @@ Cette ligne éditoriale détaille à la fois votre stratégie (ce que vous publi
 Pour Facebook :
 - Le formulaire de demande en ligne est une fausse route, il est impératif de passer par le SGMAP-SIG. Facebook demande des preuves de l’existence de votre société : une facture d’un nom de domaine n’est pas accepté.
 
+_(Cette liste sera mise à jour par Sylvain au fur et à mesure de l’obtention de ses certifications)_
 
-(Cette liste sera mise à jour par Sylvain au fur et à mesure de l’obtention de ses certifications)
+## Bonnes pratiques d'usage des réseaux sociaux pour les Startups d'État.
+
+Twitter
+-------
+
+- Pour un usage en équipe, utilisez [Tweetdeck](https://tweetdeck.twitter.com) pour déléguer les droits de publier à d'autres comptes.
+
+> Cela permet d'éviter de partager le mot de passe à de nombreux utilisateurs, et évitera les tweets accidentels.
+
+- Ne pas RT les contenus laudatifs.
+
+> Les abonnés sont intéressés par du contenu pertinent par rapport à la mission, ou par des évolutions fonctionnelles. S'ils suivent le compte, c'est qu'ils sont déjà convaincus qu'on a de la valeur à apporter.
+
+- Suivre des comptes permettant de naviguer l'écosystème, pas des influenceurs.
+
+> On ne suit pas les journalistes ou les influenceurs pour générer du trafic. C’est une pratique dépréciée depuis un moment déjà, qui fait au contraire baisser notre réputation. En exploitant les recommandations que Twitter présente quand on s’abonne à un compte, les nouveaux followers peuvent naviguer le graphe social.
+
+- On peut être impertinent, pas agressif.
+
+> En cas de doute sur l'acceptabilité d'un tweet, basculez sur votre compte personnel.
