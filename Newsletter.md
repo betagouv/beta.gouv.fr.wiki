@@ -8,7 +8,7 @@ Pour chaque newsletter on choisit de mettre en valeur:
 - nos offres d'emploi ouvertes
 - deux articles parus ailleurs sur le Web (parfois un en français et un en anglais)
 
-Le "comité de rédaction", c'est-à-dire choisir ce qui va dans la newsletter, se tient le mercredi, pendant l'atelier d'écriture.
+Le "comité de rédaction", c'est-à-dire choisir ce qui va dans la newsletter, se tient le mercredi, pendant l'atelier d'écriture. Le standup du matin est un *très* bon moment pour choisir la startup mise en valeur. Pour les articles "venus d'ailleurs", tu peux t'inspirer des retweets du compte [beta.gouv.fr](https://twitter.com/BetaGouv).
 
 Ensuite, pendant toute la journée du jeudi, on peut collaborer sur le GDoc (en asynchrone et à distance) pour peaufiner le wording, l'orthographe, etc. Le jeudi à 18h, on gèle le contenu.
 
