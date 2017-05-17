@@ -10,6 +10,10 @@ Pour chaque newsletter on choisit de mettre en valeur:
 
 Le "comité de rédaction", c'est-à-dire choisir ce qui va dans la newsletter, se tient le mercredi, pendant l'atelier d'écriture. Le standup du matin est un *très* bon moment pour choisir la startup mise en valeur. Pour les articles "venus d'ailleurs", tu peux t'inspirer des retweets du compte [beta.gouv.fr](https://twitter.com/BetaGouv).
 
+A la fin du comité de rédaction, mets un reminder dans Slack:
+
+`/remind #incubateur-site "C’est le jour du comité de rédaction de la newsletter ! Le processus est décrit ici https://github.com/sgmap/beta.gouv.fr/wiki/Newsletter" at 2PM in two weeks`
+
 Ensuite, pendant toute la journée du jeudi, on peut collaborer sur le GDoc (en asynchrone et à distance) pour peaufiner le wording, l'orthographe, etc. Le jeudi à 18h, on gèle le contenu.
 
 Le jeudi soir ou le vendredi matin, il y a une dernière tâche un peu chiante, mais assez rapide parce qu'essentiellement mécanique: recopier le contenu de la newsletter dans Mailjet et programmer l'envoi. On programme généralement l'envoi pour la matinée du vendredi. (Hypothèse non testée: si ça part le vendredi soir, les destinataires ne liront pas la newsletter parce que c'est le week-end.)
