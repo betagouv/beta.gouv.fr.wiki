@@ -58,7 +58,7 @@ Le local de l'incubateur est au 2<sup>ème</sup> étage, salle 230R.
 >
 > Environ 12 places au 29 Rue de Meaux, 75019 Paris.
 >
-> Ouvert de 9 h à 21 h du lundi ou vendredi
+> Ouvert de 9 h à 21 h du lundi au vendredi
 >
 > Le code de la porte extérieure est accessible dans [:lock:`#bureaux-mutinerie`](https://startups-detat.slack.com/messages/bureaux-mutinerie/).
 >
