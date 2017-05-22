@@ -1,0 +1,47 @@
+Vous avez un article scientifique à écrire sur les Startups d'État, l'Incubateur de la DINSIC, la modernisation de l'administration par le numérique ? Ces références peuvent vous être utiles.
+
+
+## Startups d'État
+
+### L'impact d'une Startup d'État (Mes Aides) sur un domaine spécifique
+
+[**Les conditions d'adoption du numérique dans le service social**](https://hal.archives-ouvertes.fr/hal-01415747/).
+
+Sociologie, service social, ordinateur et société.
+
+Matti SCHNEIDER. La Revue française de service social, 2017, Le travail social à l’épreuve du numérique, pp.57.
+
+
+### API et France Connect
+
+[**The modernisation of the state and the 'login syndrome': a study of digital authentication in public service.**](http://paperroom.ipsa.org/papers/paper_48261.pdf).
+
+Science politique, sociologie.
+
+Marie ALAUZEN. Centre de Sociologie de l’innovation, Mines ParisTech.
+
+
+### Historique de création de l'incubateur
+
+[**De l'OpenData à l'OpenGovernment**](https://raw.github.com/wiki/sgmap/beta.gouv.fr/memoire-azoulay.pdf).
+
+Administration et politiques publiques.
+
+Samuel AZOULAY. Mémoire de Master 2 recherche, Panthéon Assas, Paris II.
+
+
+### Bibliographie
+
+Quelques éléments de compréhension, ainsi que des références éparpillées :
+
+- https://speakerdeck.com/mattisg/action-publique-et-numerique
+- https://speakerdeck.com/mattisg/openness-and-platform-state-through-state-startups
+
+
+## Agilité et numérique
+
+- [**Partage de représentations et ritualisation au sein d’une équipe de développement logiciel agile**](http://mattischneider.fr/anthropologie/agile/thesis/). Master 2 d’Anthropologie Cognitive et Sociale, mention Nature et Forme de la Coopération.
+- Boehm, Barry et Richard Turner. 2003. [People factors in software management: lessons from comparing agile and plan-driven methods](http://sunset.usc.edu/csse/TECHRPTS/2003/usccse2003-517/usccse2003-517.pdf). The Journal of Defense Software Engineering, vol. 16, n° 12, pp. 4-8.
+- Charette, Robert N. 2005. [Why Software Fails](http://www.spectrum.ieee.org/print/1685). IEEE Spectrum.
+- Cockburn, Alistair. 2004. Crystal Clear: a human-powered methodology for small teams.
+Pearson Education.
