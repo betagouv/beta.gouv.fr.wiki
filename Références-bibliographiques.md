@@ -49,8 +49,8 @@ Quelques éléments de compréhension, ainsi que des références éparpillées�
 
 ## Agilité et numérique
 
-- Matti Schneider. 2012. [Partage de représentations et ritualisation au sein d’une équipe de développement logiciel agile](https://mattischneider.fr/anthropologie/agile/thesis/). Master 2 d’Anthropologie Cognitive et Sociale, mention Nature et Forme de la Coopération.
 - Boehm, Barry et Richard Turner. 2003. [People factors in software management: lessons from comparing agile and plan-driven methods](http://sunset.usc.edu/csse/TECHRPTS/2003/usccse2003-517/usccse2003-517.pdf). The Journal of Defense Software Engineering, vol. 16, n° 12, pp. 4-8.
 - Charette, Robert N. 2005. [Why Software Fails](http://www.spectrum.ieee.org/print/1685). IEEE Spectrum.
 - Cockburn, Alistair. 2004. Crystal Clear: a human-powered methodology for small teams.
 Pearson Education.
+- Schneider, Matti. 2012. [Partage de représentations et ritualisation au sein d’une équipe de développement logiciel agile](https://mattischneider.fr/anthropologie/agile/thesis/). Master 2 d’Anthropologie Cognitive et Sociale, mention Nature et Forme de la Coopération.
