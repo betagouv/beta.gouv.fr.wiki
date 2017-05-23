@@ -32,7 +32,7 @@ Samuel AZOULAY. Mémoire de Master 2 recherche, Panthéon Assas, Paris II.
 
 ## Modernisation de l'action publique par le numérique
 
-[**The Development of eServices in an Enlarged EU: eGovernment and eHealth in Estonia**]](http://ipts.jrc.ec.europa.eu/publications/pub.cfm?id=1559).
+[**The Development of eServices in an Enlarged EU: eGovernment and eHealth in Estonia**](http://ipts.jrc.ec.europa.eu/publications/pub.cfm?id=1559).
 
 Science politique, innovation.
 
