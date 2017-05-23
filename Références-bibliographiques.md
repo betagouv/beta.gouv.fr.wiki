@@ -9,7 +9,7 @@ Vous avez un article scientifique à écrire sur les Startups d'État, l'Incubat
 
 Sociologie, service social, ordinateur et société.
 
-Matti SCHNEIDER. La Revue française de service social, 2017, Le travail social à l’épreuve du numérique, pp.57.
+Matti SCHNEIDER. La Revue française de service social, 2017, Le travail social à l’épreuve du numérique, pp. 57–65.
 
 
 ### API et France Connect
