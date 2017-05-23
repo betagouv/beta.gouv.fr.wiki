@@ -53,4 +53,5 @@ Quelques éléments de compréhension, ainsi que des références éparpillées�
 - Charette, Robert N. 2005. [Why Software Fails](http://www.spectrum.ieee.org/print/1685). IEEE Spectrum.
 - Cockburn, Alistair. 2004. Crystal Clear: a human-powered methodology for small teams.
 Pearson Education.
+- Jørgensen, Magne. 2016. [A Survey on the Characteristics of Projects with Success in Delivering Client Benefits](https://www.simula.no/publications/survey-characteristics-projects-success-delivering-client-benefits). Information and Software Technology, vol. 78, pp. 83-94.
 - Schneider, Matti. 2012. [Partage de représentations et ritualisation au sein d’une équipe de développement logiciel agile](https://mattischneider.fr/anthropologie/agile/thesis/). Master 2 d’Anthropologie Cognitive et Sociale, mention Nature et Forme de la Coopération.
