@@ -57,6 +57,9 @@ Cette ligne éditoriale détaille à la fois votre stratégie (ce que vous publi
 Pour Facebook :
 - Le formulaire de demande en ligne est une fausse route, il est impératif de passer par le SGMAP-SIG. Facebook demande des preuves de l’existence de votre société : une facture d’un nom de domaine n’est pas accepté.
 
+Pour Twitter :
+- Vous pouvez demander directement la vérification en ligne à l'aide du formulaire mis à disposition sur Twitter, en vous connectant sur le compte à certifier. La réponse arrive sous quelques jours. En cas de refus, encore une fois, le SGMAP-SIG pourra vous être utile.
+
 _(Cette liste sera mise à jour par Sylvain au fur et à mesure de l’obtention de ses certifications)_
 
 ## Bonnes pratiques d'usage des réseaux sociaux pour les Startups d'État.
