@@ -52,7 +52,7 @@ _Le bot glossaire de Slack est une instance de [`glossary-bot`](https://github.c
 
 Créer un compte mail pour les nouveaux et nouvelles.
 
-À utiliser de préférence dans le canal `#incubateur-secretaria`. Syntaxe :
+À utiliser de préférence dans le canal 🔒`#incubateur-secretaria`. Syntaxe :
 
 ```
 /compte prenom.nom [*]adresse@mail.com password
@@ -68,7 +68,7 @@ _Commande implémentée par [`betaGouvBot`](https://github.com/sgmap/betaGouvBot
 
 Demander l'édition d'un badge pour l'accès aux [[locaux]] de Mirabeau.
 
-À utiliser de préférence dans le canal `#incubateur-secretaria`. Syntaxe :
+À utiliser de préférence dans le canal 🔒`#incubateur-secretaria`. Syntaxe :
 
 ```
 /badge prenom.nom
@@ -83,7 +83,7 @@ _Commande implémentée par [`betaGouvBot`](https://github.com/sgmap/betaGouvBot
 
 ### 🚀 : succès !
 
-Pour partager une avancée, un succès ou une release avec le reste de l'incubateur, postez un petit message dans [#incubateur-annonces](https://startups-detat.slack.com/messages/incubateur-annonces) – en ajoutant une `:rocket:` 🚀 au début du texte.
+Pour partager une avancée, un succès ou une release avec le reste de l'incubateur, postez un petit message dans [🔒`#incubateur-annonces`](https://startups-detat.slack.com/messages/incubateur-annonces) – en ajoutant une `:rocket:` 🚀 au début du texte.
 
 Pas besoin d’être bien long ; c'est juste pour signaler aux autres ce dont vous êtes heureux ou fier (et pour recueillir les applaudissements).
 

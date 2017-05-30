@@ -13,7 +13,7 @@ N'hésite pas à lui poser toutes les questions qui te viennent en tête, c'est 
 Je suis recruteur
 -----------------
 
-Si tu recrutes quelqu'un, tu dois lui trouver un marrain. Pour ça, regarde le mur des marrains à [Mirabeau](https://github.com/sgmap/beta.gouv.fr/wiki/Locaux#mirabeau), ou demande sur [`#incubateur-nouveaux`](https://startups-detat.slack.com/messages/incubateur-nouveaux/).
+Si tu recrutes quelqu'un, tu dois lui trouver un marrain. Pour ça, regarde le mur des marrains à [Mirabeau](https://github.com/sgmap/beta.gouv.fr/wiki/Locaux#mirabeau), ou demande sur [🔒`#incubateur-nouveaux`](https://startups-detat.slack.com/messages/incubateur-nouveaux/).
 
 Il doit s'agir d'une personne qui a plus de 6 mois d'ancienneté, qui a de la bande passante pour répondre aux questions du nouvel arrivant, qui n'est pas dans la même équipe. Si plusieurs personnes sont dispo, privilégie celle qui marraine le moins.
 

@@ -35,11 +35,11 @@ Je pose mes affaires
 
 - Prendre connaissance des [conventions de nommage](https://github.com/sgmap/beta.gouv.fr/wiki/Slack#conventions-de-nommage-des-canaux) des canaux de discussion.
 
-- Pour tout problème ou toute question concernant une des étapes de ton intégration, tu es invité à envoyer un message sur ```#incubateur-secretaria```
+- Pour tout problème ou toute question concernant une des étapes de ton intégration, tu es invité à envoyer un message sur 🔒```#incubateur-secretaria```
 
 ### Google Calendar
 
-- Obtenir les droits d'édition de [l'agenda public de l'incubateur](https://calendar.google.com/calendar/embed?src=0ieonqap1r5jeal5ugeuhoovlg%40group.calendar.google.com&ctz=Europe/Paris) : fais ta demande sur [`#incubateur-secretaria`](https://startups-detat.slack.com/messages/secretaria).
+- Obtenir les droits d'édition de [l'agenda public de l'incubateur](https://calendar.google.com/calendar/embed?src=0ieonqap1r5jeal5ugeuhoovlg%40group.calendar.google.com&ctz=Europe/Paris) : fais ta demande sur [🔒`#incubateur-secretaria`](https://startups-detat.slack.com/messages/secretaria).
 
 ### Badge
 
@@ -49,7 +49,7 @@ Dans les locaux administratifs, il faut montrer patte blanche à l'accueil: c'es
 
 Il faut au préalable avoir créé ta [fiche personnelle](https://github.com/sgmap/beta.gouv.fr/blob/master/CONTRIBUTING.md#ajouter-un-membre-à-léquipe-incubateur) et que tu ais rejoint Slack (sinon, tu peux demander à quelqu'un qui est inscrit sur Slack).
 
-Sur le channel #incubateur-secretaria (afin qu'on puisse tracer les demandes et pour éviter de polluer les autres channels), tape la commande ci-dessous en remplaçant `prenom.nom` par ton identifiant:
+Sur le channel 🔒#incubateur-secretaria (afin qu'on puisse tracer les demandes et pour éviter de polluer les autres channels), tape la commande ci-dessous en remplaçant `prenom.nom` par ton identifiant:
 
 `/badge prenom.nom`
 
@@ -57,7 +57,7 @@ Un mail sera envoyé à l'accueil de la Tour. A partir du lendemain, tu pourras 
 
 En cas de renouvellement, il suffit de mettre à jour ta fiche avec ta nouvelle date de fin de contrat et d'exécuter la même commande.
 
-_Cette procédure est implémentée depuis peu dans betaGouvBot, le secrétariat virtuel de l'Incubateur, tu sers donc de cobaye: merci de prévenir @Morendil sur Slack, channel #incubateur-secretaria, pour qu'on puisse observer comment ça fonctionne, et d'être indulgent s'il y a un bug._
+_Cette procédure est implémentée depuis peu dans betaGouvBot, le secrétariat virtuel de l'Incubateur, tu sers donc de cobaye: merci de prévenir @Morendil sur Slack, channel 🔒#incubateur-secretaria, pour qu'on puisse observer comment ça fonctionne, et d'être indulgent s'il y a un bug._
 
 - (A l'ancienne.) Faire une demande par mail
 
@@ -82,11 +82,11 @@ En cas de **renouvellement ou de perte** de badge, adresser une demande de renou
 
 ## Je dis bonjour
 
-- Présente-toi sur Slack dans [`#general`](https://startups-detat.slack.com/messages/general) ou par mail à `incubateur@beta.gouv.fr` ! :wave:
+- Présente-toi sur Slack dans [🔒`#general`](https://startups-detat.slack.com/messages/general) ou par mail à `incubateur@beta.gouv.fr` ! :wave:
 
-- Propose une date pour un pot d'arrivée dans [`#general`](https://startups-detat.slack.com/messages/general) ou à `incubateur@beta.gouv.fr` ! :beer:
+- Propose une date pour un pot d'arrivée dans [🔒`#general`](https://startups-detat.slack.com/messages/general) ou à `incubateur@beta.gouv.fr` ! :beer:
 
-- Et si tu as la moindre question, utilise [`#incubateur-nouveaux`](https://startups-detat.slack.com/messages/incubateur-nouveaux), demande à ton [marrain·ne](https://github.com/sgmap/beta.gouv.fr/wiki/Marrainage) :wink: ou par mail `contact@beta.gouv.fr`
+- Et si tu as la moindre question, utilise [🔒`#incubateur-nouveaux`](https://startups-detat.slack.com/messages/incubateur-nouveaux), demande à ton [marrain·ne](https://github.com/sgmap/beta.gouv.fr/wiki/Marrainage) :wink: ou par mail `contact@beta.gouv.fr`
 
 > **ProTip** Tu vas souvent rencontrer des acronymes administratifs étranges. Pour t'aider, la commande `/trad` est disponible sur Slack ! N'hésite pas à enrichir ce glossaire partagé au fur et à mesure de tes découvertes  :wink:
 
@@ -106,4 +106,4 @@ En cas de **renouvellement ou de perte** de badge, adresser une demande de renou
 
 ---
 
-Pour toute autre question d'ordre administratif, merci de te référer à la page [[Administration]] ou au canal [`#incubateur-secretaria`](https://startups-detat.slack.com/messages/incubateur-secretaria).
+Pour toute autre question d'ordre administratif, merci de te référer à la page [[Administration]] ou au canal [🔒`#incubateur-secretaria`](https://startups-detat.slack.com/messages/incubateur-secretaria).

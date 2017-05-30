@@ -1,4 +1,4 @@
-_Les adresses mail personnelles sont marquées comme du `code` et sont masquées sur ce document public. Demander les adresses réelles dans `#incubateur-secretaria` sur Slack._
+_Les adresses mail personnelles sont marquées comme du `code` et sont masquées sur ce document public. Demander les adresses réelles dans 🔒`#incubateur-secretaria` sur Slack._
 
 
 Notes de frais
