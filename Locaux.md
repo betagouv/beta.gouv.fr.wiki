@@ -50,6 +50,21 @@ Le local de l'incubateur est au 2<sup>ème</sup> étage, salle 230R.
 5. L'accueil va vous délivrer un badge pendant que votre contact vient vous accueillir.
 
 
+## Saint-Dominique
+
+[[illustrations/saint-dominique.jpg]]
+
+Environ 20 places au Secrétariat d'État en charge du Numérique (Hôtel de Broglie), au 35 rue Saint-Dominique, 75007 Paris.
+
+À l'entrée, se présenter comme étant de la DINSIC.
+
+Les bureaux qui nous sont dévolus sont `DOM35_H4` et `DOM35_H2`, soit le 1<sup>er</sup> et le 3<sup>e</sup> dans le couloir par lequel on arrive.
+
+### Internet
+
+- Un accès wifi est disponible, demander le mot de passe sur [:lock:`#bureaux-st-dominique`](https://startups-detat.slack.com/messages/bureaux-st-dominique/).
+
+
 ## Mutinerie
 
 ### Mutinerie ne nous est plus accessible pour le moment. Nous cherchons un autre tiers-lieu plus central.
