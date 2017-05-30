@@ -12,8 +12,8 @@ Le local de l'incubateur est au 4<sup>e</sup> étage, salles 4.001 et 4.140, tou
 
 ### Internet
 
-- Un accès wifi est disponible, demander le mot de passe sur [:lock:`#bureaux-mirabeau`](https://startups-detat.slack.com/messages/bureaux-mirabeau/).
-- Un fallback 4G est également disponible, demander le mot de passe sur [:lock:`#bureaux-mirabeau`](https://startups-detat.slack.com/messages/bureaux-mirabeau/) en cas de besoin.
+- Un accès wifi est disponible, demander le mot de passe sur [🔒`#bureaux-mirabeau`](https://startups-detat.slack.com/messages/bureaux-mirabeau/).
+- Un fallback 4G est également disponible, demander le mot de passe sur [🔒`#bureaux-mirabeau`](https://startups-detat.slack.com/messages/bureaux-mirabeau/) en cas de besoin.
 - Les câbles rouges sont connectés à internet.
 
 ### Accès visiteur Mirabeau
@@ -38,7 +38,7 @@ Le local de l'incubateur est au 2<sup>e</sup> étage, salle 230R.
 
 ### Internet
 
-- Un accès wifi est disponible, demander le mot de passe sur [:lock:`#bureaux-sully`](https://startups-detat.slack.com/messages/bureaux-sully/).
+- Un accès wifi est disponible, demander le mot de passe sur [🔒`#bureaux-sully`](https://startups-detat.slack.com/messages/bureaux-sully/).
 - Les câbles rouges sont connectés à internet.
 
 ### Accès visiteur Sully
@@ -62,7 +62,7 @@ Les bureaux qui nous sont dévolus sont `DOM35_H4` et `DOM35_H2`, soit le 1<sup>
 
 ### Internet
 
-- Un accès wifi est disponible, demander le mot de passe sur [:lock:`#bureaux-st-dominique`](https://startups-detat.slack.com/messages/bureaux-st-dominique/).
+- Un accès wifi est disponible, demander le mot de passe sur [🔒`#bureaux-st-dominique`](https://startups-detat.slack.com/messages/bureaux-st-dominique/).
 
 
 ## Mutinerie
@@ -75,7 +75,7 @@ Les bureaux qui nous sont dévolus sont `DOM35_H4` et `DOM35_H2`, soit le 1<sup>
 >
 > Ouvert de 9 h à 21 h du lundi au vendredi
 >
-> Le code de la porte extérieure est accessible dans [:lock:`#bureaux-mutinerie`](https://startups-detat.slack.com/messages/bureaux-mutinerie/).
+> Le code de la porte extérieure est accessible dans [🔒`#bureaux-mutinerie`](https://startups-detat.slack.com/messages/bureaux-mutinerie/).
 >
 > Le local de l'incubateur est au fond à droite de l'openspace. Ne pas hésiter à demander au comptoir à l'accueil de vous indiquer le chemin.
 >
