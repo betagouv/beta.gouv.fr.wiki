@@ -1,6 +1,6 @@
 Tous les quinze jours, on envoie la newsletter "Actualités des Startups d’État", généralement le vendredi matin qui suit le standup. Jusqu'à présent, ça s'est passé les semaines **où il n'y a pas** séminaire.
 
-On commence par créer un GDoc en reprenant [le précédent](https://docs.google.com/document/d/1_zB4Tid3wtsIYIInFx5QxVnUm6mm5erlfvXeUNMbXlE/edit#) comme modèle. Le mercredi matin, l'URL de ce GDdoc est "punaisée" dans le canal 🔒`#incubateur-site`. Si c'est toi qui crée le GDoc, pense à modifier les réglages de partage, en mode "le monde entier peut écrire".
+On commence par créer un GDoc en reprenant [le précédent](https://docs.google.com/document/d/1_zB4Tid3wtsIYIInFx5QxVnUm6mm5erlfvXeUNMbXlE/edit#) comme modèle. Le mercredi matin, l'URL de ce GDdoc est "punaisée" dans le canal [🔒`#incubateur-site`](https://startups-detat.slack.com/messages/incubateur-site/). Si c'est toi qui crée le GDoc, pense à modifier les réglages de partage, en mode "le monde entier peut écrire".
 
 Pour chaque newsletter on choisit de mettre en valeur:
 - deux articles du blog
@@ -24,4 +24,4 @@ Si tu n'as pas accès à Mailjet, il faut te créer un compte (gratuit) et deman
 
 Les newsletters successives sont baptisées d'après le calendrier révolutionnaire, juste parce que. On a deux newsletters par mois, donc ça fait par exemple "Thermidor I" et "Thermidor II".
 
-Si tu as besoin de plus d'information, demande à @Morendil sur 🔒`#incubateur-site`.
+Si tu as besoin de plus d'information, demande à @Morendil sur [🔒`#incubateur-site`](https://startups-detat.slack.com/messages/incubateur-site/).

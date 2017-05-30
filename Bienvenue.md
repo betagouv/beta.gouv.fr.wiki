@@ -35,7 +35,7 @@ Je pose mes affaires
 
 - Prendre connaissance des [conventions de nommage](https://github.com/sgmap/beta.gouv.fr/wiki/Slack#conventions-de-nommage-des-canaux) des canaux de discussion.
 
-- Pour tout problème ou toute question concernant une des étapes de ton intégration, tu es invité à envoyer un message sur 🔒`#incubateur-secretaria`
+- Pour tout problème ou toute question concernant une des étapes de ton intégration, tu es invité à envoyer un message sur [🔒`#incubateur-secretaria`](https://startups-detat.slack.com/messages/incubateur-secretaria/)
 
 ### Google Calendar
 
@@ -49,7 +49,7 @@ Dans les locaux administratifs, il faut montrer patte blanche à l'accueil: c'es
 
 Il faut au préalable avoir créé ta [fiche personnelle](https://github.com/sgmap/beta.gouv.fr/blob/master/CONTRIBUTING.md#ajouter-un-membre-à-léquipe-incubateur) et que tu ais rejoint Slack (sinon, tu peux demander à quelqu'un qui est inscrit sur Slack).
 
-Sur le channel 🔒`#incubateur-secretaria` (afin qu'on puisse tracer les demandes et pour éviter de polluer les autres channels), tape la commande ci-dessous en remplaçant `prenom.nom` par ton identifiant:
+Sur le channel [🔒`#incubateur-secretaria`](https://startups-detat.slack.com/messages/incubateur-secretaria/) (afin qu'on puisse tracer les demandes et pour éviter de polluer les autres channels), tape la commande ci-dessous en remplaçant `prenom.nom` par ton identifiant:
 
 `/badge prenom.nom`
 
@@ -57,7 +57,7 @@ Un mail sera envoyé à l'accueil de la Tour. A partir du lendemain, tu pourras 
 
 En cas de renouvellement, il suffit de mettre à jour ta fiche avec ta nouvelle date de fin de contrat et d'exécuter la même commande.
 
-_Cette procédure est implémentée depuis peu dans betaGouvBot, le secrétariat virtuel de l'Incubateur, tu sers donc de cobaye: merci de prévenir @Morendil sur Slack, channel 🔒`#incubateur-secretaria`, pour qu'on puisse observer comment ça fonctionne, et d'être indulgent s'il y a un bug._
+_Cette procédure est implémentée depuis peu dans betaGouvBot, le secrétariat virtuel de l'Incubateur, tu sers donc de cobaye: merci de prévenir @Morendil sur Slack, channel [🔒`#incubateur-secretaria`](https://startups-detat.slack.com/messages/incubateur-secretaria/), pour qu'on puisse observer comment ça fonctionne, et d'être indulgent s'il y a un bug._
 
 - (A l'ancienne.) Faire une demande par mail
 

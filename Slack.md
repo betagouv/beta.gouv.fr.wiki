@@ -52,7 +52,7 @@ _Le bot glossaire de Slack est une instance de [`glossary-bot`](https://github.c
 
 Créer un compte mail pour les nouveaux et nouvelles.
 
-À utiliser de préférence dans le canal 🔒`#incubateur-secretaria`. Syntaxe :
+À utiliser de préférence dans le canal [🔒`#incubateur-secretaria`](https://startups-detat.slack.com/messages/incubateur-secretaria/). Syntaxe :
 
 ```
 /compte prenom.nom [*]adresse@mail.com password
@@ -68,7 +68,7 @@ _Commande implémentée par [`betaGouvBot`](https://github.com/sgmap/betaGouvBot
 
 Demander l'édition d'un badge pour l'accès aux [[locaux]] de Mirabeau.
 
-À utiliser de préférence dans le canal 🔒`#incubateur-secretaria`. Syntaxe :
+À utiliser de préférence dans le canal [🔒`#incubateur-secretaria`](https://startups-detat.slack.com/messages/incubateur-secretaria/). Syntaxe :
 
 ```
 /badge prenom.nom
