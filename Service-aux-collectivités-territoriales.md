@@ -1,4 +1,5 @@
 # Démarrer, amplifier une démarche de transition numérique au sein d'une collectivité territoriale
+
 Dans le numérique, nous croyons à la puissance des changements induits par des outils innovants qui fonctionnent rapidement et en amélioration continue avec leurs usagers : améliorer l'accès aux marchés publics est un vaste sujet ? Certes, mais pourquoi ne pas commencer dès demain par simplifier la procédure de dépôt d'offre avec Marchés Publics Simplifiés ? Améliorer l'environnement de la ville est un immense enjeu ? Effectivement, mais pourquoi ne pas commencer par encourager la végétalisation citoyenne avec un outil numérique dès demain ?
 
 Vous êtes responsable d’administration territoriale, vous souhaitez créer rapidement des outils qui résolvent les problèmes les plus courants rencontrés par vos usagers ? Nous vous proposons une démarche progressive, réversible, mais ambitieuse.

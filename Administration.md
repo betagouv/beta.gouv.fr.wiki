@@ -41,6 +41,7 @@ Certains membres choisissent de gérer leur mails `@beta.gouv.fr` via une redire
 
 
 #### <a name="configuration-gmail"></a>Envoi de mails `@beta.gouv.fr` depuis gmail
+
 Vous pouvez configurer gmail pour pouvoir envoyer des emails depuis l'adresse `@beta.gouv.fr`.
 
 Pour cela, rendez-vous depuis gmail dans Paramètres -> Comptes et importation -> Ajouter une autre adresse e-mail.

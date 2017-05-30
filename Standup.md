@@ -19,6 +19,7 @@ _Note : le standup n’est pas une instance de contrôle où vous faites du rep
 L’équipe prépare son intervention en affichant son actualité sur le mur des Startups d’État.
 
 ### Avant
+
 - Collez vos **post-its** avant midi :
 	- Annonces produit   → A4 du produit
 	- Annonce transverse → A4 de l’incubateur

@@ -25,6 +25,7 @@ En multipliant les coefficient d’impact par le nombre d’usages, nous obtenon
 Pour autant, cette mesure indirecte, n’est que la meilleure manière de mesurer notre impact dans le monde réel. Tout sauf un chiffre exact, un objectif à faire progresser ou un totem immuable. Le contexte socio-économique change, les mentalités, les personnes, et la mesure devra évoluer. Avec de nouvelles cohortes, un nouveau produit, et probablement de nouvelles KPI.
 
 ## Boite à outils
+
 Pour construire une mesure d’impact nous distinguons deux temps, le temps court et le temps long.
 
 A court terme : 
