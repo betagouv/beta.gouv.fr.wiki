@@ -35,9 +35,9 @@ Un bon moyen de l'identifier consiste à [[organiser un hackathon]].
 
 ## On a des conditions de travail matérielles suffisantes
 
-* Le télétravail de l’intrapreneur est autorisé ou a minima toléré
-* L'intrapreneur a un accès à internet « libre », en particulier il peut accéder aux sites couramment utilisés par les Startups d’État (Slack, Google Drive, Appear)
-* L'intrapreneur a un ordinateur portable sur lequel il peut ajouter des logiciels nécessaire à sa mission
+* Le télétravail de l’intrapreneur est autorisé (ou a minima toléré).
+* L'intrapreneur a un accès à internet « libre », en particulier il peut accéder aux sites couramment utilisés par les Startups d’État (Slack, Google Drive, Appear.in…).
+* L'intrapreneur a un ordinateur portable sur lequel il peut ajouter en autonomie des logiciels nécessaire à sa mission.
 
 ## On a un budget pour les 6 premiers mois
 
