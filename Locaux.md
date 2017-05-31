@@ -62,7 +62,7 @@ Les bureaux qui nous sont dévolus sont `DOM35_H4` et `DOM35_H2`, soit le 1<sup>
 
 ### Internet
 
-- Un accès wifi est disponible, demander le mot de passe sur [🔒`#bureaux-st-dominique`](https://startups-detat.slack.com/messages/bureaux-st-dominique/).
+- Un accès wifi est disponible, demander le mot de passe sur [🔒`#bureaux-st_dominique`](https://startups-detat.slack.com/messages/bureaux-st-dominique/).
 
 
 ## Mutinerie
