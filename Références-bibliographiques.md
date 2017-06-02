@@ -23,7 +23,7 @@ Marie ALAUZEN. Centre de Sociologie de l’innovation, Mines ParisTech.
 
 ### Historique de création de l'incubateur
 
-[**De l'OpenData à l'OpenGovernment**](https://raw.github.com/wiki/sgmap/beta.gouv.fr/memoire-azoulay.pdf).
+[**De l'OpenData à l'OpenGovernment**](https://raw.github.com/wiki/sgmap/beta.gouv.fr/files/memoire-azoulay.pdf).
 
 Administration et politiques publiques.
 
