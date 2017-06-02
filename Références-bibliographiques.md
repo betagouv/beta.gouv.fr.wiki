@@ -9,7 +9,7 @@ Vous avez un article scientifique à écrire sur les Startups d'État, l'Incubat
 
 Sociologie, service social, ordinateur et société.
 
-Matti SCHNEIDER. La Revue française de service social, 2017, Le travail social à l’épreuve du numérique, pp. 57–65.
+Matti SCHNEIDER, 2017. La Revue française de service social, 2017, Le travail social à l’épreuve du numérique, pp. 57–65.
 
 
 ### API et France Connect
@@ -18,7 +18,7 @@ Matti SCHNEIDER. La Revue française de service social, 2017, Le travail social 
 
 Science politique, sociologie.
 
-Marie ALAUZEN. Centre de Sociologie de l’innovation, Mines ParisTech.
+Marie ALAUZEN, 2016. Centre de Sociologie de l’innovation, Mines ParisTech.
 
 
 ### Historique de création de l'incubateur
@@ -27,7 +27,17 @@ Marie ALAUZEN. Centre de Sociologie de l’innovation, Mines ParisTech.
 
 Administration et politiques publiques.
 
-Samuel AZOULAY. Mémoire de Master 2 recherche, Panthéon Assas, Paris II.
+Samuel AZOULAY, 2014. Mémoire de Master 2 recherche, Panthéon Assas, Paris II.
+
+
+### Analyse des Startups d'État sous l'angle de la valeur publique _(en anglais)_
+
+[**When the French State works in startup mode — A public value approach to the French digital services incubator**](https://raw.github.com/wiki/sgmap/beta.gouv.fr/files/StateStartups-Foucaud.pdf).
+
+Digital Government, Public Innovation, Post New Public Management.
+
+Alexandra FOUCAUD, 2017. London School of Economics.
+
 
 
 ## Modernisation de l'action publique par le numérique
