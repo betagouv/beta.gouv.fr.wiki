@@ -35,6 +35,7 @@ Version carrée :
 Pour fond blanc :
 
 [[images/logo-beta.gouv.fr.png]]
+[SVG](https://beta.gouv.fr/img/logo.svg)
 
 Pour fond noir :
 
