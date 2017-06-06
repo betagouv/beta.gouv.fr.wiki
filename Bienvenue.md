@@ -27,6 +27,8 @@ Je pose mes affaires
 
 > Demande à un·e membre de l'incubateur d'utiliser la commande [`/compte`](https://github.com/sgmap/beta.gouv.fr/wiki/Slack#compte) sur Slack. Il est aussi possible d'envoyer un email à `infra@beta.gouv.fr` après avoir découvert [comment fonctionnera ton adresse mail](https://github.com/sgmap/beta.gouv.fr/wiki/Mail) (spoiler: tout à fait normalement, mais il y a un choix à faire).
 
+- Découvrir et s'inscrire aux [[listes de diffusion]] qui t'intéressent.
+
 ### Slack
 
 - Se créer un compte sur notre [Slack](https://startups-detat.slack.com).

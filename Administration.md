@@ -6,22 +6,7 @@ Listes de diffusion
 
 Nous disposons d'un MX plan chez OVH pour le domaine `beta.gouv.fr`. Pour les modifier, il faut donc passer par l'[interface web d'OVH](https://www.ovh.com/fr/g1596.mail_mutualise_guide_dutilisation_mailing-list). Si vous n'avez pas les droits d'accès, demandez-les dans [🔒`#incubateur-secretaria`](https://startups-detat.slack.com/messages/incubateur-secretaria/). sur Slack.
 
-Les mailing-lists suivantes sont disponibles :
-
-- `incubateur@beta.gouv.fr` : membres de l'incubateur présent·e·s dans l'espace physique de l'incubateur ou une de ses annexes.
-- `membres@beta.gouv.fr` : membres extérieurs des Startups actuellement incubées, cette liste n'inclut pas `incubateur@beta.gouv.fr`.
-- `alumni@beta.gouv.fr` : anciens `membres@beta.gouv.fr` dont la Startup n'est plus incubée.
-- `amis@beta.gouv.fr` : personnes ayant soutenu l'incubateur, cette liste est modérée (VIP inside).
-
-Seuls les membres de ces listes peuvent y poster.
-
-
-### Listes de diffusion optionnelles
-
-En plus de ces listes liées à la participation aux activités de l'incubateur, les listes suivantes sont accessibles sur inscription volontaire.
-
-- `contact@beta.gouv.fr` : accessible de l'extérieur, et a pour destinataire les membres souhaitant s'impliquer dans la partie commerciale, communication extérieure et construction à long terme de l'incubateur et de son écosystème.
-- `sgmap@beta.gouv.fr` : échanges sur les procédures administratives utiles pour les agents du SGMAP (gestion des ordres de mission…).
+Plusieurs [[listes de diffusion]] sont disponibles, dont certaines, optionnelles, modifient votre niveau d'implication dans l'incubateur. Si vous souhaitez participer (ou simplement être au courant) des aspects stratégiques de la structure, par exemple, inscrivez-vous à `contact@beta.gouv.fr`.
 
 
 Agenda

@@ -1,0 +1,17 @@
+Listes de diffusion
+===================
+
+Les mailing-lists suivantes sont disponibles. Toutes les adresses sont à postfixer de `@beta.gouv.fr`.
+
+| Adresse       | Objet                                                                                                           | Destinataires                                           | Expéditeurs attendus                   |
+|---------------|-----------------------------------------------------------------------------------------------------------------|---------------------------------------------------------|----------------------------------------|
+| `contact`     | Toutes demandes entrantes. Stratégie.                                                                           | Membres volontaires.                                    | Prospects. Membres. Hiérarchie DINSIC. |
+|  `incubateur` |                                                                                                                 | Membres présent·e·s dans les locaux.                    | Membres. Secrétariat.                  |
+| `recrutement` | Candidatures.                                                                                                   | Membres volontaires.                                    | Candidats. Secrétariat.                |
+| `sgmap`       | Rares éléments administratifs nécessitant un lien contractuel (fiches de paie, gestion des ordres de mission…). | Membres agents du SGMAP.                                | Secrétariat. Hiérarchie DINSIC.        |
+| `alumni`      | Nouvelles de l'incubateur, possibilités de retrouvailles.                                                       | Ancien·ne·s membres dont la Startup n'est plus incubée. | Membres.                               |
+
+
+## Listes spécifiques aux produits
+
+Chaque Startup dispose de sa propre adresse de contact, généralement sous la forme `contact@<identifiant_startup>.beta.gouv.fr`. Chaque adresse peut être trouvée sur la [fiche de la Startup](https://beta.gouv.fr/startups).
