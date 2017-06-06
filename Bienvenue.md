@@ -25,7 +25,7 @@ Je pose mes affaires
 
 - Obtenir une adresse `@beta.gouv.fr`.
 
-> Demande à un·e membre de l'incubateur d'utiliser la commande [`/compte`](https://github.com/sgmap/beta.gouv.fr/wiki/Slack#compte) sur Slack. Il est aussi possible d'envoyer un email à `infra@beta.gouv.fr` après avoir découvert [comment fonctionnera ton adresse mail](https://github.com/sgmap/beta.gouv.fr/wiki/Mail) (spoiler: tout à fait normalement, mais il y a un choix à faire).
+> Demande à un·e membre de l'incubateur d'utiliser la commande [`/compte`](https://github.com/sgmap/beta.gouv.fr/wiki/Slack#compte) sur Slack. Il est aussi possible d'envoyer un email à `infra@beta.gouv.fr` après avoir découvert comment fonctionnera ton [[adresse mail|Mail]] (spoiler : tout à fait normalement, mais il y a un choix à faire).
 
 - Découvrir et s'inscrire aux [[listes de diffusion]] qui t'intéressent.
 
@@ -88,7 +88,7 @@ En cas de **renouvellement ou de perte** de badge, adresser une demande de renou
 
 - Propose une date pour un pot d'arrivée dans [🔒`#general`](https://startups-detat.slack.com/messages/general) ou à `incubateur@beta.gouv.fr` ! :beer:
 
-- Et si tu as la moindre question, utilise [🔒`#incubateur-nouveaux`](https://startups-detat.slack.com/messages/incubateur-nouveaux), demande à ton [marrain·ne](https://github.com/sgmap/beta.gouv.fr/wiki/Marrainage) :wink: ou par mail `contact@beta.gouv.fr`
+- Et si tu as la moindre question, utilise [🔒`#incubateur-nouveaux`](https://startups-detat.slack.com/messages/incubateur-nouveaux), demande à ton [[marrain·ne|Marrainage]] :wink: ou par mail `contact@beta.gouv.fr`
 
 > **ProTip** Tu vas souvent rencontrer des acronymes administratifs étranges. Pour t'aider, la commande `/trad` est disponible sur Slack ! N'hésite pas à enrichir ce glossaire partagé au fur et à mesure de tes découvertes  :wink:
 
