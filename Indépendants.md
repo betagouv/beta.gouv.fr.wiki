@@ -5,10 +5,10 @@
 
 ## Facturation et paiement
 - Envoyez à chaque fin de mois (à partir du 25) votre facture à `achatsATocto.com` et `facturationATocto.com`, avec `mferagaATocto.com` en copie. La facture doit comprendre : 
-* votre RIB
-* L'adresse d'OCTO TECHNOLOGY : 34 AVENUE DE L'OPERA 75002 PARIS
-* Le nombre exact de jours effectués, avec le détail par projet si vous intervenez sur plusieurs projets
-* Idéalement vous pouvez accompagner votre email du prévisionnel pour le mois suivant.
+    * votre RIB
+    * L'adresse d'OCTO TECHNOLOGY : 34 AVENUE DE L'OPERA 75002 PARIS
+    * Le nombre exact de jours effectués, avec le détail par projet si vous intervenez sur plusieurs projets
+    * Idéalement vous pouvez accompagner votre email du prévisionnel pour le mois suivant.
 - Si vous n'envoyez pas votre facture à temps (quelques jours avant la fin du mois), vous recevrez par email un lien vers un formulaire à remplir dans l'attente de l'envoi de votre facture. Remplissez ce formulaire, puis quand vous avez le temps envoyez votre facture comme indiqué au point précédent. Si vous avez déjà envoyé votre facture, ne tenez pas compte du formulaire de relance.
 - Vous serez payés dans les 30 jours calendaires suivants la réception de votre facture.
 
