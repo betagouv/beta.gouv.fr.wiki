@@ -33,7 +33,7 @@ Je pose mes affaires
 
 - Se créer un compte sur notre [Slack](https://startups-detat.slack.com).
 
-> Avec une adresse `@beta.gouv.fr`, ça devrait rouler tout seul. Sinon, demande à **@MattiSG**, par exemple.
+> Avec une adresse `@beta.gouv.fr`, ça devrait rouler tout seul. Sinon, demande à ton marrain, par exemple.
 
 - Prendre connaissance des [conventions de nommage](https://github.com/sgmap/beta.gouv.fr/wiki/Slack#conventions-de-nommage-des-canaux) des canaux de discussion.
 
