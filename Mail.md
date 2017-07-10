@@ -28,3 +28,15 @@ Comme ci-dessous ! (Suggestion de présentation; photo non contractuelle.)
 > Secrétariat Général pour la Modernisation de l'Action Publique <br/>
 > Service du Premier Ministre <br/>
 > 39 quai André Citroën, 75015 Paris
+
+# Comment être ajouté à une [[liste de diffusion | listes-de-diffusion ]]
+
+À l'heure actuelle, il faut demander sur [🔒`#incubateur-secretaria`](https://startups-detat.slack.com/messages/incubateur-secretaria/).
+
+La plupart des listes de diffusion sont gérées via l'interface OVH :
+- Rubrique : _Emails_
+    - Section : _beta.gouv.fr_
+        - Bouton à droite : _Gestion des redirections_
+            - Bouton à droite : _Ajouter une redirection_
+
+À la création de la redirection, il est important de **ne pas conserver une copie du mail**.
