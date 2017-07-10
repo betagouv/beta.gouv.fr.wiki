@@ -39,4 +39,4 @@ La plupart des listes de diffusion sont gérées via l'interface OVH :
         - Bouton à droite : _Gestion des redirections_
             - Bouton à droite : _Ajouter une redirection_
 
-À la création de la redirection, il est important de **ne pas conserver une copie du mail**.
+À la création de la redirection, il est important de **ne pas conserver une copie du mail** pour ne pas encombrer le serveur mail de courriers électroniques _inutiles_.
