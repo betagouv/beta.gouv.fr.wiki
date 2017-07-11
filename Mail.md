@@ -33,7 +33,7 @@ Comme ci-dessous ! (Suggestion de présentation; photo non contractuelle.)
 
 À l'heure actuelle, il faut demander sur [🔒`#incubateur-secretaria`](https://startups-detat.slack.com/messages/incubateur-secretaria/).
 
-La plupart des listes de diffusion sont gérées via l'interface OVH :
+La plupart des listes de diffusion est gérée via l'interface OVH :
 - Rubrique : _Emails_
     - Section : _beta.gouv.fr_
         - Bouton à droite : _Gestion des redirections_
