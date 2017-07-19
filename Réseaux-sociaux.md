@@ -1,3 +1,5 @@
+En plus des bonnes pratiques ci-dessous, des [règles](https://github.com/sgmap/regles/blob/master/R%C3%A9seaux-sociaux.md) s'appliquent également à l'usage des réseaux sociaux.
+
 ## Faites le point sur votre stratégie grâce au BuzzForm
 
 Afin de faire le point sur vos réseaux sociaux, à qui ils s’adressent, ce que vous allez en retirer, un formulaire va vous aider : le [BuzzForm](files/BuzzForm.pdf "BuzzForm").
@@ -61,24 +63,3 @@ Pour Twitter :
 - Vous pouvez demander directement la vérification en ligne à l'aide du formulaire mis à disposition sur Twitter, en vous connectant sur le compte à certifier. La réponse arrive sous quelques jours. En cas de refus, encore une fois, le SGMAP-SIG pourra vous être utile.
 
 _(Cette liste sera mise à jour par Sylvain au fur et à mesure de l’obtention de ses certifications)_
-
-## Bonnes pratiques d'usage des réseaux sociaux pour les Startups d'État.
-
-Twitter
--------
-
-- Pour un usage en équipe, utilisez [Tweetdeck](https://tweetdeck.twitter.com) pour déléguer les droits de publier à d'autres comptes.
-
-> Cela permet d'éviter de partager le mot de passe à de nombreux utilisateurs, et évitera les tweets accidentels.
-
-- Ne pas RT les contenus laudatifs.
-
-> Les abonnés sont intéressés par du contenu pertinent par rapport à la mission, ou par des évolutions fonctionnelles. S'ils suivent le compte, c'est qu'ils sont déjà convaincus qu'on a de la valeur à apporter.
-
-- Suivre des comptes permettant de naviguer l'écosystème, pas des influenceurs.
-
-> On ne suit pas les journalistes ou les influenceurs pour générer du trafic. C’est une pratique dépréciée depuis un moment déjà, qui fait au contraire baisser notre réputation. En exploitant les recommandations que Twitter présente quand on s’abonne à un compte, les nouveaux followers peuvent naviguer le graphe social.
-
-- On peut être impertinent, pas agressif.
-
-> En cas de doute sur l'acceptabilité d'un tweet, basculez sur votre compte personnel.
