@@ -28,6 +28,7 @@ L’équipe prépare son intervention en affichant son actualité sur le mur des
 - Dites **bonjour** aux nouveaux·elles
 - Invitez les nouveaux·elles à se présenter
 - Nouveaux·elles : **présentez-vous** :)
+- Afficher sur un écran le [logiciel de standup](http://stand-up.surge.sh/) ([code disponible sur GitHub](https://github.com/sgmap/standup/))
 
 ### Pendant
 
