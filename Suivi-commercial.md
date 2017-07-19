@@ -18,4 +18,4 @@ Le suivi commercial a lieu toutes les mercredis, à 14 h 30.
 
 ## Lieu
 
-À [Mirabeau](https://github.com/sgmap/beta.gouv.fr/wiki/Locaux#mirabeau), dans la salle en face du bureau d'Henri Verdier. Pour s'y rendre : prendre le couloir de gauche en sortant de l’incubateur, aller tout au fond, on arrive à un espace avec un canapé et deux fauteuils, prendre à droite, c’est la porte juste en face de soi.
+À [Mirabeau](https://github.com/sgmap/beta.gouv.fr/wiki/Locaux#mirabeau), dans la salle `C056`, en face du bureau d'Henri Verdier. Pour s'y rendre : prendre le couloir de gauche en sortant de l’incubateur, aller tout au fond, on arrive à un espace avec un canapé et deux fauteuils, prendre à droite, c’est la porte juste en face de soi.
