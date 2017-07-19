@@ -31,7 +31,7 @@ En tant que marrain, tu t'engages à :
 
 * Présenter l'Incubateur, son histoire et son mode de fonctionnement.
 
-> En attendant la sortie d'un ouvrage collectif officiel 📖, raconte ton histoire et assure-toi que le nouvel arrivant participe au prochain [[séminaire]] !
+> En attendant la sortie d'un ouvrage collectif officiel 📖, raconte ton histoire et assure-toi que le nouvel arrivant participe au prochain [séminaire](https://github.com/sgmap/regles/blob/master/Séminaire.md) !
 
 * Rester dispo pour répondre à toutes les questions du jeune Padawan.
 

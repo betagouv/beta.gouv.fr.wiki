@@ -43,7 +43,7 @@ Nous nous retrouvons :
 
 - Tous les mercredis de 12 h à 12 h 30 à Mirabeau pour le [[standup]].
 - Tous les mercredis de 14 h 30 à 15 h à Mirabeau pour le [[suivi commercial]].
-- Un mercredi sur deux de 15 h à 16 h 30 à Mirabeau pour le [[séminaire]].
+- Un mercredi sur deux de 15 h à 16 h 30 à Mirabeau pour le [séminaire](https://github.com/sgmap/regles/blob/master/Séminaire.md).
 
 Nous avons également ces opportunités régulières de lien avec le reste de l'administration :
 
