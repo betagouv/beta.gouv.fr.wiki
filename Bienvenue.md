@@ -80,7 +80,7 @@ En cas de **renouvellement ou de perte** de badge, adresser une demande de renou
 
 ### Charte
 
-- Lire la [[charte]] de l'Incubateur.
+- Lire la [charte](https://github.com/sgmap/regles/blob/master/Charte.md) de l'Incubateur.
 
 ## Je dis bonjour
 
