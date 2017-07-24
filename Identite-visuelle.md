@@ -84,10 +84,7 @@ Ce logo peut également être [hotlinké](http://www.modernisation.gouv.fr/sites
 
 #### Logo OpenFisca
 
-Stocké dans [`openfisca/openfisca-web-site`](https://github.com/openfisca/openfisca-web-site/tree/master/openfisca_web_site/static/hotlinks).
-
-Ce logo peut également être [hotlinké](http://www.openfisca.fr/hotlinks/). La stabilité de ces URLs est garantie par l'équipe OpenFisca, contacter [**@cbenz**](https://github.com/cbenz) en cas de problème.
-
+Stocké et hotlinkable depuis [`openfisca/openfisca-web-site`](https://github.com/openfisca/openfisca-web-site/tree/master/openfisca_web_site/static/hotlinks).
 
 ### Protips
 
