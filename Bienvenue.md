@@ -5,7 +5,7 @@ Tu nous rejoins ? Bienvenue à bord ! C'est l'heure de découvrir beta.gouv.fr
 Je pose mes affaires
 --------------------
 
-### GitHub (partie 1)
+### GitHub
 
 - Se créer un compte GitHub
 
