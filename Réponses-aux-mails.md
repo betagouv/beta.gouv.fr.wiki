@@ -1,8 +1,10 @@
 ## Candidature spontanée : junior
 
-> Bonjour [prénom],
+> Bonjour _[prénom]_,
 > 
 > Merci de votre candidature. Nous avons pris note de votre parcours de formation et de votre intérêt pour l'incubateur.
+>
+> _[Description des liens pertinents entre le parcours et les valeurs de l'incubateur.]_
 > 
 > Nous n'avons pas actuellement la capacité d'encadrement nécessaire pour accompagner des personnes effectuant une première expérience professionnelle dans le développement de services numériques.
 > 
