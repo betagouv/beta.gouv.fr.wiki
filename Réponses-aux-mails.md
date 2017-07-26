@@ -1,4 +1,4 @@
-## Candidature spontanée : junior
+## Candidature spontanée : débutant·e
 
 > Bonjour _[prénom]_,
 > 
