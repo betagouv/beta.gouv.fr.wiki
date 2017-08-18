@@ -57,6 +57,7 @@ Meta
 ----
 
 - [[Administration]] des outils de l'Incubateur.
+- On documente nos bonnes pratiques sur ce wiki pour pouvoir les modifier rapidement et facilement. Pour certaines de ces pratiques on s'est dit qu'il fallait faire plus attention, on les a mises [dans un autre dépôt](https://github.com/sgmap/regles)
 
 - - - -
 
