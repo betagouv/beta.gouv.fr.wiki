@@ -58,7 +58,7 @@ Environ 20 places au Secrétariat d'État en charge du Numérique (Hôtel de Bro
 
 À l'entrée, se présenter comme étant de la DINSIC.
 
-Les bureaux qui nous sont dévolus sont `DOM35_H4` et `DOM35_H2`, soit le 1<sup>er</sup> et le 3<sup>e</sup> dans le couloir par lequel on arrive.
+Le bureau qui nous est dévolus est le `H110 (salle Louise Weill)`, au premier étage à droite.
 
 ### Internet
 
