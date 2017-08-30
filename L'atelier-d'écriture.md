@@ -1,5 +1,3 @@
-L’atelier d’écriture
-
 La mission de beta.gouv.fr est de contribuer à l'innovation numérique dans l'administration. Nous avons conscience qu'une seule structure de ce type ne peut en aucun cas mener à bien cette mission à elle seule : il lui faudrait grossir à tel point qu'elle redeviendrait un « empire », une bureaucratie à part entière étouffant cette culture d'innovation.
 
 C'est pourquoi notre mission implique non seulement de faire, mais aussi de faire savoir, et plus largement de faire exemple : la transition numérique de l'administration sera le fait d'une multitude d'incubateurs de « Startups d'État » (ou de Startups de Ville, de Région…), et non d'un seul.
