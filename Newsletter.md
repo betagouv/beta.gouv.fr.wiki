@@ -22,6 +22,8 @@ Il faut penser à basculer dans l'onglet "version texte" et demander à Mailjet 
 
 Si tu n'as pas accès à Mailjet, il faut te créer un compte (gratuit) et demander à quelqu'un qui y a accès d'autoriser ton compte à accéder aux campagnes de beta.gouv.fr.
 
-Les newsletters successives sont baptisées d'après le calendrier révolutionnaire, juste parce que. On a deux newsletters par mois, donc ça fait par exemple "Thermidor I" et "Thermidor II".
+Les newsletters successives sont baptisées d'après le [calendrier révolutionnaire][], juste parce que. On a deux newsletters par mois, donc ça fait par exemple "Thermidor I" et "Thermidor II".
 
 Si tu as besoin de plus d'information, demande à @Morendil sur [🔒`#incubateur-site`](https://startups-detat.slack.com/messages/incubateur-site/).
+
+[calendrier révolutionnaire]: https://fr.wikipedia.org/wiki/Calendrier_r%C3%A9publicain
