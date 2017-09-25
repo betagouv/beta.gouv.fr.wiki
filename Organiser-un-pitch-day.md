@@ -1,9 +1,12 @@
 Qu'est-ce qu'un pitch day ?
 -----------
 Le pitch day, c'est une journée pour préparer et sélectionner des candidats intrapreneurs pour une nouvelle startup d'état dans une administration.
+
 Les candidats sont préparés toute la journée par les coachs startup de l'incubateur. 
 
-En fin de journée, ils présentent leur pitch de  service numérique devant un jury comprenant le dirigeant de l'administration, le représentant de l'incubateur et des jurys experts du numérique. 
+En fin de journée, ils présentent leurs pitchs de  service numérique devant un jury comprenant le dirigeant de l'administration, le représentant de l'incubateur et des jurys experts du numérique. 
+
+Un ou deux lauréats sont nommés. Ils doivent être libérés de leur mission actuelle sous un moi spour se dédier à leur startup.
 
 
 Comment proposer le pitch day
@@ -38,7 +41,8 @@ Préparation
 Déroulement
 -----------
 ### Introduction
-- intro par le Maître de Cérémonie Dila : intention et agenda de la journée
+- intro par le Maître de Cérémonie incubateur : intention et agenda de la journée
+- intro par le sponsor de l'administration
 - présentation de l’incubateur et du process
 - présentation des coachs et du jury
 
@@ -54,7 +58,11 @@ Déroulement
 * chaque candidat pitche le jury en moins de 3’
 * questions du jury en 7’
 * délibération du jury (env 30’)
-* annonce des résultats
+* annonce des lauréats
+* rappel par l'incubateur des prochaines étapes : être libéré de sa mission sous 1 mois, hébergement à l'incubateur, mise à disposition du coach et d'un développeur
+* fixer le comité de pilotage dans 6 mois
+* conclusion du sponsor de l'administration
+
 
 ### Général
 - Inviter les participants à publier leurs réutilisations sur data.gouv.fr dès le début de l'événement et leur rappeler à la fin.
@@ -65,20 +73,20 @@ Déroulement
 
 ### Conseils de coaching :
 sur le fond :
-* intensité : le problème est-il suffisamment intense pour accrocher la cible ? conseil  : chercher des indices  de preuve (plaintes par mail, tel, réseaux sociaux, forums, …)
-* taille : la cible concernée est-elle suffisamment large pour mériter l’investissement ? conseil : chercher des stats disponibles ? prévoir une perspective de dizaines de milliers de personnes à terme
-* solutions actuelles : comment font les gens actuellement ? et pourquoi cela ne les satisfait pas ? Conseil : penser aux solutions non informatiques, contournements, recours par mail, téléphone, …
-* partenaires : qui sont les partenaires de l’administration ou autres nécessaires au service ? Quel est l'intérêt pour le partenaire ?
-* proposition de valeur unique : quelle est la promesse de valeur ajoutée que propose le service par rapport aux solutions actuelles. Conseil : penser promesse de bénéfice, pas encore la solution
-* solution : idée de solution pour résoudre drastiquement le problème. Conseil : montrer une piste de solution, sans détail et sans s’y attacher. Montrer plutôt sa capacité à exploiter les nouveaux leviers du numériques pour résoudre les problèmes
-* mise sur le marché : avec qui commencer rapidement ? quel sous-segment d’usagers, sur quel sous problème, avec quel partenaire ? Conseil : affiner le premier sous-marché  : des premiers utilisateurs les plus concernés. Des premiers partenaires/ administrations les plus motivées et avec le moins de travail à faire. Des premières fonctionnalités ou expérimentations à tester très rapidement
-* mission organisation : quel est le rapport entre le problème à résoudre et la mission sociale de l'organisme sponsor ? 
+* **intensité**: le problème est-il suffisamment intense pour accrocher la cible ? conseil  : chercher des indices  de preuve (plaintes par mail, tel, réseaux sociaux, forums, …)
+* **taille**: la cible concernée est-elle suffisamment large pour mériter l’investissement ? conseil : chercher des stats disponibles ? prévoir une perspective de dizaines de milliers de personnes à terme
+* **solutions actuelles** : comment font les gens actuellement ? et pourquoi cela ne les satisfait pas ? Conseil : penser aux solutions non informatiques, contournements, recours par mail, téléphone, …
+* **partenaires**: qui sont les partenaires de l’administration ou autres nécessaires au service ? Quel est l'intérêt pour le partenaire ?
+* **proposition de valeur unique** : quelle est la promesse de valeur ajoutée que propose le service par rapport aux solutions actuelles. Conseil : penser promesse de bénéfice, pas encore la solution
+* **solution** : idée de solution pour résoudre drastiquement le problème. Conseil : montrer une piste de solution, sans détail et sans s’y attacher. Montrer plutôt sa capacité à exploiter les nouveaux leviers du numériques pour résoudre les problèmes
+* **mise sur le marché** : avec qui commencer rapidement ? quel sous-segment d’usagers, sur quel sous problème, avec quel partenaire ? Conseil : affiner le premier sous-marché  : des premiers utilisateurs les plus concernés. Des premiers partenaires/ administrations les plus motivées et avec le moins de travail à faire. Des premières fonctionnalités ou expérimentations à tester très rapidement
+* **mission organisation** : quel est le rapport entre le problème à résoudre et la mission sociale de l'organisme sponsor ? 
 
 
 Sur la forme :
-* clarté: un usager lambda comprendrait le pitch. Conseil : pas de jargon (raconter comme à sa mère). Etre concret (raconter l'expérience usager avant/ après)
-* concision : pitch en moins de 3’, réponse aux questions en - d’une minute. Conseil : regarder sa montre, faire des pauses pour préparer le prochain message
-* passion : le candidat transmet son envie de traiter le problème. Accrocher le jury par le partage d'une émotion, raconter une histoire vécue. Conseil : moduler la voix, faire des pauses 
+* **clarté**: un usager lambda comprendrait le pitch. Conseil : pas de jargon (raconter comme à sa mère). Etre concret (raconter l'expérience usager avant/ après)
+* **concision**: pitch en moins de 3’, réponse aux questions en - d’une minute. Conseil : regarder sa montre, faire des pauses pour préparer le prochain message
+* **passion**: le candidat transmet son envie de traiter le problème. Accrocher le jury par le partage d'une émotion, raconter une histoire vécue. Conseil : moduler la voix, faire des pauses 
 
 
 
