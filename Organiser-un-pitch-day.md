@@ -1,8 +1,21 @@
+Qu'est-ce qu'un pitch day ?
+-----------
+Le pitch day, c'est une journée pour préparer et sélectionner des candidats intrapreneurs pour une nouvelle startup d'état dans une administration.
+Les candidats sont préparés toute la journée par les coachs startup de l'incubateur. 
+
+En fin de journée, ils présentent leur pitch de  service numérique devant un jury comprenant le dirigeant de l'administration, le représentant de l'incubateur et des jurys experts du numérique. 
+
+
+Comment proposer le pitch day
+-----------
+
+(à remplir @hela @seb)
+
 Préparation
 -----------
 
 ### Équipe
-
+(à remplir @hela @seb)
 
 
 ## Logistique/ Matériel :
@@ -63,10 +76,9 @@ sur le fond :
 
 
 Sur la forme :
-*clarté: un usager lambda comprendrait le pitch. Conseil : pas de jargon. expliquer comme à sa mère.
-*concision : pitch en moins de 3’, réponse aux questions en - d’une minute. Conseil : regarder sa montre, faire des pauses pour préparer le prochain message
-*passion : le candidat transmet son envie de traiter le problème. Conseil : moduler la voix, faire des pauses
-* émotion : accrocher le jury par le partage d'une émotion. Ne pas rester sur l'administratif et technique. Par ex. en racontant une expérience individuelle(réelle si possible). Elargir en montrant l'ampleur du problème 
+* clarté: un usager lambda comprendrait le pitch. Conseil : pas de jargon (raconter comme à sa mère). Etre concret (raconter l'expérience usager avant/ après)
+* concision : pitch en moins de 3’, réponse aux questions en - d’une minute. Conseil : regarder sa montre, faire des pauses pour préparer le prochain message
+* passion : le candidat transmet son envie de traiter le problème. Accrocher le jury par le partage d'une émotion, raconter une histoire vécue. Conseil : moduler la voix, faire des pauses 
 
 
 
