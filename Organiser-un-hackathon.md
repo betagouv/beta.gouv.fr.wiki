@@ -24,7 +24,7 @@ Préparation
 - Un poste minimaliste dédié au vidéoprojecteur (type netbook premier prix avec les connectiques qu'il faut).
 - Télécommande / pointeur.
 
-###Préparation salle
+### Préparation salle
 - rangées de chaises face à l’écran
 -  videoprojecteur avec logo beta.gouv.fr en plein écran
 - drapeaux devant si dispo (solennel !)
