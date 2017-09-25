@@ -75,30 +75,31 @@ Déroulement
 - Limiter la durée des interventions/pitchs pour un démarrage rapide.
 
 ### Conseils de coaching :
-####sur le fond :
+sur le fond :
 * intensité : le problème est-il suffisamment intense pour accrocher la cible ? 
-** conseil à donner : chercher des indices  de preuve (plaintes par mail, tel, réseaux sociaux, forums, …)
+ * conseil à donner : chercher des indices  de preuve (plaintes par mail, tel, réseaux sociaux, forums, …)
 * taille : la cible concernée est-elle suffisamment large pour mériter l’investissement ? 
-** conseil : chercher des stats disponibles ? prévoir une perspective de dizaines de milliers de personnes à terme
+ * conseil : chercher des stats disponibles ? prévoir une perspective de dizaines de milliers de personnes à terme
 * solutions actuelles : comment font les gens actuellement ? et pourquoi cela ne les satisfait pas ?
-** conseil : penser aux solutions non informatiques, contournements, recours par mail, téléphone, …
+ * conseil : penser aux solutions non informatiques, contournements, recours par mail, téléphone, …
 * partenaires : qui sont les partenaires de l’administration ou autres nécessaires au service ? 
 * proposition de valeur unique : quelle est la promesse de valeur ajoutée que propose le service par rapport aux solutions actuelles
-** conseil : penser promesse de bénéfice, pas encore la solution
+ * conseil : penser promesse de bénéfice, pas encore la solution
 * solution : idée de solution pour résoudre drastiquement le problème
-** conseil : montrer une piste de solution, sans détail et sans s’y attacher. 
+ * conseil : montrer une piste de solution, sans détail et sans s’y attacher. 
 * Montrer plutôt sa capacité à exploiter les nouveaux leviers du numériques pour résoudre les problèmes
 * mise sur le marché : avec qui commencer rapidement ? quel sous-segment d’usagers, sur quel sous problème, avec quel partenaire ? 
-** conseil : affiner le premier sous-marché  : des premiers utilisateurs les plus concernés. Des premiers partenaires/ administrations les plus motivées et avec le moins de travail à faire
+ * conseil : affiner le premier sous-marché  : des premiers utilisateurs les plus concernés. Des premiers partenaires/ administrations les plus motivées et avec le moins de travail à faire
 
 
-####sur la forme :
+Sur la forme :
 *clarté: un usager lambda comprendrait le pitch. 
-**conseil : pas de jargon. expliquer à sa mère.
+ *conseil : pas de jargon. expliquer comme à sa mère.
 *concision : pitch en moins de 3’, réponse aux questions en - d’une minute.
-**conseil : regarder sa montre, faire des pauses pour préparer le prochain message
+ *conseil : regarder sa montre, faire des pauses pour préparer le prochain message
 *passion : le candidat transmet son envie de traiter le problème. 
-**conseil : moduler la voix, faire des pauses
+ *conseil : moduler la voix, faire des pauses
+* émotion : accrocher le jury par le partage d'une émotion
 
 
 ### Lieu
