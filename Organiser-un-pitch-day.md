@@ -19,7 +19,8 @@ Préparation
 
 ### Équipe
 (à remplir @hela @seb)
-
+- Constituer une vraie équipe-projet dès le debut : un·e responsable salle et matériel, un·e responsable data, un·e responsable accès aux données, un·e responsable com'/participants, un·e responsable déroulé de l'évenement.
+- Exemple de [note de cadrage](https://drive.google.com/open?id=0B4-Ku7NUunvXYXF6VjlvOFJzRzA) pour l'organisation d'un hackathon.
 
 ## Logistique/ Matériel :
 
