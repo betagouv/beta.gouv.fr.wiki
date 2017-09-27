@@ -9,13 +9,10 @@ En fin de journée, ils présentent leurs pitchs de  service numérique devant u
 Un ou deux lauréats sont nommés. Ils doivent être libérés de leur mission actuelle sous un moi spour se dédier à leur startup.
 
 
-Comment proposer le pitch day
+Comment préparer le pitch day
 -----------
 
-(à remplir @hela @seb)
-
-Préparation
------------
+On suppose à ce stade qu'on a un sponsor type DG qui dit « maintenant on le fait on sélectionne des intrapreneurs dans cette fourchette de date »
 
 ### Équipe
 (à remplir @hela @seb)
