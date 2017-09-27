@@ -20,6 +20,7 @@ On suppose à ce stade qu'on a un sponsor type DG qui dit « maintenant on le fa
 - L'invitation : « Vous êtes témoin d'un irritant dans la relation de vos usagers avec votre administration ? Vous avez une idée de solution numérique qui pourrait résoudre ce problème ? Vous êtes prêt à vous y consacrer pendant 6 à 18 mois ? Venez le XXX à XXX »
 - L'invitation doit partir de l'email du directeur ou à minima "message de la part du directeur".
 - Avec un lien vers le formulaire pour déposer l'idée (sur une plateforme, un Google form, une page sur l'intranet)
+- Si vous avez la moindre question, contactez XXX. Le coach reçoit aussi les demandes.
 
 
 ### Assurer en amont la libération des intrapreneurs
