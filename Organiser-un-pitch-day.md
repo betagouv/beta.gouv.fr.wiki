@@ -67,6 +67,10 @@ Déroulement
 * fixer le comité de pilotage dans 6 mois
 * conclusion du sponsor de l'administration
 
+### Les premiers jours
+
+- Mais je vais plus faire mon ancien boulot ?
+* Non l'intrapreneur est libéré de ses autres obligations à 100%. Plus d'autres engagements, plus d'autres responsabilités. Bien sûr il restera encore quelques rendez-vous par mois correspondant à leur ancienne mission mais l'intrapreneur a laissé ses autres engagements.
 
 ### Général
 - Inviter les participants à publier leurs réutilisations sur data.gouv.fr dès le début de l'événement et leur rappeler à la fin.
