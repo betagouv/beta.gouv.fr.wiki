@@ -22,7 +22,7 @@ On suppose à ce stade qu'on a un sponsor type DG qui dit « maintenant on le fa
 - Avec un lien vers le formulaire pour déposer l'idée (sur une plateforme, un Google form, une page sur l'intranet)
 
 
-### Pré libérer les acteurs
+### Assurer en amont la libération des intrapreneurs
 (à remplir @hela @seb)
 - Constituer une vraie équipe-projet dès le debut : un·e responsable salle et matériel, un·e responsable data, un·e responsable accès aux données, un·e responsable com'/participants, un·e responsable déroulé de l'évenement.
 - Exemple de [note de cadrage](https://drive.google.com/open?id=0B4-Ku7NUunvXYXF6VjlvOFJzRzA) pour l'organisation d'un hackathon.
