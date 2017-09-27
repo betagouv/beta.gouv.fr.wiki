@@ -12,9 +12,15 @@ Un ou deux lauréats sont nommés. Ils doivent être libérés de leur mission a
 Comment préparer le pitch day
 -----------
 
-On suppose à ce stade qu'on a un sponsor type DG qui dit « maintenant on le fait on sélectionne des intrapreneurs dans cette fourchette de date »
+On suppose à ce stade qu'on a un sponsor type DG qui dit « maintenant on le fait on sélectionne des intrapreneurs dans cette fourchette de date ».
 
-### Équipe
+### Envoyer l'appel à projet
+
+- minimum 1 mois entre l'envoie de l'invit et le pitch day pour recueillir suffisamment de soumissions
+- support : sur une plateforme, un Google form, une page sur l'intranet
+- L'invitation : « Vous êtes témoin d'un irritant dans la relation de vos usagers avec votre administration ? Vous avez une idée de solution numérique qui pourrait résoudre ce problème ? Vous êtes prêt à vous y consacrer pendant 6 à 18 mois ? Venez le XXX à XXX »
+
+### Pré libérer les acteurs
 (à remplir @hela @seb)
 - Constituer une vraie équipe-projet dès le debut : un·e responsable salle et matériel, un·e responsable data, un·e responsable accès aux données, un·e responsable com'/participants, un·e responsable déroulé de l'évenement.
 - Exemple de [note de cadrage](https://drive.google.com/open?id=0B4-Ku7NUunvXYXF6VjlvOFJzRzA) pour l'organisation d'un hackathon.
