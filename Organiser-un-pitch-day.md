@@ -9,8 +9,7 @@ En fin de journée, ils présentent leur pitch de nouveau service numérique dev
 Un ou deux lauréats sont nommés. Ils sont libérés de leur mission actuelle sous un mois pour se dédier à leur Startup.
 
 
-Avant le jour J : préparer le pitch day
------------
+## Avant le jour J : préparer le pitch day
 
 On suppose à ce stade qu'on a un sponsor de type DG qui vérifie [les conditions d'engagements qui le concernent](Conditions-d’engagement).
 
@@ -26,7 +25,7 @@ On suppose à ce stade qu'on a un sponsor de type DG qui vérifie [les condition
 - Laisser une porte ouverte au question : « Si vous avez la moindre question, contactez XXX ». Le coach reçoit aussi ces emails ainsi que les projets déposés.
 
 
-## Sélectionner les participants retenus pour le pitch day
+### Sélectionner les participants retenus pour le pitch day
 
 En moyenne 1% des destinataires de l'appel à intrapreneur candidatent (10 projets déposé pour 1 000 employés à la DILA, 200 projets déposés pour 20 000 agents chez Pôle emploi). Or le jury peu difficilement voir plus de 10 à 20 personnes en fin de pitch day. Il faut donc sélectionner les 10 à 20 participants de la journée si il y a plus de dossiers déposés (parfois plusieurs centaines).
 
@@ -36,11 +35,11 @@ Mode de sélection le plus efficace :
 - chacun des 4 membres du pré-jury ajoute une croix sur les lignes des personnes qu'il souhaite voir au pitch day
 - on ordonne le spreadsheet par le nombre de croix, et on garde les 10 à 20 personnes avec le plus de croix
 
-## Inviter les candidats intrapreneurs retenus
+### Inviter les candidats intrapreneurs retenus
 
 Par email avec le jour, le lieu en leur disant que la seule préparation envisageable avant le pitch day consiste à s'entraîner sur son pitch de 3 minute.
 
-## Mettre en place le matériel
+### Mettre en place le matériel
 
 - rangées de chaises face à l’écran
 - drapeaux devant si dispo (solennel !)
@@ -49,13 +48,12 @@ Par email avec le jour, le lieu en leur disant que la seule préparation envisag
 - différentes tables dans les coins de la salle pour préparer les pitchs
 - commander café, jus, gâteaux
 
-
-## Communiquer sur l'événement dans les communautés
+### Communiquer sur l'événement dans les communautés
 
 - Compte Twitter beta.gouv.fr
 
-Le jour J : déroulement
------------
+## Le jour J : déroulement
+
 ### Introduction
 - intro par le Maître de Cérémonie incubateur : intention et agenda de la journée
 - intro par le sponsor de l'administration
