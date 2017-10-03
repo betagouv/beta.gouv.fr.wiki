@@ -2,7 +2,7 @@ Qu'est-ce qu'un pitch day ?
 -----------
 Le pitch day, c'est une journée pour préparer et sélectionner des intrapreneurs pour une nouvelle Startup d'Etat dans une administration.
 
-Les candidats sont préparés toute la journée par les coachs Startup de l'incubateur et par d'autres intrapreneurs expérimentés.
+Les candidats sont préparés toute la journée par les coachs Startup de l'incubateur et par des intrapreneurs expérimentés.
 
 En fin de journée, ils présentent leur pitch de nouveau service numérique devant un jury comprenant le dirigeant de l'administration, le représentant de l'incubateur et des jurys experts du numérique. 
 
@@ -18,18 +18,27 @@ On suppose à ce stade qu'on a un sponsor de type DG qui vérifie [les condition
 
 - Quand : minimum 1 mois entre l'envoi de l'appel à projet et le pitch day pour recueillir suffisamment de soumissions
 - L'invitation : « Vous êtes témoin d'un irritant dans la relation de vos usagers avec votre administration ? Vous avez une idée de solution numérique qui pourrait résoudre ce problème ? Vous êtes prêt à vous y consacrer pendant 6 à 18 mois ? Venez le XXX à XXX »
+- Des exemples d'appel à projet :
 - L'invitation doit partir de l'email du directeur ou à minima sous la forme d’un « message de la part du directeur ».
 - Ecrire l'email à 4 mains avec l'administration
 - Avec un lien vers le formulaire pour déposer l'idée (sur une plateforme d'appel à projet, un Google form, une page sur l'intranet, etc)
+- Des exemples de champs de formulaires de dépôt de candidature : 
 - Laisser une porte ouverte au question : « Si vous avez la moindre question, contactez XXX ». Le coach reçoit aussi ces emails ainsi que les projets déposés.
-- Des exemples d'appel à projet :
+
 
 ## Sélectionner les participants retenus pour le pitch day
 
-En moyenne 1% des destinataires de l'appel à intrapreneur candidatent (10 projets pour 1 000 employés à la DILA, 200 projets pour 20 000 agents chez Pôle emploi). Or la contrainte c'est que le jury peu difficilement voir plus de 15/20 personnes en fin de pitch day. Il faut donc sélectionner les 15 à 20 participants à la journée si il y a plus de dossiers déposés.
+En moyenne 1% des destinataires de l'appel à intrapreneur candidatent (10 projets déposé pour 1 000 employés à la DILA, 200 projets déposés pour 20 000 agents chez Pôle emploi). Or le jury peu difficilement voir plus de 10 à 20 personnes en fin de pitch day. Il faut donc sélectionner les 10 à 20 participants de la journée si il y a plus de dossiers déposés (parfois plusieurs centaines).
 
 Mode de sélection le plus efficace :
-- 
+- constituer un pré-jury avec 2 personnes de l'administration et 2 personnes de beta.gouv
+- partager un Google spreadsheet avec une ligne par projet
+- chacun des 4 membres du pré-jury ajoute une croix sur les lignes des personnes qu'il souhaite voir au pitch day
+- on ordonne le spreadsheet par le nombre de croix, et on garde les 10 à 20 personnes avec le plus de croix
+
+## Inviter les candidats intrapreneurs retenus
+
+Par email avec le jour, le lieu en leur disant que la seule préparation envisageable avant le pitch day consiste à s'entraîner sur son pitch de 3 minute.
 
 ## Mettre en place le matériel
 
@@ -41,7 +50,7 @@ Mode de sélection le plus efficace :
 - commander café, jus, gâteaux
 
 
-## Communiquer sur l'événement
+## Communiquer sur l'événement dans les communautés
 
 - Compte Twitter beta.gouv.fr
 
