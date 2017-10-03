@@ -22,6 +22,8 @@ On suppose à ce stade qu'on a un sponsor de type DG qui vérifie [les condition
 - Ecrire l'email à 4 mains avec l'administration
 - Avec un lien vers le formulaire pour déposer l'idée (sur une plateforme d'appel à projet, un Google form, une page sur l'intranet, etc)
 - Laisser une porte ouverte au question : « Si vous avez la moindre question, contactez XXX ». Le coach reçoit aussi ces emails ainsi que les projets déposés.
+- Des exemples d'appel à projet :
+
 
 
 ### Assurer en amont la libération des intrapreneurs
