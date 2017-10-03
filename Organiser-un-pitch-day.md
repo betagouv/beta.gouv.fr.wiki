@@ -24,17 +24,16 @@ On suppose à ce stade qu'on a un sponsor de type DG qui vérifie [les condition
 - Laisser une porte ouverte au question : « Si vous avez la moindre question, contactez XXX ». Le coach reçoit aussi ces emails ainsi que les projets déposés.
 - Des exemples d'appel à projet :
 
+## Sélectionner les participants retenus pour le pitch day
 
+En moyenne 1% des destinataires de l'appel à intrapreneur candidatent (10 projets pour 1 000 employés à la DILA, 200 projets pour 20 000 agents chez Pôle emploi). Or la contrainte c'est que le jury peu difficilement voir plus de 15/20 personnes en fin de pitch day. Il faut donc sélectionner les 15 à 20 participants à la journée si il y a plus de dossiers déposés.
 
-### Assurer en amont la libération des intrapreneurs
-(à remplir @hela @seb)
-- Constituer une vraie équipe-projet dès le debut : un·e responsable salle et matériel, un·e responsable data, un·e responsable accès aux données, un·e responsable com'/participants, un·e responsable déroulé de l'évenement.
-- Exemple de [note de cadrage](https://drive.google.com/open?id=0B4-Ku7NUunvXYXF6VjlvOFJzRzA) pour l'organisation d'un hackathon.
+Mode de sélection le plus efficace :
+- 
 
-## Logistique/ Matériel :
+## Mettre en place le matériel
 
 - rangées de chaises face à l’écran
-- videoprojecteur avec logo beta.gouv.fr en plein écran
 - drapeaux devant si dispo (solennel !)
 - table pour jury face à l’écran
 - de l’espace suffisant pour les présentateurs
@@ -42,11 +41,9 @@ On suppose à ce stade qu'on a un sponsor de type DG qui vérifie [les condition
 - commander café, jus, gâteaux
 
 
-### Communauté
+## Communiquer sur l'événement
 
-- Communiquer sur l'événement (blog d'Étalab, Twitter…).
-- Ouvrir systématiquement un pad pour que les gens puissent se préparer avant sur certains sujets.
-- Vérifier qu'il n'y a pas de collision avec un autre événement sur le même créneau pour la même communauté.
+- Compte Twitter beta.gouv.fr
 
 Le jour J : déroulement
 -----------
