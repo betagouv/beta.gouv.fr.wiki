@@ -64,13 +64,14 @@ Par email avec le jour, le lieu. Pour ceux qui posent la question (ça ne manque
 * les candidats tournent d’une table de coach à l’autre (optionnellement prévoir des cadences de 20’, mais l’auto-discipline a bien fonctionné)
 * le coach invite le candidat à pitcher immédiatement son idée en moins de 3 min
 * le coach simule le jury en challengeant le candidat
-* le coach debriefe le candidat. Commencer par les qualités du pitch puis les axes d’amélioration (voir chapitre “comment coacher les candidats?”)
+* le coach debriefe le candidat, cf les conseils de coaching ci-dessous
 
-### Conseils de coaching :
+### Conseils de coaching
 
 Sur le fond :
-* **intensité**: le problème est-il suffisamment intense pour accrocher la cible ? conseil  : chercher des indices  de preuve (plaintes par mail, tel, réseaux sociaux, forums, …)
-* **taille**: la cible concernée est-elle suffisamment large pour mériter l’investissement ? conseil : chercher des stats disponibles ? prévoir une perspective de dizaines de milliers de personnes à terme
+* **problème**: le candidat doit pitcher le problème avant de pitcher sa solution ! 
+* **intensité du problème**: le problème est-il suffisamment intense pour accrocher la cible ? conseil  : chercher des indices  de preuve (plaintes par mail, tel, réseaux sociaux, forums, …). Titiller le candidat : « présenté comme ça j'ai pas mal », « raconte le pour que ça nous prenne aux tripes ».
+* **taille du « marché »**: la cible concernée est-elle suffisamment large pour mériter l’investissement ? conseil : chercher des stats disponibles ? prévoir une perspective de centaines de milliers de personnes concernées à terme
 * **solutions actuelles** : comment font les gens actuellement ? et pourquoi cela ne les satisfait pas ? Conseil : penser aux solutions non informatiques, contournements, recours par mail, téléphone, …
 * **partenaires**: qui sont les partenaires de l’administration ou autres nécessaires au service ? Quel est l'intérêt pour le partenaire ?
 * **proposition de valeur unique** : quelle est la promesse de valeur ajoutée que propose le service par rapport aux solutions actuelles. Conseil : penser promesse de bénéfice, pas encore la solution
