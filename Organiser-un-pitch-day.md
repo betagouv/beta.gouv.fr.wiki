@@ -9,7 +9,7 @@ En fin de journée, ils présentent leur pitch de nouveau service numérique dev
 Un ou deux lauréats sont nommés. Ils sont libérés de leur mission actuelle sous un mois pour se dédier à leur Startup.
 
 
-Comment préparer le pitch day
+Avant le jour J : préparer le pitch day
 -----------
 
 On suppose à ce stade qu'on a un sponsor type DG qui dit « maintenant on le fait on sélectionne des intrapreneurs dans cette fourchette de date ».
@@ -46,7 +46,7 @@ On suppose à ce stade qu'on a un sponsor type DG qui dit « maintenant on le fa
 - Ouvrir systématiquement un pad pour que les gens puissent se préparer avant sur certains sujets.
 - Vérifier qu'il n'y a pas de collision avec un autre événement sur le même créneau pour la même communauté.
 
-Déroulement
+Le jour J : déroulement
 -----------
 ### Introduction
 - intro par le Maître de Cérémonie incubateur : intention et agenda de la journée
