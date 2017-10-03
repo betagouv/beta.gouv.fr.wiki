@@ -1,9 +1,6 @@
-Objectif
---------
+_Le contenu ci-dessous a originalement été consolidé par [Étalab](https://semestriel.framapad.org/p/Retours_XP_Hackathons)_
 
-Le hackathon permet de sélectionner un ou des intrapreneurs qui vont chacun lancer une Startup d'Etat dans les semaines qui suivent le hackathon.
-
-Préparation avant le hackathon
+Préparation
 -----------
 
 ### Équipe
@@ -49,7 +46,7 @@ Préparation avant le hackathon
 - Ouvrir systématiquement un pad pour que les gens puissent se préparer avant sur certains sujets.
 - Vérifier qu'il n'y a pas de collision avec un autre événement sur le même créneau pour la même communauté.
 
-Déroulement le jour J
+Déroulement
 -----------
 
 ### Général
