@@ -67,7 +67,7 @@ Par email avec le jour, le lieu. Pour ceux qui posent la question (ça ne manque
 * le coach debriefe le candidat. Commencer par les qualités du pitch puis les axes d’amélioration (voir chapitre “comment coacher les candidats?”)
 
 ### Conseils de coaching :
-sur le fond :
+Sur le fond :
 * **intensité**: le problème est-il suffisamment intense pour accrocher la cible ? conseil  : chercher des indices  de preuve (plaintes par mail, tel, réseaux sociaux, forums, …)
 * **taille**: la cible concernée est-elle suffisamment large pour mériter l’investissement ? conseil : chercher des stats disponibles ? prévoir une perspective de dizaines de milliers de personnes à terme
 * **solutions actuelles** : comment font les gens actuellement ? et pourquoi cela ne les satisfait pas ? Conseil : penser aux solutions non informatiques, contournements, recours par mail, téléphone, …
@@ -76,7 +76,6 @@ sur le fond :
 * **solution** : idée de solution pour résoudre drastiquement le problème. Conseil : montrer une piste de solution, sans détail et sans s’y attacher. Montrer plutôt sa capacité à exploiter les nouveaux leviers du numériques pour résoudre les problèmes
 * **mise sur le marché** : avec qui commencer rapidement ? quel sous-segment d’usagers, sur quel sous problème, avec quel partenaire ? Conseil : affiner le premier sous-marché  : des premiers utilisateurs les plus concernés. Des premiers partenaires/ administrations les plus motivées et avec le moins de travail à faire. Des premières fonctionnalités ou expérimentations à tester très rapidement
 * **mission organisation** : quel est le rapport entre le problème à résoudre et la mission sociale de l'organisme sponsor ? 
-
 
 Sur la forme :
 * **clarté**: un usager lambda comprendrait le pitch. Conseil : pas de jargon (raconter comme à sa mère). Etre concret (raconter l'expérience usager avant/ après)
