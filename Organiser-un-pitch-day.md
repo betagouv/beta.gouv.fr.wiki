@@ -69,6 +69,7 @@ Par email avec le jour, le lieu. Pour ceux qui posent la question (ça ne manque
 ### Conseils de coaching
 
 Sur le fond :
+* **présentation**: la plupart oublient de se présenter en quelques mots, leur rappeler.
 * **problème**: le candidat doit pitcher le problème avant de pitcher sa solution !
 * **mission organisation** : quel est le rapport entre le problème à résoudre et la mission sociale de l'organisme sponsor ? 
 * **intensité du problème**: le problème est-il suffisamment intense pour accrocher la cible ? conseil  : chercher des indices  de preuve (plaintes par mail, tel, réseaux sociaux, forums, …). Titiller le candidat : « présenté comme ça j'ai pas mal », « raconte le pour que ça nous prenne aux tripes ».
