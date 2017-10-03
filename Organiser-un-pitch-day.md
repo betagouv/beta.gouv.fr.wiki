@@ -12,7 +12,7 @@ Un ou deux lauréats sont nommés. Ils sont libérés de leur mission actuelle s
 Avant le jour J : préparer le pitch day
 -----------
 
-On suppose à ce stade qu'on a un sponsor type DG qui dit « maintenant on le fait on sélectionne des intrapreneurs dans cette fourchette de date ».
+On suppose à ce stade qu'on a un sponsor type DG qui vérifie [les conditions d'engagements qui le concernent](Conditions-d’engagement).
 
 ### Envoyer l'appel à projet
 
