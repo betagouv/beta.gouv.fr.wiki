@@ -22,7 +22,7 @@ Ces engagements se matérialisent par la signature formelle ou informelle de not
 * Il sait se remettre en question.
 * C’est une empêcheuse de tourner en rond, mais avec le sourire.
 
-Un bon moyen de l'identifier consiste à [[organiser un pitchday]].
+Un bon moyen de l'identifier consiste à [[organiser un pitch day]].
 
 > Ces conditions sont issues de l’article de blog [Intrapreneur de Startup d’État : les conditions du succès](https://beta.gouv.fr/2017/03/06/intrapreneur-les-conditions-du-succes.html).
 
