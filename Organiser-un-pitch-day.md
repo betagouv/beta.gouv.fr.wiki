@@ -1,6 +1,6 @@
 Qu'est-ce qu'un pitch day ?
 -----------
-Le pitch day, c'est une journée pour préparer et sélectionner des candidats intrapreneurs pour une nouvelle Startup d'Etat dans une administration.
+Le pitch day, c'est une journée pour préparer et sélectionner des intrapreneurs pour une nouvelle Startup d'Etat dans une administration.
 
 Les candidats sont préparés toute la journée par les coachs Startup de l'incubateur et par d'autres intrapreneurs expérimentés.
 
