@@ -12,16 +12,16 @@ Un ou deux lauréats sont nommés. Ils sont libérés de leur mission actuelle s
 Avant le jour J : préparer le pitch day
 -----------
 
-On suppose à ce stade qu'on a un sponsor type DG qui vérifie [les conditions d'engagements qui le concernent](Conditions-d’engagement).
+On suppose à ce stade qu'on a un sponsor de type DG qui vérifie [les conditions d'engagements qui le concernent](Conditions-d’engagement).
 
 ### Envoyer l'appel à projet
 
-- minimum 1 mois entre l'envoie de l'invit et le pitch day pour recueillir suffisamment de soumissions
+- Quand : minimum 1 mois entre l'envoi de l'appel à projet et le pitch day pour recueillir suffisamment de soumissions
 - L'invitation : « Vous êtes témoin d'un irritant dans la relation de vos usagers avec votre administration ? Vous avez une idée de solution numérique qui pourrait résoudre ce problème ? Vous êtes prêt à vous y consacrer pendant 6 à 18 mois ? Venez le XXX à XXX »
-- L'invitation doit partir de l'email du directeur ou à minima "message de la part du directeur".
-- Ecrire l'email à 4 mains avec l'administration.
-- Avec un lien vers le formulaire pour déposer l'idée (sur une plateforme, un Google form, une page sur l'intranet)
-- Si vous avez la moindre question, contactez XXX. Le coach reçoit aussi les demandes.
+- L'invitation doit partir de l'email du directeur ou à minima sous la forme d’un « message de la part du directeur ».
+- Ecrire l'email à 4 mains avec l'administration
+- Avec un lien vers le formulaire pour déposer l'idée (sur une plateforme d'appel à projet, un Google form, une page sur l'intranet, etc)
+- Laisser une porte ouverte au question : « Si vous avez la moindre question, contactez XXX ». Le coach reçoit aussi ces emails ainsi que les projets déposés.
 
 
 ### Assurer en amont la libération des intrapreneurs
