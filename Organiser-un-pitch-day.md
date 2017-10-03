@@ -6,7 +6,7 @@ Les candidats sont préparés toute la journée par les coachs Startup de l'incu
 
 En fin de journée, ils présentent leur pitch de nouveau service numérique devant un jury comprenant le dirigeant de l'administration, le représentant de l'incubateur et des jurys experts du numérique. 
 
-Un ou deux lauréats sont nommés. Ils sont libérés de leur mission actuelle sous un moi pour se dédier à leur Startup.
+Un ou deux lauréats sont nommés. Ils sont libérés de leur mission actuelle sous un mois pour se dédier à leur Startup.
 
 
 Comment préparer le pitch day
