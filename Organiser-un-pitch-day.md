@@ -4,7 +4,7 @@ Le pitch day, c'est une journée pour préparer et sélectionner des candidats i
 
 Les candidats sont préparés toute la journée par les coachs Startup de l'incubateur et par d'autres intrapreneurs expérimentés.
 
-En fin de journée, ils présentent leurs pitchs de nouveau service numérique devant un jury comprenant le dirigeant de l'administration, le représentant de l'incubateur et des jurys experts du numérique. 
+En fin de journée, ils présentent leur pitch de nouveau service numérique devant un jury comprenant le dirigeant de l'administration, le représentant de l'incubateur et des jurys experts du numérique. 
 
 Un ou deux lauréats sont nommés. Ils sont libérés de leur mission actuelle sous un moi pour se dédier à leur Startup.
 
