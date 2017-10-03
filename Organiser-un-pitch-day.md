@@ -69,7 +69,8 @@ Par email avec le jour, le lieu. Pour ceux qui posent la question (ça ne manque
 ### Conseils de coaching
 
 Sur le fond :
-* **problème**: le candidat doit pitcher le problème avant de pitcher sa solution ! 
+* **problème**: le candidat doit pitcher le problème avant de pitcher sa solution !
+* **mission organisation** : quel est le rapport entre le problème à résoudre et la mission sociale de l'organisme sponsor ? 
 * **intensité du problème**: le problème est-il suffisamment intense pour accrocher la cible ? conseil  : chercher des indices  de preuve (plaintes par mail, tel, réseaux sociaux, forums, …). Titiller le candidat : « présenté comme ça j'ai pas mal », « raconte le pour que ça nous prenne aux tripes ».
 * **taille du « marché »**: la cible concernée est-elle suffisamment large pour mériter l’investissement ? conseil : chercher des stats disponibles ? prévoir une perspective de centaines de milliers de personnes concernées à terme
 * **solutions actuelles** : comment font les gens actuellement ? et pourquoi cela ne les satisfait pas ? Conseil : penser aux solutions non informatiques, contournements, recours par mail, téléphone, …
@@ -77,32 +78,33 @@ Sur le fond :
 * **proposition de valeur unique** : quelle est la promesse de valeur ajoutée que propose le service par rapport aux solutions actuelles. Conseil : penser promesse de bénéfice, pas encore la solution
 * **solution** : idée de solution pour résoudre drastiquement le problème. Conseil : montrer une piste de solution, sans détail et sans s’y attacher. Montrer plutôt sa capacité à exploiter les nouveaux leviers du numériques pour résoudre les problèmes
 * **mise sur le marché** : avec qui commencer rapidement ? quel sous-segment d’usagers, sur quel sous problème, avec quel partenaire ? Conseil : affiner le premier sous-marché  : des premiers utilisateurs les plus concernés. Des premiers partenaires/ administrations les plus motivées et avec le moins de travail à faire. Des premières fonctionnalités ou expérimentations à tester très rapidement
-* **mission organisation** : quel est le rapport entre le problème à résoudre et la mission sociale de l'organisme sponsor ? 
 
 Sur la forme :
-* **clarté**: un usager lambda comprendrait le pitch. Conseil : pas de jargon (raconter comme à sa mère). Etre concret (raconter l'expérience usager avant/ après)
+* **clarté**: un usager lambda comprendrait le pitch. Conseil : pas de jargon (raconter comme à sa mère). Etre concret (raconter l'expérience usager avant/ après).
 * **concision**: pitch en moins de 3’, réponse aux questions en - d’une minute. Conseil : regarder sa montre, faire des pauses pour préparer le prochain message
+* **écoute** : le candidat écoute et prend en compte les feedbacks, il n'est pas attaché mordicus à l'idée de solution qu'il avait en début de journée
 * **passion**: le candidat transmet son envie de traiter le problème. Accrocher le jury par le partage d'une émotion, raconter une histoire vécue. Conseil : moduler la voix, faire des pauses 
 
 ### Pitch devant le jury
 * tirage au sort d’ordre de passage
+* distribuer au jury un simple grille de prise de note aidant à se souvenir des candidats lors des délibérations. Exemple ici.
 * chaque candidat pitche le jury en moins de 3’
-* questions du jury en 7’
-* délibération du jury (env 30’)
+* questions du jury en 5’
+* délibération du jury (entre 30’ et 2h suivant le nombre de candidats)
 * annonce des lauréats
-* rappel par l'incubateur des prochaines étapes : être libéré de sa mission sous 1 mois, hébergement à l'incubateur, mise à disposition du coach et d'un développeur
+* annoncer la suite des évènements : les gagnants vont être libérés de leur mission sous 1 mois, accompagné par un  coach et reverront le sponsor dans 6 mois
 * fixer le comité de pilotage dans 6 mois
 * conclusion du sponsor de l'administration
 
-### Les premiers jours
+## Communication interne et externe
 
+- Twitter des photos et infos de la journée
+- annoncer sur le Slack beta.gouv.fr les Startups qui ont gagné (problèmes, intra, coach)
+
+## Les premiers jours
+
+=> A refactorer dans une page dédiée
 - Mais je vais plus faire mon ancien boulot ?
 * Non l'intrapreneur est libéré de ses autres obligations à 100%. Plus d'autres engagements, plus d'autres responsabilités. Bien sûr il restera encore quelques rendez-vous par mois correspondant à leur ancienne mission mais l'intrapreneur a laissé ses autres engagements.
 * En revanche l'intrapreneur doit garder les pieds dans le terrain, il passe une bonne partie de sa semaine dans ses anciens locaux.
 
-
-Suivi
------
-
-- Publier un article de récap' sur le blog avec des liens vers les réutilisations et vers les présentations.
-- Faire un débrief sur les retours des participants sur les données, les outils, l'événement, le lieu…
