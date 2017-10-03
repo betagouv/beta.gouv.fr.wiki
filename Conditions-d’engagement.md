@@ -8,6 +8,8 @@
 * Qui a compris la démarche de construction avec une bêta au bout de 6 mois et des retours quantitatifs et qualitatifs qui prouvent (ou pas) qu’il y a un marché.
 * Qui s’engage à revoir la Startup 6 mois après son lancement pour décider de quitter ou doubler l’investissement, à la vue des retours d’usage qualitatifs et quantitatifs de la version bêta.
 
+Ces engagements se matérialisent par la signature formelle ou informelle de notre [Memorandum of Understanding](https://docs.google.com/document/d/19Z846X0pJQMnqunK-uX8md9Xi1iSek3TwFpoh8niPo0/edit).
+
 ## On a un·e intrapreneur
 
 * Elle est opiniâtre et tenace.
@@ -20,7 +22,7 @@
 * Il sait se remettre en question.
 * C’est une empêcheuse de tourner en rond, mais avec le sourire.
 
-Un bon moyen de l'identifier consiste à [[organiser un hackathon]].
+Un bon moyen de l'identifier consiste à [[organiser un pitchday]].
 
 > Ces conditions sont issues de l’article de blog [Intrapreneur de Startup d’État : les conditions du succès](https://beta.gouv.fr/2017/03/06/intrapreneur-les-conditions-du-succes.html).
 
