@@ -55,9 +55,8 @@ Par email avec le jour, le lieu. Pour ceux qui posent la question (ça ne manque
 ## Le jour J : déroulement
 
 ### Introduction
-- intro par le Maître de Cérémonie incubateur : intention et agenda de la journée
-- intro par le sponsor de l'administration
-- présentation de l’incubateur et du process
+- intro par le maître de cérémonie, le plus souvent le porteur de l'initiative dans l'administration
+- présentation de l'agenda de la journée.
 - présentation des coachs et du jury
 
 ### Phase de coaching des candidats
