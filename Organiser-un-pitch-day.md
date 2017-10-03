@@ -60,34 +60,11 @@ Par email avec le jour, le lieu. Pour ceux qui posent la question (ça ne manque
 - présentation des coachs et du jury
 
 ### Phase de coaching des candidats
-* les coachs s’installent sur chaque table de préparation (dans des coins de la salle pour ne pas se déranger)
+* les coachs s’installent dans divers espaces disponibles pour ne pas se déranger quand les candidats répètent leur pitch
 * les candidats tournent d’une table de coach à l’autre (optionnellement prévoir des cadences de 20’, mais l’auto-discipline a bien fonctionné)
 * le coach invite le candidat à pitcher immédiatement son idée en moins de 3 min
 * le coach simule le jury en challengeant le candidat
 * le coach debriefe le candidat. Commencer par les qualités du pitch puis les axes d’amélioration (voir chapitre “comment coacher les candidats?”)
-
-### Pitch
-* tirage au sort d’ordre de passage
-* chaque candidat pitche le jury en moins de 3’
-* questions du jury en 7’
-* délibération du jury (env 30’)
-* annonce des lauréats
-* rappel par l'incubateur des prochaines étapes : être libéré de sa mission sous 1 mois, hébergement à l'incubateur, mise à disposition du coach et d'un développeur
-* fixer le comité de pilotage dans 6 mois
-* conclusion du sponsor de l'administration
-
-### Les premiers jours
-
-- Mais je vais plus faire mon ancien boulot ?
-* Non l'intrapreneur est libéré de ses autres obligations à 100%. Plus d'autres engagements, plus d'autres responsabilités. Bien sûr il restera encore quelques rendez-vous par mois correspondant à leur ancienne mission mais l'intrapreneur a laissé ses autres engagements.
-* En revanche l'intrapreneur doit garder les pieds dans le terrain, il passe une bonne partie de sa semaine dans ses anciens locaux.
-
-### Général
-- Inviter les participants à publier leurs réutilisations sur data.gouv.fr dès le début de l'événement et leur rappeler à la fin.
-- Inviter les participants à publier leur slides dès le début de l’événement et leur rappeler à la fin.
-- prendre des photos de chaque candidat : pendant la préparation, et pendant son pitch final
-- (Re)tweeter les moments forts de l'événement.
-- Limiter la durée des interventions/pitchs pour un démarrage rapide.
 
 ### Conseils de coaching :
 sur le fond :
@@ -106,6 +83,21 @@ Sur la forme :
 * **concision**: pitch en moins de 3’, réponse aux questions en - d’une minute. Conseil : regarder sa montre, faire des pauses pour préparer le prochain message
 * **passion**: le candidat transmet son envie de traiter le problème. Accrocher le jury par le partage d'une émotion, raconter une histoire vécue. Conseil : moduler la voix, faire des pauses 
 
+### Pitch devant le jury
+* tirage au sort d’ordre de passage
+* chaque candidat pitche le jury en moins de 3’
+* questions du jury en 7’
+* délibération du jury (env 30’)
+* annonce des lauréats
+* rappel par l'incubateur des prochaines étapes : être libéré de sa mission sous 1 mois, hébergement à l'incubateur, mise à disposition du coach et d'un développeur
+* fixer le comité de pilotage dans 6 mois
+* conclusion du sponsor de l'administration
+
+### Les premiers jours
+
+- Mais je vais plus faire mon ancien boulot ?
+* Non l'intrapreneur est libéré de ses autres obligations à 100%. Plus d'autres engagements, plus d'autres responsabilités. Bien sûr il restera encore quelques rendez-vous par mois correspondant à leur ancienne mission mais l'intrapreneur a laissé ses autres engagements.
+* En revanche l'intrapreneur doit garder les pieds dans le terrain, il passe une bonne partie de sa semaine dans ses anciens locaux.
 
 
 Suivi
