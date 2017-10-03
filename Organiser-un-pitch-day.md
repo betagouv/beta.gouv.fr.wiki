@@ -37,7 +37,7 @@ Mode de sélection le plus efficace :
 
 ### Inviter les candidats intrapreneurs retenus
 
-Par email avec le jour, le lieu en leur disant que la seule préparation envisageable avant le pitch day consiste à s'entraîner sur son pitch de 3 minute.
+Par email avec le jour, le lieu. Pour ceux qui posent la question (ça ne manquera pas): leur dire que si ils veulent se préparer ils peuvent s'entraîner à pitcher en 3 minutes.
 
 ### Mettre en place le matériel
 
