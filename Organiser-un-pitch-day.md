@@ -67,6 +67,7 @@ Par email avec le jour, le lieu. Pour ceux qui posent la question (ça ne manque
 * le coach debriefe le candidat. Commencer par les qualités du pitch puis les axes d’amélioration (voir chapitre “comment coacher les candidats?”)
 
 ### Conseils de coaching :
+
 Sur le fond :
 * **intensité**: le problème est-il suffisamment intense pour accrocher la cible ? conseil  : chercher des indices  de preuve (plaintes par mail, tel, réseaux sociaux, forums, …)
 * **taille**: la cible concernée est-elle suffisamment large pour mériter l’investissement ? conseil : chercher des stats disponibles ? prévoir une perspective de dizaines de milliers de personnes à terme
