@@ -23,7 +23,7 @@ On suppose à ce stade qu'on a un sponsor de type DG qui vérifie [les condition
 - L'invitation doit partir de l'email du directeur ou à minima sous la forme d’un « message de la part du directeur ». 
 - N'hésitez pas à écrire l'email à 4 mains avec l'administration partenaire. 
 - Ajoutez un lien vers le formulaire pour déposer l'idée (sur une plateforme d'appel à projet, un Google form, une page sur l'intranet, etc). Exemples de champs de formulaires de dépôt de candidature : 
-> Quel problème voulez-vous résoudre ? Quelle solution numérique pourrait le résoudre à votre avis ? Comment est-ce que vous proposer de la mettre en oeuvre ? Qui êtes-vous ? 
+> Quel problème voulez-vous résoudre ? Quelle solution numérique pourrait le résoudre ? Comment est-ce que vous proposez de la mettre en œuvre ? Qui êtes-vous ? 
  
 - Laisser une porte ouverte aux questions des curieux : « Si vous avez la moindre question, contactez XXX ». Le coach reçoit aussi ces emails ainsi que les projets déposés.
 
