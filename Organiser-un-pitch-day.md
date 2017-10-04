@@ -54,6 +54,7 @@ Par email avec le jour, le lieu. Pour ceux qui posent la question (ça ne manque
 ### Communiquer sur l'événement dans les communautés
 
 - Compte Twitter beta.gouv.fr
+- Compte Twitter de l'administration partenaire
 
 ## Le jour J : déroulement
 
