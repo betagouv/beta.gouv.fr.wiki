@@ -64,11 +64,12 @@ Par email avec le jour, le lieu. Pour ceux qui posent la question (ça ne manque
 - présentation des coachs et du jury
 
 ### Phase de coaching des candidats
-* les coachs s’installent dans divers espaces disponibles pour ne pas se déranger quand les candidats répètent leur pitch
-* les candidats tournent d’une table de coach à l’autre (optionnellement prévoir des cadences de 20’, mais l’auto-discipline a bien fonctionné)
+
 * le coach invite le candidat à pitcher immédiatement son idée en moins de 3 min
 * le coach simule le jury en challengeant le candidat
 * le coach debriefe le candidat, cf les conseils de coaching ci-dessous
+
+Dans l'idéal chaque candidat passe devant plusieurs coachs (optionnellement prévoir des cadences de 20’, mais l’auto-discipline a bien fonctionné). 
 
 ### Conseils de coaching
 
