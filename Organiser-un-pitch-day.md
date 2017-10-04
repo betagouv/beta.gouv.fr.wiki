@@ -20,7 +20,9 @@ On suppose à ce stade qu'on a un sponsor de type DG qui vérifie [les condition
 > « Vous êtes témoin d'un irritant dans la relation de vos usagers avec votre administration ? Vous avez une idée de solution numérique qui pourrait résoudre ce problème ? Vous êtes prêt à vous y consacrer pendant 6 à 18 mois ? Venez le XXX à XXX »
 
 
-L'invitation doit partir de l'email du directeur ou à minima sous la forme d’un « message de la part du directeur ». N'hésitez pas à écrire l'email à 4 mains avec l'administration partenaire. Ajoutez un lien vers le formulaire pour déposer l'idée (sur une plateforme d'appel à projet, un Google form, une page sur l'intranet, etc)
+- L'invitation doit partir de l'email du directeur ou à minima sous la forme d’un « message de la part du directeur ». 
+- N'hésitez pas à écrire l'email à 4 mains avec l'administration partenaire. 
+- Ajoutez un lien vers le formulaire pour déposer l'idée (sur une plateforme d'appel à projet, un Google form, une page sur l'intranet, etc)
 
 - Des exemples de champs de formulaires de dépôt de candidature : 
 > Quel problème voulez-vous résoudre ? Quelle solution numérique pourrait le résoudre à votre avis ? Comment est-ce que vous proposer de la mettre en oeuvre ? Qui êtes-vous ? 
