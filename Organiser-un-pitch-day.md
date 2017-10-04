@@ -16,13 +16,16 @@ On suppose à ce stade qu'on a un sponsor de type DG qui vérifie [les condition
 ### Envoyer l'appel à projet
 
 - Quand : minimum 1 mois entre l'envoi de l'appel à projet et le pitch day pour recueillir suffisamment de soumissions
-- L'invitation : « Vous êtes témoin d'un irritant dans la relation de vos usagers avec votre administration ? Vous avez une idée de solution numérique qui pourrait résoudre ce problème ? Vous êtes prêt à vous y consacrer pendant 6 à 18 mois ? Venez le XXX à XXX »
-- Des exemples d'appel à projet :
-- L'invitation doit partir de l'email du directeur ou à minima sous la forme d’un « message de la part du directeur ».
-- Ecrire l'email à 4 mains avec l'administration
-- Avec un lien vers le formulaire pour déposer l'idée (sur une plateforme d'appel à projet, un Google form, une page sur l'intranet, etc)
+- L'invitation : 
+> « Vous êtes témoin d'un irritant dans la relation de vos usagers avec votre administration ? Vous avez une idée de solution numérique qui pourrait résoudre ce problème ? Vous êtes prêt à vous y consacrer pendant 6 à 18 mois ? Venez le XXX à XXX »
+
+
+L'invitation doit partir de l'email du directeur ou à minima sous la forme d’un « message de la part du directeur ». N'hésitez pas à écrire l'email à 4 mains avec l'administration partenaire. Ajoutez un lien vers le formulaire pour déposer l'idée (sur une plateforme d'appel à projet, un Google form, une page sur l'intranet, etc)
+
 - Des exemples de champs de formulaires de dépôt de candidature : 
-- Laisser une porte ouverte au question : « Si vous avez la moindre question, contactez XXX ». Le coach reçoit aussi ces emails ainsi que les projets déposés.
+> Quel problème voulez-vous résoudre ? Quelle solution numérique pourrait le résoudre à votre avis ? Comment est-ce que vous proposer de la mettre en oeuvre ? Qui êtes-vous ? 
+ 
+- Laisser une porte ouverte aux questions des curieux : « Si vous avez la moindre question, contactez XXX ». Le coach reçoit aussi ces emails ainsi que les projets déposés.
 
 
 ### Sélectionner les participants retenus pour le pitch day
