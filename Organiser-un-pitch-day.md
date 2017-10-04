@@ -51,11 +51,6 @@ Par email avec le jour, le lieu. Pour ceux qui posent la question (ça ne manque
 - différentes tables dans les coins de la salle pour préparer les pitchs
 - commander café, jus, gâteaux
 
-### Communiquer sur l'événement dans les communautés
-
-- Compte Twitter beta.gouv.fr
-- Compte Twitter de l'administration partenaire
-
 ## Le jour J : déroulement
 
 ### Introduction
@@ -104,8 +99,8 @@ Sur la forme :
 
 ## Communication interne et externe
 
-- Twitter des photos et infos de la journée
-- annoncer sur le Slack beta.gouv.fr les Startups qui ont gagné (problèmes, intra, coach)
+- Twitter des photos et infos de la journée sur le compte @BetaGouv et sur le compte de l'administration partenaire
+- Annoncer sur le Slack beta.gouv.fr les Startups qui ont gagné (problèmes, intra, coach)
 
 ## Les premiers jours
 
