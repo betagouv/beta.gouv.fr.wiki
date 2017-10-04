@@ -25,9 +25,7 @@ On suppose à ce stade qu'on a un sponsor de type DG qui vérifie [les condition
 - Ajoutez un lien vers le formulaire pour déposer l'idée (sur une plateforme d'appel à projet, un Google form, une page sur l'intranet, etc). Exemples de champs de formulaires de dépôt de candidature : 
 > Quel problème voulez-vous résoudre ? Quelle solution numérique pourrait le résoudre ? Comment est-ce que vous proposez de la mettre en œuvre ? Qui êtes-vous ? 
  
-- Laisser une porte ouverte aux questions des curieux : « Si vous avez la moindre question, contactez XXX ». Le coach reçoit aussi ces emails ainsi que les projets déposés. 
-
-_Ici privilégiez une adresse personne ou le contact d'une personne pour incarner la démarche et rassurer les potentiels intéressés_
+- Laisser une porte ouverte aux questions des curieux : « Si vous avez la moindre question, contactez XXX ». Le coach reçoit aussi ces emails ainsi que les projets déposés. _Ici privilégiez une adresse personne ou le contact d'une personne pour incarner la démarche et rassurer les potentiels intéressés_
 
 
 ### Sélectionner les participants retenus pour le pitch day
