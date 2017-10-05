@@ -1,5 +1,3 @@
-# Contraintes du développement logiciel
-
 ## Langue
 
 ### Code
