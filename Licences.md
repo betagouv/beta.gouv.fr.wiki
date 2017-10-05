@@ -1,5 +1,3 @@
-# Licences
-
 Conformément à la loi pour une République Numérique, notre code est publié sous une des [licences libres homologuées](https://www.data.gouv.fr/fr/licences).
 Une licence [AGPL-3.0](http://www.gnu.org/licenses/agpl-3.0.fr.html) est une bonne valeur par défaut.
 
