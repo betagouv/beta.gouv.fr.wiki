@@ -6,7 +6,7 @@
 
 ## Facturation et paiement
 
-- Envoyez à chaque fin de mois (à partir du 25) votre facture à `achatsATocto.com` et `facturationATocto.com`, avec `mferagaATocto.com` et`comptaATbeta.gouv.fr` en copie. La facture doit comprendre : 
+- Envoyez à chaque fin de mois (à partir du 25) votre facture à `achatsATocto.com` et `facturationATocto.com`, avec `mferagaATocto.com` et `comptaATbeta.gouv.fr` en copie. La facture doit comprendre : 
   * votre RIB
   * l'adresse d'OCTO Technology : 34 Avenue de l'Opéra, 75002 Paris
   * le nombre exact de jours effectués, avec le détail par projet si vous intervenez sur plusieurs projets
