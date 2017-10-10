@@ -42,7 +42,7 @@ Rituels
 Nous nous retrouvons :
 
 - Tous les mercredis de 12 h à 12 h 30 à Mirabeau pour le [standup](https://github.com/sgmap/regles/blob/master/Standup.md).
-- Tous les mercredis de 14 h 30 à 15 h à Mirabeau pour le [[suivi commercial]].
+- Fréquemment mais sans régularité, entre personnes concernées, pour le [[suivi commercial]].
 - Un mercredi sur deux de 15 h à 16 h 30 à Mirabeau pour le [séminaire](https://github.com/sgmap/regles/blob/master/Séminaire.md).
 - Un mercredi sur deux (celui pendant lequel n'a pas lieu le séminaire) de 15 h à 16 h à Mirabeau pour [l'atelier d'écriture](https://github.com/sgmap/beta.gouv.fr/wiki/L'atelier-d'%C3%A9criture).
 
