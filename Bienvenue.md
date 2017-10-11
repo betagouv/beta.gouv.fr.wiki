@@ -101,7 +101,7 @@ En cas de **renouvellement ou de perte** de badge, adresser une demande de renou
 
 - Créer un canal dans le Slack beta.gouv pour la Startup, sur le format `startup-<nom de ta startup>`.
 
-- Communiquer sur cette nouvelle Startup dans un article de blog qui reprend les éléments de la fiche produit + Tweet et post LinkedIn
+- Communiquer sur cette nouvelle Startup dans un article de blog qui reprend les éléments de la fiche produit + Tweet et post LinkedIn… dans les premières semaines de la Startup.
 
 ### Startup existante
 
