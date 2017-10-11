@@ -97,9 +97,11 @@ En cas de **renouvellement ou de perte** de badge, adresser une demande de renou
 
 ### Nouvelle Startup
 
-- [Référencer la Startup](https://github.com/sgmap/beta.gouv.fr/blob/master/CONTRIBUTING.md#ajouter-une-startup) sur `beta.gouv.fr`.
+- [Ecrire la fiche produit pour référencer la Startup](https://github.com/sgmap/beta.gouv.fr/blob/master/CONTRIBUTING.md#ajouter-une-startup) sur `beta.gouv.fr`.
 
-- Créer un canal dans Slack pour ta Startup, sur le format `startup-<nom de ta startup>`.
+- Créer un canal dans le Slack beta.gouv pour la Startup, sur le format `startup-<nom de ta startup>`.
+
+- Communiquer sur cette nouvelle Startup dans un article de blog qui reprend les éléments de la fiche produit + Tweet et post LinkedIn
 
 ### Startup existante
 
