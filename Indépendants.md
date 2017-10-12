@@ -21,4 +21,4 @@
 
 ## Questions, remarques et demandes particulières
 
-Pour toute demande sur les conditions de votre intervention, vous pouvez contacter Matthias Feraga et Eric Lenglemetz, en charge des interventions d'OCTO Technology à la DINSIC.
+Pour toute demande sur les conditions de votre intervention, vous pouvez contacter dinsic@octo.com, l'équipe en charge des interventions d'OCTO à la DINSIC.
