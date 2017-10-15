@@ -102,10 +102,7 @@ Sur la forme :
 Le [kit complet](https://drive.google.com/drive/folders/0B9Bnxc5B7H8dZGxKUE55S3NWU1U) à utiliser (et modifier si besoin) pour le jour J contenant :
 * Le Pitch canvas
 * Le Support de présentation
-* Le pack pour le jury :
-** La Fiche de consigne 
-** La Liste des projets (faite le Jour J avec les participants)
-** La Grille de prise de note 
+* Le pack pour le jury : la fiche de consigne, la liste des projets (faite le Jour J avec les participants), la grille de prise de note 
 
 ## Communication interne et externe
 
