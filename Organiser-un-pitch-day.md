@@ -97,6 +97,16 @@ Sur la forme :
 * fixer le comité de pilotage dans 6 mois
 * conclusion du sponsor de l'administration
 
+### Kit pour le Jour J
+
+Le [kit complet](https://drive.google.com/drive/folders/0B9Bnxc5B7H8dZGxKUE55S3NWU1U) à utiliser (et modifier si besoin) pour le jour J contenant :
+* Le Pitch canvas
+* Le Support de présentation
+* Le pack pour le jury :
+** La Fiche de consigne 
+** La Liste des projets (faite le Jour J avec les participants)
+** La Grille de prise de note 
+
 ## Communication interne et externe
 
 - Twitter des photos et infos de la journée sur le compte @BetaGouv et sur le compte de l'administration partenaire
