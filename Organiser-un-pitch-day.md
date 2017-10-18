@@ -27,7 +27,6 @@ On suppose à ce stade qu'on a un sponsor de type DG qui vérifie [les condition
  
 - Laisser une porte ouverte aux questions des curieux : « Si vous avez la moindre question, contactez XXX ». Le coach reçoit aussi ces emails ainsi que les projets déposés. _Ici privilégiez une adresse personnelle pour incarner la démarche et rassurer les potentiels intéressés_
 
-
 ### Sélectionner les participants retenus pour le pitch day
 
 En moyenne 1% des destinataires de l'appel à intrapreneur candidatent (10 projets déposé pour 1 000 employés à la DILA, 200 projets déposés pour 20 000 agents chez Pôle emploi). Or le jury peu difficilement voir plus de 10 à 20 personnes en fin de pitch day. Il faut donc sélectionner les 10 à 20 participants de la journée si il y a plus de dossiers déposés (parfois plusieurs centaines).
