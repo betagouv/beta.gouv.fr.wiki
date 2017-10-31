@@ -5,6 +5,10 @@ L'incubateur utilise [Slack](http://startups-detat.slack.com/) comme service de 
 - **Avec une adresse email en `@beta.gouv.fr` :** aller sur http://startups-detat.slack.com/ et se créer un compte.
 - **Avec n'importe quel autre email :** demander à @MattiSG, par exemple.
 
+## Inviter d'autres personnes
+
+Tu peux inviter des personnes avec qui ça a du sens de discuter sur notre Slack. Pour éviter de créer le sentiment qu'on se parle dans un lieu rempli d'étrangers, tu as la responsabilité de veiller à ce que ces personnes se présentent (sur #incubateur-nouveaux) au reste de la communauté.
+
 ## Ligne de conduite sur Slack
 
 TL;DR : les canaux publics de Slack ne sont pas la machine à café. Moins de :hankey: et plus de :heart:
