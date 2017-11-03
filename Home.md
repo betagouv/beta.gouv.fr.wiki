@@ -31,7 +31,7 @@ Pratique
 - Quelle est l’[[identité visuelle | identite visuelle]] de l'Incubateur ?
 - [[Comment parler de l'Incubateur | comment présenter]] ?
 - [Comment publier du code, du contenu beta.gouv, du blog](https://github.com/sgmap/beta.gouv.fr/blob/master/CONTRIBUTING.md) ?
-- Comment [[organiser un hackathon]] ?
+- Comment [organiser un hackathon](https://github.com/sgmap/beta.gouv.fr/wiki/files/Charte-Hackathon.pdf) ?
 - Comment [[piloter par l'impact]] ?
 - [[Départ | Au revoir]].
 
