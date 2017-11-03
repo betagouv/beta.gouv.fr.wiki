@@ -84,7 +84,7 @@ En cas de **renouvellement ou de perte** de badge, adresser une demande de renou
 
 ## Je dis bonjour
 
-- Présente-toi sur Slack dans [🔒`#general`](https://startups-detat.slack.com/messages/general) ou par mail à `incubateur@beta.gouv.fr` ! :wave:
+- Présente-toi sur Slack dans [🔒`#general`](https://startups-detat.slack.com/messages/general) ! :wave:
 
 - Propose une date pour un pot d'arrivée dans [🔒`#general`](https://startups-detat.slack.com/messages/general) ou à `incubateur@beta.gouv.fr` ! :beer:
 
