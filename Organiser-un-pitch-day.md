@@ -41,6 +41,15 @@ Mode de sélection le plus efficace :
 
 Par email avec le jour, le lieu. Pour ceux qui posent la question (ça ne manquera pas): leur dire que si ils veulent se préparer ils peuvent s'entraîner à pitcher en 3 minutes.
 
+### Trouver 5 minute avec le sponsor pour le brieffer sur la journée
+
+On a souvent un intermédiaire entre le sponsor et nous. Il est essentiel d'obtenir 5 min de temps de cerveau disponible du sponsor pour lui repartager : 
+* l'objectif de la journée
+* le déroulé
+* la suite et notamment réitérer la demande d'aide sur la libération des gagnants sous 1 mois + revalider la zone d'autonomie
+
+Ces personnes sont très peu disponibles, un call de 5 min la veille est le meilleur compromis.
+
 ### Mettre en place le matériel
 
 - rangées de chaises face à l’écran
