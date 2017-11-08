@@ -43,10 +43,10 @@ Par email avec le jour, le lieu. Pour ceux qui posent la question (ça ne manque
 
 ### Trouver 5 minute avec le sponsor pour le brieffer sur la journée
 
-On a souvent un intermédiaire entre le sponsor et nous. Il est essentiel d'obtenir 5 min de temps de cerveau disponible du sponsor pour lui repartager : 
+On a souvent un intermédiaire entre le sponsor et nous or certains messages clé sont déformés aux moments où ils arrivent à son oreille, ce qui peut créer de l'incompréhension chez lui voire de la peur. Il est essentiel d'obtenir 5 min de temps de cerveau disponible du sponsor pour lui repartager : 
 * l'objectif de la journée
 * le déroulé
-* la suite et notamment réitérer la demande d'aide sur la libération des gagnants sous 1 mois + revalider la zone d'autonomie
+* la suite et notamment réitérer la demande d'aide sur la libération des gagnants sous 1 mois et revalider la zone d'autonomie
 
 Ces personnes sont très peu disponibles, un call de 5 min la veille est le meilleur compromis.
 
