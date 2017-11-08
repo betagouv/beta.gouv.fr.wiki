@@ -94,6 +94,29 @@ Sur la forme :
 * **écoute** : le candidat écoute et prend en compte les feedbacks, il n'est pas attaché mordicus à l'idée de solution qu'il avait en début de journée
 * **passion**: le candidat transmet son envie de traiter le problème. Accrocher le jury par le partage d'une émotion, raconter une histoire vécue. Conseil : moduler la voix, faire des pauses 
 
+### Brief du jury
+
+Vous êtes dans une posture d’investisseur :
+* vous allez investir des moyens (6 mois d’un agent + 1 développeur) dans les projets qui auront le plus d’impact selon vous
+    * impact social, environnemental, économique sur les usagers et les agents
+    * vous allez prendre une décision sur des éléments très différents de ceux dont vous avez l’habitude (pas de pré étude, d’étude DAJ, etc). Vous aurez seulement 8 min pour vous faire un avis.
+
+Portez votre attention sur :
+* le problème
+    * son intensité x son volume
+    * à quel point ce problème a des conséquences sociales, environnementales, économiques, politiques 
+* la stratégie de construction
+    * dans 6 mois : vous rencontrerez l’intrapreneur qui vous montrera une démo de la solution et vous racontera les premiers usages et les premiers succès réels de sa solution
+    * pragmatique et concrète : le candidat doit vous rassurer sur sa capacité à trouver un premier périmètre produit et d’usage adressable en moins de 6 mois
+* la solution
+    * l’Etat doit avoir une raison légitime de le faire en lieu et place d’un acteur privé
+    * le produit serait difficilement réalisable dans les modes classiques (commande DG, réalisation DSI, déploiement…) mais qui nécessiterait dès le premier jour du projet d’être sur le terrain, d’expérimenter, d’itérer chaque semaine
+* la personne
+    * un innovateur pas une innovation
+    * quelqu’un qui vous donne l’impression d’être passionné par le problème (et pas forcément par la solution)
+    * connait son écosystème, connait ses usagers, a énormément d’empathie avec ses usagers
+    * l’intrapreneur c’est un entrepreneur dans son administration (énergique, autonome, responsable, focalisé sur le résultat)
+
 ### Pitch devant le jury
 * tirage au sort d’ordre de passage
 * distribuer au jury un simple grille de prise de note aidant à se souvenir des candidats lors des délibérations. Exemple ici.
