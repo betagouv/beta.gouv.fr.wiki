@@ -118,6 +118,11 @@ Portez votre attention sur :
     * l’intrapreneur c’est un entrepreneur dans son administration (énergique, autonome, responsable, focalisé sur le résultat)
 
 ### Pitch devant le jury
+
+Il est bon de garder tous les participants dans l'auditoire lors des pitch devant le jury. On a testé les 2 formules (jury avec ou sans les autres participants), et il le mode « avec les autres participants qui assistent aux pitchs » on gagne : 
+* une compréhension par les probables candidats non retenus des causes de leur échec en assistant aux meilleurs pitchs
+* des applaudissements et une ambiance plus festive
+
 * tirage au sort d’ordre de passage
 * distribuer au jury un simple grille de prise de note aidant à se souvenir des candidats lors des délibérations. Exemple ici.
 * chaque candidat pitche le jury en moins de 3’
