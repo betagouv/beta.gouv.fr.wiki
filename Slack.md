@@ -9,6 +9,8 @@ L'incubateur utilise [Slack](http://startups-detat.slack.com/) comme service de 
 
 Tu peux inviter des personnes avec qui ça a du sens de discuter sur notre Slack. Pour éviter de créer le sentiment qu'on se parle dans un lieu rempli d'étrangers, tu as la responsabilité de veiller à ce que ces personnes se présentent (sur #incubateur-nouveaux) au reste de la communauté.
 
+Si c'est pour créer un espace de discussion restreint, par exemple une équipe au sein d'une administration partenaire qui aime bien l'idée d'avoir une messagerie instantanée, mais avec qui on sera peu amené à échanger, il vaut mieux leur créer un Slack à part entière.
+
 ## Ligne de conduite sur Slack
 
 TL;DR : les canaux publics de Slack ne sont pas la machine à café. Moins de :hankey: et plus de :heart:
