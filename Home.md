@@ -11,7 +11,7 @@ Atterissage
 -----------
 
 - Tu viens de nous rejoindre ? On commence [[ici | Bienvenue]] !
-- Lis donc notre [charte](https://github.com/sgmap/regles/blob/master/Charte.md). Ça parle de ce qu'on a le droit de faire plutôt que ce qu'on n'a pas le droit de faire  :)
+- Lis donc notre [[charte]]. Ça parle de ce qu'on a le droit de faire plutôt que ce qu'on n'a pas le droit de faire  :)
 - Tu as un contrat directement avec le SGMAP ? Voici quelques conseils pour les [[contractuels SGMAP]].
 - Tu as indépendant ? Va voir [[la page qui t'est dédiée | Indépendants]].
 - Tu es développeur·se ? Quelques infos sur les [contraintes de développement](https://github.com/sgmap/regles/blob/master/D%C3%A9veloppement.md).
