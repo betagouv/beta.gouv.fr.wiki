@@ -123,3 +123,10 @@ Demander l'édition d'un badge pour l'accès aux [[locaux]] de Mirabeau.
 où `prenom.nom` est l'identifiant correspondant à une fiche personnelle *déjà publiée sur beta.gouv.fr*.
 
 _Commande implémentée par [`betaGouvBot`](https://github.com/sgmap/betaGouvBot) hébergée sur le Heroku de l'Incubateur._
+
+## Nettoyage de fichier sur slack
+
+* Installer [slack-cleaner](https://github.com/kfei/slack-cleaner)
+* Récupérer votre token API slack [ici](https://api.slack.com/custom-integrations/legacy-tokens) (Vous avez peut être besoin d'être admin pour avoir une clé)
+* Lancer `slack-cleaner --token {TOKEN} --file --before 20170101` (changer la date)
+* Lancer `slack-cleaner --token {TOKEN} --file --before 20170101 --confirm` maintenant (changer la date)
