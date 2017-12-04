@@ -112,7 +112,7 @@ _Commande implémentée par [`betaGouvBot`](https://github.com/sgmap/betaGouvBot
 
 ### `/badge`
 
-Demander l'édition d'un badge pour l'accès aux [[locaux]] de Mirabeau.
+Demander l'édition d'un badge pour l'accès aux [[locaux]] de Ségur.
 
 À utiliser de préférence dans le canal [🔒`#incubateur-secretaria`](https://startups-detat.slack.com/messages/incubateur-secretaria/). Syntaxe :
 
