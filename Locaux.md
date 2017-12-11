@@ -23,6 +23,15 @@ Le local de l'incubateur est au 5<sup>e</sup> étage, salles 5.511 et 5.515, acc
 
 Il est préférable que vous ayez le numéro de téléphone de votre contact pour le ou la joindre directement en cas de difficulté.
 
+### Réserver une salle de réunion à Ségur 
+
+La veille il faut fournir à l'accueil (accueil-segur@segur.gouv.fr) :
+- Le nom de la réunion ;
+- La liste des invités (par ordre alphabétique) ;
+- L'heure de la réunion ;
+- La salle ;
+- Le numéro de téléphone que l'accueil doit joindre en cas de problème ;
+- L'administration organisatrice.
 
 ## Saint-Dominique
 
