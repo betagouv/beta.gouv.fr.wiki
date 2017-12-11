@@ -5,4 +5,4 @@ Toutes les statistiques d'usage des produits web sont disponibles sur l'instance
 
 > Pour ne pas gonfler artificiellement ces statistiques, les IP suivantes peuvent être exclues dans Piwik :
 >
-> - `xx.xx.xx.xx` (bureaux Ségur)
+> - `185.24.184.0 - 185.24.187.255` (bureaux Ségur)
