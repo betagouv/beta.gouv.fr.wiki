@@ -15,6 +15,7 @@ Atterrissage
 - Tu as un contrat directement avec le SGMAP ? Voici quelques conseils pour les [[contractuels SGMAP]].
 - Tu as indépendant ? Va voir [[la page qui t'est dédiée | Indépendants]].
 - Tu es développeur·se ? Quelques infos sur les [contraintes de développement](https://github.com/sgmap/regles/blob/master/D%C3%A9veloppement.md).
+- Tu es stagiaire ? [Cette page](https://github.com/sgmap/beta.gouv.fr/wiki/Stagiaires) est pour toi.
 
 
 Offre de services
