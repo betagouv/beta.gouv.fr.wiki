@@ -7,7 +7,7 @@ Il s'agit d'un recueil de consensus, en perpétuelle évolution au gré des appr
 
 [[illustrations/mur.jpg]]
 
-Atterissage
+Atterrissage
 -----------
 
 - Tu viens de nous rejoindre ? On commence [[ici | Bienvenue]] !
