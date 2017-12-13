@@ -2,7 +2,7 @@ L'appartenance à la communauté `beta.gouv.fr` t'ouvre l'accès à [deux locaux
 
 ## Ségur
 
-Environ 18 places dans le QG de la DINSIC, [20 avenue de Ségur, Paris 7](http://www.openstreetmap.org/search?query=20%20avenue%20de%20s%C3%A9gur#map=19/48.85050/2.30844)<sup>e</sup>.
+Environ 18 places dans le QG de la DINSIC, [20 avenue de Ségur, Paris 7<sup>e</sup>](http://www.openstreetmap.org/search?query=20%20avenue%20de%20s%C3%A9gur#map=19/48.85050/2.30844).
 
 Ouvert du lundi au vendredi au moins de 7 h à 22 h.
 
