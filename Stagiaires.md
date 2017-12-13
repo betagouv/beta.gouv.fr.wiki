@@ -10,7 +10,7 @@ Les repas sont à ta charge. Heureusement, à Ségur, siège de l'incubateur, le
 La DINSIC prend en charge la moitié du tarif de ton abonnement transport, Navigo ou Vélib par exemple. Veille à conserver un justificatif de paiement.
 
 ### Congés
-Tu as droit à 2,5 jours de congés par mois, que tu poses sur l'interface e.Temptation, à laquelle tu peux avoir accès en te connectant sur un ordinateur de la DINSIC. 
+Tu as droit à 2,5 jours de congés par mois, que tu poses sur l'interface e.Temptation, à laquelle tu peux avoir accès en te connectant sur le réseau éthernet Bercy. 
 
 ### Mission
 Si tu dois partir en mission avec l'incubateur, sache que la DINSIC ne te remboursera pas les frais engagés. A ta charge donc, billets de train, repas et déplacements sur place.
