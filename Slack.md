@@ -124,6 +124,17 @@ où `prenom.nom` est l'identifiant correspondant à une fiche personnelle *déj�
 
 _Commande implémentée par [`betaGouvBot`](https://github.com/sgmap/betaGouvBot) hébergée sur le Heroku de l'Incubateur._
 
+### `/emails`
+
+Gérer les inscriptions aux mailing-lists.
+
+- `/emails list` : affiche les listes de diffusions existantes
+- `/emails list <nom_de_la_liste>` : affiche les personnes dans la liste nom_de_la_liste
+- `/emails join <nom_de_la_liste> <prenom.nombeta.gouv.fr>` : ajouter prenom.nombeta.gouv.fr à la liste nom_de_la_liste
+- `/emails leave <nom_de_la_liste> <prenom.nom@beta.gouv.fr>` : retirer prenom.nombeta.gouv.fr de la liste nom_de_la_liste
+
+_Commande implémentée par [`slack-ovh`](https://github.com/sgmap/slack-ovh)._
+
 ## Nettoyage de fichier sur slack
 
 * Installer [slack-cleaner](https://github.com/kfei/slack-cleaner)
