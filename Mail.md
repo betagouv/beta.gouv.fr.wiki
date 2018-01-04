@@ -26,7 +26,7 @@ Comme ci-dessous ! (Suggestion de présentation; photo non contractuelle.)
 > Équipe _Nom de ta Startup_ <br/>
 > Incubateur de Services Numériques / beta.gouv.fr <br/>
 > Service du Premier Ministre <br/>
-> 39 quai André Citroën, 75015 Paris
+> 20 avenue de Ségur, 75007 Paris
 
 # Comment être ajouté à une [[liste de diffusion | listes-de-diffusion ]]
 
