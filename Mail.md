@@ -25,7 +25,6 @@ Comme ci-dessous ! (Suggestion de présentation; photo non contractuelle.)
 > _Prénom Nom_ <br/>
 > Équipe _Nom de ta Startup_ <br/>
 > Incubateur de Services Numériques / beta.gouv.fr <br/>
-> Secrétariat Général pour la Modernisation de l'Action Publique <br/>
 > Service du Premier Ministre <br/>
 > 39 quai André Citroën, 75015 Paris
 
