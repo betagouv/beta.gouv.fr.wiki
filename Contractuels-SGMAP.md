@@ -85,7 +85,7 @@ Cartes de visite
 Processus RH
 ==============
 
-En tant qu'agent contractuels de la fonction publiques, plusieurs rituels régissent notre relation RH à l'administration (évaluations annuelles, formation continue, renouvellement...).
+En tant qu'agent contractuels de la fonction publiques, plusieurs rituels régissent notre relation RH à l'administration (évaluations annuelles, formation continue, renouvellement…).
 
-- La revue des cadres : Exercice annuel visant à prévoir d'éventuelles évolutions RH (renouvellement, promotion, CDIsation, départ anticipé...).
+- La revue des cadres : Exercice annuel visant à prévoir d'éventuelles évolutions RH (renouvellement, promotion, CDIsation, départ anticipé…).
 Format = réunion avec la direction et la cellule Soutien du SGMAP + tableau des perspectives RH de chaque membre de l'équipe.

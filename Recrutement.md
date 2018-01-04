@@ -5,7 +5,7 @@
 
 En cas de réponse favorable, voir ensuite **[Entretien d'embauche](https://github.com/sgmap/beta.gouv.fr/wiki/Entretien-d'embauche)**
 
-**Attention**, pour le recrutement sous le statut de salarié SGMAP (contractuel, vacataire, stagiaire), des procédures administratives sont à prévoir et encadrent notamment les démarches d'entretien: grille d'évaluation, compte-rendu d'entretien, dossier de recrutement...
+**Attention**, pour le recrutement sous le statut de salarié SGMAP (contractuel, vacataire, stagiaire), des procédures administratives sont à prévoir et encadrent notamment les démarches d'entretien: grille d'évaluation, compte-rendu d'entretien, dossier de recrutement…
 
 # Aider les autres à recruter
 

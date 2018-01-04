@@ -1,13 +1,13 @@
 Tableau de bord
 ---------------
 
-Nous utilisons un [tableau de bord partagé](https://trello.com/b/LQONIILQ/infra) pour garder un trace de toute modification sur les outils que nous utilisons (Slack, OVH, etc...).
+Nous utilisons un [tableau de bord partagé](https://trello.com/b/LQONIILQ/infra) pour garder un trace de toute modification sur les outils que nous utilisons (Slack, OVH, etc…).
 
 Pense à y ajouter une brève description si tu:
  - crée un nouveau compte email
  - ajoute un nouveau domaine beta.gouv.fr
  - fait quelque chose de non standard pour régler un problème de production en urgence
- - etc...
+ - etc…
 
 Listes de diffusion
 -------------------
