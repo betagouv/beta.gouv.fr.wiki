@@ -75,7 +75,7 @@ Commandes
 
 ### Matériel informatique
 
-- Passer commande en décrivant le matériel nécessaire à `L-SGMAP-SOUT-INFORMATIQUE@modernisation.gouv.fr`.
+- Passer commande en décrivant le matériel nécessaire à `informatique.ditp-dinsic@modernisation.gouv.fr`.
 
 Cartes de visite
 ----------------
