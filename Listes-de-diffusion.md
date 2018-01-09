@@ -8,6 +8,8 @@ Les mailing-lists suivantes sont disponibles. Toutes les adresses sont à postfi
 | `recrutement` | Candidatures.                                                                                                   | Membres volontaires.                                    | Candidats. Secrétariat.                |
 | `sgmap`       | Rares éléments administratifs nécessitant un lien contractuel (fiches de paie, gestion des ordres de mission…). | Membres agents du SGMAP.                                | Secrétariat. Hiérarchie DINSIC.        |
 | `alumni`      | Nouvelles de l'incubateur, possibilités de retrouvailles.                                                       | Ancien·ne·s membres n'ayant plus de relation contractuelle. | Membres.                               |
+| `coachs`     | Discussions, tips, infos sur le coaching de Startups d'Etat                                                                           | Membres volontaires.                                    | Les membres de la NL. |
+
 
 
 ## Listes spécifiques aux produits
