@@ -1,13 +1,13 @@
-Je suis nouveau 👋 
+Je suis nouveau 👋
 ------------------
 
-L'équipe que tu rejoins est chargée de te trouver un marrain. 
+L'équipe que tu rejoins est chargée de te trouver un marrain.
 
 Ton marrain et toi ferez le tour de l'Incubateur, son portefeuille, ses membres, son histoire et son mode de fonctionnement.
 
-Le marrain est un membre de l'Incubateur depuis plus de 6 mois qui travaille sur une autre Startup d’État que la tienne. 
+Le marrain est un membre de l'Incubateur depuis plus de 6 mois qui travaille sur une autre Startup d’État que la tienne.
 
-N'hésite pas à lui poser toutes les questions qui te viennent en tête, c'est son rôle 😁 
+N'hésite pas à lui poser toutes les questions qui te viennent en tête, c'est son rôle 😁
 
 
 Je suis recruteur
@@ -35,4 +35,4 @@ En tant que marrain, tu t'engages à :
 
 * Rester dispo pour répondre à toutes les questions du jeune Padawan.
 
-* Faire un follow-up un mois après son arrivée. 
+* Faire un follow-up un mois après son arrivée.
