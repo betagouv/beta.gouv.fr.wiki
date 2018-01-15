@@ -44,7 +44,7 @@ Nous nous retrouvons :
 
 - Tous les mercredis de 12 h à 12 h 30 à Ségur pour le [[standup]].
 - Fréquemment mais sans régularité, entre personnes concernées, pour le [[suivi commercial]].
-- Un mercredi sur deux de 15 h à 16 h 30 à Ségur pour le [[séminaire].
+- Un mercredi sur deux de 15 h à 16 h 30 à Ségur pour le [[séminaire]].
 - Un mercredi sur deux (celui pendant lequel n'a pas lieu le séminaire) de 15 h à 16 h à Ségur pour [l'atelier d'écriture](https://github.com/sgmap/beta.gouv.fr/wiki/L'atelier-d'%C3%A9criture).
 
 Nous avons également ces opportunités régulières de lien avec le reste de l'administration :
