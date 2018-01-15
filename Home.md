@@ -14,7 +14,7 @@ Atterrissage
 - Lis donc notre [[charte]]. Ça parle de ce qu'on a le droit de faire plutôt que ce qu'on n'a pas le droit de faire  :)
 - Tu as un contrat directement avec le SGMAP ? Voici quelques conseils pour les [[contractuels SGMAP]].
 - Tu as indépendant ? Va voir [[la page qui t'est dédiée | Indépendants]].
-- Tu es développeur·se ? Quelques infos sur les [contraintes de développement](https://github.com/sgmap/regles/blob/master/D%C3%A9veloppement.md).
+- Tu es développeur·se ? Quelques infos sur les [[contraintes de développement | Développement-logiciel]].
 - Tu es stagiaire ? [Cette page](https://github.com/sgmap/beta.gouv.fr/wiki/Stagiaires) est pour toi.
 
 
@@ -42,9 +42,9 @@ Rituels
 
 Nous nous retrouvons :
 
-- Tous les mercredis de 12 h à 12 h 30 à Ségur pour le [standup](https://github.com/sgmap/regles/blob/master/Standup.md).
+- Tous les mercredis de 12 h à 12 h 30 à Ségur pour le [[standup]].
 - Fréquemment mais sans régularité, entre personnes concernées, pour le [[suivi commercial]].
-- Un mercredi sur deux de 15 h à 16 h 30 à Ségur pour le [séminaire](https://github.com/sgmap/regles/blob/master/Séminaire.md).
+- Un mercredi sur deux de 15 h à 16 h 30 à Ségur pour le [[séminaire].
 - Un mercredi sur deux (celui pendant lequel n'a pas lieu le séminaire) de 15 h à 16 h à Ségur pour [l'atelier d'écriture](https://github.com/sgmap/beta.gouv.fr/wiki/L'atelier-d'%C3%A9criture).
 
 Nous avons également ces opportunités régulières de lien avec le reste de l'administration :
@@ -56,7 +56,6 @@ Meta
 ----
 
 - [[Administration]] des outils de l'Incubateur.
-- On documente nos bonnes pratiques sur ce wiki pour pouvoir les modifier rapidement et facilement. Pour certaines de ces pratiques on s'est dit qu'il fallait faire plus attention, on les a mises [dans un autre dépôt](https://github.com/sgmap/regles)
 
 - - - -
 
