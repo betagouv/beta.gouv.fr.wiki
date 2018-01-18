@@ -1,8 +1,6 @@
 Identité visuelle
 =================
 
-Nous n'avons pas de charte graphique commune spécifique à l'Incubateur.
-
 ### Ressources
 
 #### Pour démarrer son projet
