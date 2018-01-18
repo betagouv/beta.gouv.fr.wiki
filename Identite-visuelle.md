@@ -3,18 +3,17 @@ Identité visuelle
 
 Nous n'avons pas de charte graphique commune spécifique à l'Incubateur.
 
-
-### Références
-
-- [Charte graphique du SGMAP](http://www.modernisation.gouv.fr/fileadmin/nl_infos-301115/img/CharteGraphiqueSGMAP_novembre2015.pdf).
-
-
 ### Ressources
 
-Ces images ne sont pas soumises à la licence CC0 appliquée à ce texte.
+#### Pour démarrer son projet
 
+Nous avons réunis des éléments de charte graphique communs, particulièrement le header, entre beta.gouv.fr / api.gouv.fr et data.gouv.fr
+
+[Code source](https://github.com/etalab/template.data.gouv.fr) - [Exemple](https://etalab.github.io/template.data.gouv.fr/)
 
 #### Logo « éprouvette » de l'Incubateur
+
+Ces images ne sont pas soumises à la licence CC0 appliquée à ce texte.
 
 Sans titre :
 
@@ -28,7 +27,6 @@ Avec titre :
 Version carrée :
 
 [[images/logo-incubateur-carre.png]]
-
 
 #### `beta.gouv.fr`
 
@@ -50,7 +48,6 @@ Pour fond blanc :
 Pour fond noir :
 
 [[images/logo-api.gouv.fr-white.png]]
-
 
 #### Marianne
 
