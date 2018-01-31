@@ -143,6 +143,10 @@ Gérer les inscriptions aux mailing-lists.
 
 _Commande implémentée par [`slack-ovh`](https://github.com/sgmap/slack-ovh) et hébergée sur le Heroku de l'Incubateur._
 
+## Paramétrage
+
+- Si vous voulez désactiver les previews des liens qui s'affichent automatiquement : `Preferences > Messages > Display preview links > Off`
+
 ## Nettoyage de fichier sur slack
 
 * Installer [slack-cleaner](https://github.com/kfei/slack-cleaner)
