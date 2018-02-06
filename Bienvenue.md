@@ -13,11 +13,11 @@ Je pose mes affaires
 
 > Notre organisation gagne en visibilité, plusieurs de nos dépôts sont déployés automatiquement… Bref, notre aspect DevOps combiné au fait de travailler au sein de l'État nécessite un durcissement des accès pour éviter une publication malicieuse sur un service en production.
 
+- Si tu n'as jamais (ou très peu) utilisé Github, suis le [[tutoriel Github]]
+
 - [Ajoute-toi](https://github.com/betagouv/beta.gouv.fr/blob/master/CONTRIBUTING.md#ajouter-un-membre-%C3%A0-la-communaut%C3%A9-betagouv) sur la page Communauté :camera:
 
 - N.B. tu seras automatiquement inscrit sur la mailing list `incubateur@beta.gouv.fr` dans les 24 h. Tu pourras aussi recevoir des rappels pour certains événements importants (renouvellement de contrat), et autres prestations de notre [secrétariat automatisé](https://github.com/sgmap/betaGouvBot).
-
-- Si tu n'as jamais (ou très peu) utilisé Github, suis le [[tutoriel Github]]
 
 - Tu peux lier ton compte GitHub à ta fiche personnelle en incluant une ligne de la forme ```github: moncompte``` parmi les données te concernant. Tu seras alors invité automatiquement, dans les 24 h, à rejoindre l'[organisation `sgmap`](https://github.com/sgmap/) ; tu peux à ta convenance [rendre publique](https://help.github.com/articles/publicizing-or-hiding-organization-membership/) ton appartenance à l'organisation.
 
