@@ -33,7 +33,7 @@ Je pose mes affaires
 
 ### Slack
 
-- Se créer un compte sur notre [Slack](https://startups-detat.slack.com).
+- Se [créer un compte](https://startups-detat.slack.com/signup) sur notre Slack.
 
 > Avec une adresse `@beta.gouv.fr`, ça devrait rouler tout seul. Sinon, demande à ton marrain, par exemple.
 
