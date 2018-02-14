@@ -27,16 +27,19 @@ Exemple de mail pour déclencher le processus:
 ```
 Hello Adrien,
 
-Je suis Florian, ton marrain de beta.gouv.fr, qui t'accompagnera pendant ta première journée. 
+Je suis Florian, ton marrain de beta.gouv.fr, qui t'accompagnera pendant
+ta première journée. 
 
-Je te propose de se retrouver à 10h30, dans la tenue qui te convient, à la tour Mirabeau, 39-45 quai André Citroën.
-Envoie moi un texto quand tu es à l'accueil : 06 58 84 03 42. Je descendrai te chercher. 
+Je te propose de se retrouver à 10h30, dans la tenue qui te convient, à la
+tour Mirabeau, 39-45 quai André Citroën. Envoie moi un texto quand tu es à
+l'accueil : 06 58 84 03 42. Je descendrai te chercher. 
 
-En attendant, tu peux jeter un oeil à notre wiki, notamment https://github.com/betagouv/beta.gouv.fr/wiki/Charte
+En attendant, tu peux jeter un oeil à notre wiki, notamment
+https://github.com/betagouv/beta.gouv.fr/wiki/Charte
 et https://github.com/betagouv/beta.gouv.fr/wiki/Bienvenue
 
-Si quelque chose n'est pas clair, c'est que je l'ai mal expliqué. N'hésite pas à reposer la même question
-autant de fois que nécessaire.
+Si quelque chose n'est pas clair, c'est que je l'ai mal expliqué.
+N'hésite pas à reposer la même question autant de fois que nécessaire.
 
 À lundi,
 
