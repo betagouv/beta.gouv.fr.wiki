@@ -31,7 +31,7 @@ Version carrée :
 Pour fond blanc :
 
 [[images/logo-beta.gouv.fr.png]]
-[SVG](https://github.com/sgmap/beta.gouv.fr/blob/master/_sources/logo.svg)
+[SVG](https://github.com/betagouv/beta.gouv.fr/blob/master/img/logo-betagouv.svg)
 
 Pour fond noir :
 
