@@ -3,7 +3,7 @@ Tu nous quittes ? On espère que tu as passé un moment positif avec nous ! �
 Checklist de départ
 -------------------
 
-- [ ] T'assurer que ta date de départ a bien été renseignée dans [ta fiche sur beta.gouv.fr](https://github.com/sgmap/beta.gouv.fr/tree/master/_author).
+- [ ] T'assurer que ta date de départ a bien été renseignée dans [ta fiche sur beta.gouv.fr](https://github.com/betagouv/beta.gouv.fr/tree/master/_authors).
 
 > C'est important, c'est là que se fait le suivi RH !
 
