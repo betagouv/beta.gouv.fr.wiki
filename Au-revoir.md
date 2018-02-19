@@ -11,7 +11,7 @@ Checklist de départ
 
 > Tu peux aussi créer un répondeur personnalisé.
 
-- [ ] Rejoindre la team `alumni` sur l'[organisation SGMAP](https://github.com/sgmap) de GitHub et quitter toute les autres.
+- [ ] Rejoindre la team `alumni` sur l'[organisation SGMAP](https://github.com/sgmap) de GitHub et quitter toutes les autres.
 
 - [ ] Te retirer les droits d'écriture de [l'agenda public de l'incubateur](https://calendar.google.com/calendar/embed?src=0ieonqap1r5jeal5ugeuhoovlg%40group.calendar.google.com&ctz=Europe/Paris).
 
