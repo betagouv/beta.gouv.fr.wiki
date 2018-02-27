@@ -1,3 +1,32 @@
+Vous pouvez contacter la task-force onboarding à [cette adresse](onboarding@beta.gouv.fr).
+
+***
+
+Exemple de mail pour déclencher le processus:
+
+
+```
+Hello Adrien,
+
+Je suis Florian, ton marrain de beta.gouv.fr, qui t'accompagnera pendant ta première journée. 
+
+Je te propose de se retrouver à 10h30, dans la tenue qui te convient, à la tour Mirabeau, 39-45 quai André Citroën.
+Envoie moi un texto quand tu es à l'accueil : 06 58 84 03 42. Je descendrai te chercher. 
+
+En attendant, tu peux jeter un oeil à notre wiki, notamment https://github.com/betagouv/beta.gouv.fr/wiki/Charte et https://github.com/betagouv/beta.gouv.fr/wiki/Bienvenue
+
+Si quelque chose n'est pas clair, c'est que je l'ai mal expliqué. N'hésite pas à reposer la même question autant de fois que nécessaire.
+
+À lundi,
+
+--
+Florian
+Équipe beta.gouv.fr
+```
+
+***
+
+
 Checklist pour celui qui onboarde un·e filleul·e :
 - [ ] Tu as un compte Github, un compte Slack, une adresse @beta.gouv.fr et plus d’un mois d’ancienneté
 - [ ] Tu as demandé à ton·ta filleul·e de lire le Wiki https://github.com/betagouv/beta.gouv.fr/wiki/
@@ -21,24 +50,3 @@ Checklist pour le·la filleul·e:
 - [ ] Si tu es contractuel·le DINSIC, tu t’es présenté·e au secrétariat de la DINSIC
 - [ ] Si tu es parisien·ne, tu es venu·e lors d’un standup (mercredi midi à Ségur) te présenter
 
-Exemple de mail pour déclencher le processus:
-
-
-```
-Hello Adrien,
-
-Je suis Florian, ton marrain de beta.gouv.fr, qui t'accompagnera pendant ta première journée. 
-
-Je te propose de se retrouver à 10h30, dans la tenue qui te convient, à la tour Mirabeau, 39-45 quai André Citroën.
-Envoie moi un texto quand tu es à l'accueil : 06 58 84 03 42. Je descendrai te chercher. 
-
-En attendant, tu peux jeter un oeil à notre wiki, notamment https://github.com/betagouv/beta.gouv.fr/wiki/Charte et https://github.com/betagouv/beta.gouv.fr/wiki/Bienvenue
-
-Si quelque chose n'est pas clair, c'est que je l'ai mal expliqué. N'hésite pas à reposer la même question autant de fois que nécessaire.
-
-À lundi,
-
---
-Florian
-Équipe beta.gouv.fr
-```
