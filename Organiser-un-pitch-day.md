@@ -27,7 +27,7 @@ On suppose à ce stade qu'on a un sponsor de type DG qui vérifie [les condition
  
 - Laisser une porte ouverte aux questions des curieux : « Si vous avez la moindre question, contactez XXX ». Le coach reçoit aussi ces emails ainsi que les projets déposés. _Ici privilégiez une adresse personnelle pour incarner la démarche et rassurer les potentiels intéressés_
 
-[Un exemple d'appel à candidature sur l'intranet Pôle emploi](https://drive.google.com/open?id=1OoWMD-eKqoEp5bDWsNb5XP6r1_yr64JF), ou [un exemple d'affiche au ministère des affaires sociales](https://drive.google.com/open?id=1RIVImlh36sTYmGqr9LLKNSROmQaCmN64EGIwYKQGB8Q).
+[Un exemple d'appel à candidature sur l'intranet Pôle emploi](https://drive.google.com/open?id=1OoWMD-eKqoEp5bDWsNb5XP6r1_yr64JF).
 
 ### Sélectionner les participants retenus pour le pitch day
 
