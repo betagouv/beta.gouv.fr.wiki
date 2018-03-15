@@ -46,6 +46,7 @@ Checklist pour le·la filleul·e:
 - [ ] Tu as lu le wiki: https://github.com/betagouv/beta.gouv.fr/wiki/
 - [ ] Tu as un compte Github
 - [ ] Tu as activé l’authentification double facteur
+- [ ] Ton·ta marrain·e t’a invité sur l'organisation [betagouv](https://github.com/orgs/betagouv/teams) et tu as bien rejoins au moins la team [beta.gouv.fr](https://github.com/orgs/betagouv/teams/beta-gouv-fr)
 - [ ] Ton·ta marrain·e a créé ou t’a montré comment [créer ta fiche sur beta.gouv.fr/communaute](https://github.com/betagouv/beta.gouv.fr/blob/master/CONTRIBUTING.md#ajouter-un-membre-%C3%A0-la-communaut%C3%A9-betagouv)
 - [ ] Ton·ta marrain·e t’a créé une adresse mail @beta.gouv.fr et tu as bien reçu un mail de confirmation
 - [ ] Tu t’es inscrit·e sur le Slack avec cette adresse
