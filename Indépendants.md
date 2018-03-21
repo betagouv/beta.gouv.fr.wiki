@@ -1,7 +1,7 @@
 ## Conditions d'engagement
 
 - Avant de commencer une mission, il convient de partager à minima avec la DINSIC et avec OCTO : la période d'intervention, le nombre de jour maximum prévu sur cette période, et le taux journalier.
-- A noter qu'OCTO Technology n'attend pas d'avoir de Bon de Commande avant de payer les indépendants. En revanche, que la DINSIC donne son accord de principe sur le devis est bloquant pour le paiement de votre 1re facture. Il est fortement conseillé de s'assurer de ce point avant de commencer une mission.
+- L'accord de principe de la DINSIC sur le devis est bloquant pour le paiement de votre 1re facture. Il est fortement conseillé de s'assurer de ce point avant de commencer une mission.
 - De manière générale, il est conseillé à chaque indépendant de s'assurer d'avoir une ligne budgétaire à la DINSIC, et de respecter le nombre maximum de jours prévus, afin d'éviter toute surprise en fin de mois.
 
 ## Facturation et paiement
