@@ -134,7 +134,7 @@ _Commande implémentée par [`betaGouvBot`](https://github.com/sgmap/betaGouvBot
 
 Gérer les inscriptions aux mailing-lists.
 
-**Attention : commande à utiliser dans le channel [🔒`#incubateur-ops`](https://startups-detat.slack.com/messages/incubateur-ops)**
+**Attention : commande à utiliser dans le channel [🔒`#incubateur-secretaria`](https://startups-detat.slack.com/messages/incubateur-secretaria)**
 
 - `/emails list` : affiche les listes de diffusions existantes
 - `/emails list <nom_de_la_liste>` : affiche les personnes dans la liste nom_de_la_liste
