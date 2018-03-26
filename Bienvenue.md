@@ -47,38 +47,9 @@ Je pose mes affaires
 
 ### Badge
 
-Dans les locaux administratifs, il faut montrer patte blanche à l'accueil: c'est le cas de notre open-space à la Tour Mirabeau. Si tu es amené à venir souvent, tu peux aussi demander un badge pour accélérer l'accès. Il y a deux façons de demander un badge.
-
-- (Version beta.) Laisse le secrétariat virtuel s'en occuper
-
-Il faut au préalable avoir créé ta [fiche personnelle](https://github.com/sgmap/beta.gouv.fr/blob/master/CONTRIBUTING.md#ajouter-un-membre-à-léquipe-incubateur) et que tu ais rejoint Slack (sinon, tu peux demander à quelqu'un qui est inscrit sur Slack).
-
-Sur le channel [🔒`#incubateur-secretaria`](https://startups-detat.slack.com/messages/incubateur-secretaria/) (afin qu'on puisse tracer les demandes et pour éviter de polluer les autres channels), tape la commande ci-dessous en remplaçant `prenom.nom` par ton identifiant:
-
-`/badge prenom.nom`
-
-Un mail sera envoyé à l'accueil de la Tour. A partir du lendemain, tu pourras te présenter au rez-de chaussée de 11 h à 12 h ou de 15 h à 16 h pour qu'on te fasse dire "cheese" devant l'appareil photo.
-
-En cas de renouvellement, il suffit de mettre à jour ta fiche avec ta nouvelle date de fin de contrat et d'exécuter la même commande.
-
-_Cette procédure est implémentée depuis peu dans betaGouvBot, le secrétariat virtuel de l'Incubateur, tu sers donc de cobaye: merci de prévenir @Morendil sur Slack, channel [🔒`#incubateur-secretaria`](https://startups-detat.slack.com/messages/incubateur-secretaria/), pour qu'on puisse observer comment ça fonctionne, et d'être indulgent s'il y a un bug._
-
-- (A l'ancienne.) Faire une demande par mail
-
-Envoie un mail comme ci-dessous **depuis ton adresse @beta.gouv.fr** :
-
-> Objet: [Demande de badge] Incubateur <br/>
-> À: dinsic-sec.sgmap@modernisation.gouv.fr <br/>
-> Cc: sgmap@beta.gouv.fr <br/>
-> Bonjour,
->
-> Serait-il possible de me fournir un badge (`<Prénom> <Nom>`) ? Je rejoins l'équipe `<équipe>` du `<date de début de contrat` au `<date de fin de contrat>`.
->
-> Cordialement,
-
-En cas de **renouvellement ou de perte** de badge, adresser une demande de renouvellement à la même adresse.
-
-- Une fois la réponse positive à l'email reçue, aller chercher son badge à l'accueil comme indiqué ci-dessus.
+- Imprimer le [formulaire de demande de badge](https://raw.github.com/wiki/betagouv/beta.gouv.fr/files/formulaire.pdf)
+- Le remplir
+- Aller le donner à Mme Bodegas, bureau 5.560
 
 ### Charte
 
