@@ -17,9 +17,9 @@ Je pose mes affaires
 
 - [Ajoute-toi](https://github.com/betagouv/beta.gouv.fr/blob/master/CONTRIBUTING.md#ajouter-un-membre-%C3%A0-la-communaut%C3%A9-betagouv) sur la page Communauté :camera:
 
-- N.B. tu seras automatiquement inscrit sur la mailing list `incubateur@beta.gouv.fr` dans les 24 h. Tu pourras aussi recevoir des rappels pour certains événements importants (renouvellement de contrat), et autres prestations de notre [secrétariat automatisé](https://github.com/sgmap/betaGouvBot).
+- N.B. tu seras automatiquement inscrit sur la mailing list `incubateur@beta.gouv.fr` dans les 24 h. Tu pourras aussi recevoir des rappels pour certains événements importants (renouvellement de contrat), et autres prestations de notre [secrétariat automatisé](https://github.com/betagouv/betaGouvBot).
 
-- Tu peux lier ton compte GitHub à ta fiche personnelle en incluant une ligne de la forme ```github: moncompte``` parmi les données te concernant. Tu seras alors invité automatiquement, dans les 24 h, à rejoindre l'[organisation `sgmap`](https://github.com/sgmap/) ; tu peux à ta convenance [rendre publique](https://help.github.com/articles/publicizing-or-hiding-organization-membership/) ton appartenance à l'organisation.
+- Tu peux lier ton compte GitHub à ta fiche personnelle en incluant une ligne de la forme ```github: moncompte``` parmi les données te concernant. Tu seras alors invité automatiquement, dans les 24 h, à rejoindre l'[organisation `betagouv`](https://github.com/betagouv/) ; tu peux à ta convenance [rendre publique](https://help.github.com/articles/publicizing-or-hiding-organization-membership/) ton appartenance à l'organisation.
 
 > Pas obligatoire si tu préfères rester anonyme, mais montrer qu'on est nombreux a [du sens](https://emanuelfeld.github.io/blog/2016/04/27/government-github-ecosystem.html) !
 
@@ -27,7 +27,7 @@ Je pose mes affaires
 
 - Obtenir une adresse `@beta.gouv.fr`.
 
-> Lors d'une visite à l'incubateur (ou quand on viendra te voir), demande à un·e membre de l'incubateur d'utiliser la commande [`/compte`](https://github.com/sgmap/beta.gouv.fr/wiki/Slack#compte) sur Slack après avoir découvert comment fonctionnera ton [[adresse mail|Mail]] (spoiler : tout à fait normalement, mais il y a un choix à faire). Tu peux aussi envoyer un email à `onboarding@beta.gouv.fr` si ce n'est vraiment pas possible qu'on se voie en vrai.
+> Lors d'une visite à l'incubateur (ou quand on viendra te voir), demande à un·e membre de l'incubateur d'utiliser la commande [`/compte`](https://github.com/betagouv/beta.gouv.fr/wiki/Slack#compte) sur Slack après avoir découvert comment fonctionnera ton [[adresse mail|Mail]] (spoiler : tout à fait normalement, mais il y a un choix à faire). Tu peux aussi envoyer un email à `onboarding@beta.gouv.fr` si ce n'est vraiment pas possible qu'on se voie en vrai.
 
 - Découvrir et s'inscrire aux [[listes de diffusion]] qui t'intéressent.
 
@@ -37,7 +37,7 @@ Je pose mes affaires
 
 > Avec une adresse `@beta.gouv.fr`, ça devrait rouler tout seul. Sinon, demande à ton marrain, par exemple.
 
-- Prendre connaissance des [conventions de nommage](https://github.com/sgmap/beta.gouv.fr/wiki/Slack#conventions-de-nommage-des-canaux) des canaux de discussion.
+- Prendre connaissance des [conventions de nommage](https://github.com/betagouv/beta.gouv.fr/wiki/Slack#conventions-de-nommage-des-canaux) des canaux de discussion.
 
 - Pour tout problème ou toute question concernant une des étapes de ton intégration, tu es invité à envoyer un message sur [🔒`#incubateur-secretaria`](https://startups-detat.slack.com/messages/incubateur-secretaria/)
 
@@ -53,7 +53,7 @@ Je pose mes affaires
 
 ### Charte
 
-- Lire la [charte](https://github.com/sgmap/beta.gouv.fr/wiki/Charte) de l'Incubateur.
+- Lire la [charte](https://github.com/betagouv/beta.gouv.fr/wiki/Charte) de l'Incubateur.
 
 ## Je dis bonjour
 
@@ -70,7 +70,7 @@ Je pose mes affaires
 
 ### Nouvelle Startup
 
-- [Ecrire la fiche produit pour référencer la Startup](https://github.com/sgmap/beta.gouv.fr/blob/master/CONTRIBUTING.md#ajouter-une-startup) sur `beta.gouv.fr`.
+- [Ecrire la fiche produit pour référencer la Startup](https://github.com/betagouv/beta.gouv.fr/blob/master/CONTRIBUTING.md#ajouter-une-startup) sur `beta.gouv.fr`.
 
 - Créer un canal dans le Slack beta.gouv pour la Startup, sur le format `startup-<nom de ta startup>`.
 
