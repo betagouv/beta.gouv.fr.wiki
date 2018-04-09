@@ -116,20 +116,6 @@ Créer un compte mail pour les nouveaux et nouvelles.
 
 _Commande implémentée par [`betaGouvBot`](https://github.com/sgmap/betaGouvBot) et hébergée sur le Heroku de l'Incubateur._
 
-### `/badge`
-
-Demander l'édition d'un badge pour l'accès aux [[locaux]] de Ségur.
-
-À utiliser de préférence dans le canal [🔒`#incubateur-secretaria`](https://startups-detat.slack.com/messages/incubateur-secretaria/). Syntaxe :
-
-```
-/badge prenom.nom
-```
-
-où `prenom.nom` est l'identifiant correspondant à une fiche personnelle *déjà publiée sur beta.gouv.fr*.
-
-_Commande implémentée par [`betaGouvBot`](https://github.com/sgmap/betaGouvBot) et hébergée sur le Heroku de l'Incubateur._
-
 ### `/emails`
 
 Gérer les inscriptions aux mailing-lists.
