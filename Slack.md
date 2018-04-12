@@ -102,7 +102,7 @@ _Commande implémentée par  [`glossary-bot`](https://github.com/codeforamerica/
 
 ### `/compte`
 
-Créer un compte mail pour les nouveaux et nouvelles.
+Créer un compte mail pour les nouveaux et nouvelles. :information_source: Cette personne doit avoir sa fiche membre sur ce dépôt.
 
 À utiliser de préférence dans le canal [🔒`#incubateur-secretaria`](https://startups-detat.slack.com/messages/incubateur-secretaria/). Syntaxe :
 
