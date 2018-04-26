@@ -1,4 +1,4 @@
-Créer un mail se fait sur slack dans le canal #incubateur-secretaria avec la commande `/compte`. La syntaxe s'affiche pendant que tu y saisis `/compte`, en auto-complétion (attendre un peu).
+Créer une adresse mail se fait sur slack dans le canal #incubateur-secretaria avec la commande `/compte`. La syntaxe s'affiche pendant que tu y saisis `/compte`, en auto-complétion (attendre un peu). Avec ou sans redirection, une adresse existante est demandée.
 
 # Comment fonctionnent les adresses mail @beta.gouv.fr ?
 
