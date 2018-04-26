@@ -1,3 +1,5 @@
+Créer un mail se fait dans le canal #incubateur-secretaria avec la commande `/compte`, le texte d'aide s'affiche pendant que tu y saisis `/compte`, en auto-complétion (attendre un peu).
+
 # Comment fonctionnent les adresses mail @beta.gouv.fr ?
 
 > Nous utilisons OVH pour le service de courrier électronique.
