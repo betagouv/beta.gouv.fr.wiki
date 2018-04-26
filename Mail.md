@@ -1,7 +1,7 @@
 Pour créer une adresse mail :
-- aller sur slack dans le canal #incubateur-secretaria
+- aller sur slack dans le canal `#incubateur-secretaria`
 - taper la commande `/compte`
-- la syntaxe s'affiche pendant que tu y saisis `/compte`, en auto-complétion (attendre un peu)
+- la syntaxe s'affiche pendant qu'on saisis `/compte`, en auto-complétion (attendre un peu, ne pas taper trop vite)
 
 Attention : avec ou sans redirection, une adresse existante est demandée.
 
