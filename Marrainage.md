@@ -21,7 +21,7 @@ Il doit s'agir d'une personne qui a plus de 6 mois d'ancienneté, qui a de la ba
 Je suis marrain
 ---------------
 
-Toute personne membre de l'Incubateur depuis plus de six mois peut marrainer un ou plusieurs nouveaux arrivants. Inscris ton nom au mur des marrains à [Ségur](https://github.com/sgmap/beta.gouv.fr/wiki/Locaux#segur).
+Toute personne membre de l'Incubateur depuis plus de six mois peut marrainer un ou plusieurs nouveaux arrivants.
 
 En tant que marrain, tu t'engages à :
 
