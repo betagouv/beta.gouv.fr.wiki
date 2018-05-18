@@ -135,7 +135,9 @@ _Commande implémentée par [`slack-ovh`](https://github.com/sgmap/slack-ovh) et
 
 ## Nettoyage de fichier sur slack
 
-* Installer [slack-cleaner](https://github.com/kfei/slack-cleaner)
+* Installer [slack-cleaner](https://github.com/kfei/slack-cleaner) ou (`pip install slack-cleaner`)
 * Récupérer votre token API slack [ici](https://api.slack.com/custom-integrations/legacy-tokens) (Vous avez peut être besoin d'être admin pour avoir une clé)
-* Lancer `slack-cleaner --token {TOKEN} --file --before 20170101` (changer la date)
-* Lancer `slack-cleaner --token {TOKEN} --file --before 20170101 --confirm` maintenant (changer la date)
+* Lancer la commande `slack-cleaner --token {TOKEN} --file --before 20170101` (changer la date)
+  * Si vous faites une install pip en local, le binaire peut se trouver à `./.local/bin/slack-cleaner` (à remplacer dans la commande)
+* Lancer la commande `slack-cleaner --token {TOKEN} --file --before 20170101 --confirm` maintenant (changer la date)
+
