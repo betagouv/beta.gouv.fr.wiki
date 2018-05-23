@@ -40,17 +40,3 @@ L'accès se fait rue d'Estrées, il faut passer par la petite porte à droite du
 Il faut descendre et le local velo est en bas à gauche, la porte de l'accès est rouge.
 Il y a un petit ascenseur, en sortant au bout du local à velo puis sur la gauche. 
 Cet ascenseur permet d'accès au niveau de l'accueil et au 1er étage.
-
-## Saint-Dominique
-
-[[illustrations/saint-dominique.jpg]]
-
-Environ 20 places au Secrétariat d'État en charge du Numérique (Hôtel de Broglie), au 35 rue Saint-Dominique, 75007 Paris.
-
-À l'entrée, se présenter comme étant de la DINSIC.
-
-Le bureau qui nous est dévolu est le `H110 (salle Louise Weill)`, au premier étage à droite.
-
-### Internet
-
-- Un accès wifi est disponible, demander le mot de passe sur [🔒`#bureaux-st_dominique`](https://startups-detat.slack.com/messages/bureaux-st-dominique/).
