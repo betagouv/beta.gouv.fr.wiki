@@ -9,8 +9,8 @@ Si vous utilisez des bibliothèques non compatibles AGPL, pensez à le [précise
 
 ## Appliquer une licence
 
-Inclure le fichier de licence [au format texte brut](http://www.gnu.org/licenses/agpl-3.0.txt) à la racine du dépôt concerné, sous le titre `LICENSE.AGPL.txt`.
+Inclure le fichier de licence [au format texte brut](http://www.gnu.org/licenses/agpl-3.0.txt) à la racine du dépôt concerné, sous le titre `LICENSE`.
 
-> Ce nom en améliore la découvrabilité.
+> Ce nom [en améliore la découvrabilité](https://help.github.com/articles/adding-a-license-to-a-repository/).
 
 Si vous travaillez sur un module NPM, pensez à ajouter la propriété `"license": "AGPL-3.0"` dans votre `package.json`.
