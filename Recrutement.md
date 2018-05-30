@@ -7,6 +7,40 @@ En cas de réponse favorable, voir ensuite **[Entretien d'embauche](https://gith
 
 **Attention**, pour le recrutement sous le statut de salarié SGMAP (contractuel, vacataire, stagiaire), des procédures administratives sont à prévoir et encadrent notamment les démarches d'entretien: grille d'évaluation, compte-rendu d'entretien, dossier de recrutement…
 
+# Une fois le recrutement effectué
+
+## Marrainage
+
+Si tu recrutes quelqu'un, tu dois lui trouver un marrain. Pour en trouver un, demande sur [🔒`#incubateur-nouveaux`](https://startups-detat.slack.com/messages/incubateur-nouveaux/).
+
+Il doit s'agir d'une personne qui a plus de 6 mois d'ancienneté, qui a de la bande passante pour répondre aux questions du nouvel arrivant, qui n'est pas dans la même équipe. Si plusieurs personnes sont dispo, privilégie celle qui marraine le moins.
+
+## 48h avant l'arrivée du nouveau, envoie lui un mail de bienvenu. Par exemple :
+
+```
+Hello Adrien,
+
+Je suis Florian, ton marrain de beta.gouv.fr, qui t'accompagnera
+pendant ta première journée. 
+
+Je te propose de se retrouver à 10h30, dans la tenue qui te convient,
+à la tour Mirabeau, 39-45 quai André Citroën. Envoie moi un texto quand tu
+es à l'accueil : 06 58 84 03 42. Je descendrai te chercher. 
+
+En attendant, tu peux jeter un œil à notre wiki, notamment
+https://github.com/betagouv/beta.gouv.fr/wiki/Charte et
+https://github.com/betagouv/beta.gouv.fr/wiki/Bienvenue
+
+Si quelque chose n'est pas clair, c'est que je l'ai mal expliqué.
+N'hésite pas à reposer la même question autant de fois que nécessaire.
+
+À lundi,
+
+--
+Florian
+Équipe beta.gouv.fr
+```
+
 # Aider les autres à recruter
 
 Nous pouvons aider des ministères, des collectivités locales et des administrations dans leur recrutement, à condition que les offres proposent un environnement de travail de confiance et d'autonomie.
