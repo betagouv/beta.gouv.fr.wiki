@@ -1,9 +1,42 @@
 Tu nous rejoins ? Bienvenue à bord ! C'est l'heure de découvrir beta.gouv.fr de l'intérieur !
 
+N'hésite pas à poser tes questions sur la mailing-liste [onboarding](mailto:onboarding@beta.gouv.fr).
+
 [[illustrations/betagouv_interieur.jpg]]
 
-Je pose mes affaires
---------------------
+# Marrainage
+
+## Je rejoins la communauté beta.gouv.fr 👋
+
+L'équipe que tu rejoins est chargée de te trouver un marrain.
+
+Ton marrain et toi ferez le tour de l'Incubateur, son portefeuille, ses membres, son histoire et son mode de fonctionnement.
+
+Le marrain est un membre de l'Incubateur depuis plus de 6 mois qui travaille sur une autre Startup d’État que la tienne.
+
+N'hésite pas à lui poser toutes les questions qui te viennent en tête, c'est son rôle 😁
+
+## Je suis recruteur
+
+Si tu recrutes quelqu'un, tu dois lui trouver un marrain. Pour cela demande sur [🔒`#incubateur-nouveaux`](https://startups-detat.slack.com/messages/incubateur-nouveaux/).
+
+Il doit s'agir d'une personne qui a plus de 6 mois d'ancienneté, qui a de la bande passante pour répondre aux questions du nouvel arrivant, qui n'est pas dans la même équipe. Si plusieurs personnes sont dispo, privilégie celle qui marraine le moins.
+
+## Je suis marrain
+
+En tant que marrain, tu t'engages à :
+
+* Présenter au nouvel arrivant les autres équipes et leurs produits.
+
+> N'hésite pas à utiliser le mur des Startups d’État et/ou à faire le tour des équipes sur place pour mettre un visage sur les équipes.
+
+* Présenter l'Incubateur, son histoire et son mode de fonctionnement.
+
+> En attendant la sortie d'un ouvrage collectif officiel 📖, raconte ton histoire et assure-toi que le nouvel arrivant participe au prochain [[séminaire]] !
+
+* Rester dispo pour répondre à toutes les questions du jeune Padawan.
+
+* Faire un follow-up un mois après son arrivée.
 
 ### GitHub
 
@@ -15,21 +48,15 @@ Je pose mes affaires
 
 - Si tu n'as jamais (ou très peu) utilisé Github, suis le [[tutoriel Github]]
 
+- Demande à ton·ta marrain·e une invitation pour rejoindre l'organisation [betagouv](https://github.com/orgs/betagouv/teams) et au minimum sur la team [beta.gouv.fr](https://github.com/orgs/betagouv/teams/beta-gouv-fr)
+
 - [Ajoute-toi](https://github.com/betagouv/beta.gouv.fr/blob/master/CONTRIBUTING.md#ajouter-un-membre-%C3%A0-la-communaut%C3%A9-betagouv) sur la page Communauté :camera:
 
 - N.B. tu seras automatiquement inscrit sur la mailing list `incubateur@beta.gouv.fr` dans les 24 h. Tu pourras aussi recevoir des rappels pour certains événements importants (renouvellement de contrat), et autres prestations de notre [secrétariat automatisé](https://github.com/betagouv/betaGouvBot).
 
-- Tu peux lier ton compte GitHub à ta fiche personnelle en incluant une ligne de la forme ```github: moncompte``` parmi les données te concernant. Tu seras alors invité automatiquement, dans les 24 h, à rejoindre l'[organisation `betagouv`](https://github.com/betagouv/) ; tu peux à ta convenance [rendre publique](https://help.github.com/articles/publicizing-or-hiding-organization-membership/) ton appartenance à l'organisation.
-
-> Pas obligatoire si tu préfères rester anonyme, mais montrer qu'on est nombreux a [du sens](https://emanuelfeld.github.io/blog/2016/04/27/government-github-ecosystem.html) !
-
 ### Compte email
 
-- Obtenir une adresse `@beta.gouv.fr`.
-
-> Lors d'une visite à l'incubateur (ou quand on viendra te voir), demande à un·e membre de l'incubateur d'utiliser la commande [`/compte`](https://github.com/betagouv/beta.gouv.fr/wiki/Slack#compte) sur Slack après avoir découvert comment fonctionnera ton [[adresse mail|Mail]] (spoiler : tout à fait normalement, mais il y a un choix à faire). Tu peux aussi envoyer un email à `onboarding@beta.gouv.fr` si ce n'est vraiment pas possible qu'on se voie en vrai.
-
-- Découvrir et s'inscrire aux [[listes de diffusion]] qui t'intéressent.
+- Ton·ta marrain·e t’accompagnera pour te créer une adresse mail @beta.gouv.fr, il faudra pour cela que tu soit avec lui pour indiquer ton mot de passe personnel.
 
 ### Slack
 
@@ -40,6 +67,10 @@ Je pose mes affaires
 - Prendre connaissance des [conventions de nommage](https://github.com/betagouv/beta.gouv.fr/wiki/Slack#conventions-de-nommage-des-canaux) des canaux de discussion.
 
 - Pour tout problème ou toute question concernant une des étapes de ton intégration, tu es invité à envoyer un message sur [🔒`#incubateur-secretaria`](https://startups-detat.slack.com/messages/incubateur-secretaria/)
+
+- Découvrir et s'inscrire aux [[listes de diffusion]] qui t'intéressent.
+
+> Il existe une commande [/email](https://github.com/betagouv/beta.gouv.fr/wiki/Slack#emails) qui te permet de lister et de t'inscrire toi-même aux listes qui t'intéressent. N'hésite pas !
 
 ### Google Calendar
 
