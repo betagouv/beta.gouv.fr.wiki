@@ -13,7 +13,7 @@ En cas de réponse favorable, voir ensuite **[Entretien d'embauche](https://gith
 
 Si tu recrutes quelqu'un, tu dois lui trouver un marrain. Pour en trouver un, demande sur [🔒`#incubateur-nouveaux`](https://startups-detat.slack.com/messages/incubateur-nouveaux/).
 
-Il doit s'agir d'une personne qui a plus de 6 mois d'ancienneté, qui a de la bande passante pour répondre aux questions du nouvel arrivant, qui n'est pas dans la même équipe. Si plusieurs personnes sont dispo, privilégie celle qui marraine le moins.
+Il doit s'agir d'une personne qui a plus de 3 mois d'ancienneté, qui a de la bande passante pour répondre aux questions du nouvel arrivant, qui n'est pas dans la même équipe. Si plusieurs personnes sont dispo, privilégie celle qui marraine le moins.
 
 ## 48h avant l'arrivée du nouveau, envoie lui un mail de bienvenu. Par exemple :
 
@@ -25,7 +25,7 @@ pendant ta première journée.
 
 Je te propose de se retrouver à 10h30, dans la tenue qui te convient,
 à la tour Mirabeau, 39-45 quai André Citroën. Envoie moi un texto quand tu
-es à l'accueil : 06 58 84 03 42. Je descendrai te chercher. 
+es à l'accueil : 06 xx xx xx xx. Je descendrai te chercher. 
 
 En attendant, tu peux jeter un œil à notre wiki, notamment
 https://github.com/betagouv/beta.gouv.fr/wiki/Charte et
