@@ -1,26 +1,3 @@
-Je suis nouveau 👋
-------------------
-
-L'équipe que tu rejoins est chargée de te trouver un marrain.
-
-Ton marrain et toi ferez le tour de l'Incubateur, son portefeuille, ses membres, son histoire et son mode de fonctionnement.
-
-Le marrain est un membre de l'Incubateur depuis plus de 6 mois qui travaille sur une autre Startup d’État que la tienne.
-
-N'hésite pas à lui poser toutes les questions qui te viennent en tête, c'est son rôle 😁
-
-
-Je suis recruteur
------------------
-
-Si tu recrutes quelqu'un, tu dois lui trouver un marrain. Pour ça, regarde le mur des marrains à [Ségur](https://github.com/sgmap/beta.gouv.fr/wiki/Locaux#segur), ou demande sur [🔒`#incubateur-nouveaux`](https://startups-detat.slack.com/messages/incubateur-nouveaux/).
-
-Il doit s'agir d'une personne qui a plus de 6 mois d'ancienneté, qui a de la bande passante pour répondre aux questions du nouvel arrivant, qui n'est pas dans la même équipe. Si plusieurs personnes sont dispo, privilégie celle qui marraine le moins.
-
-
-Je suis marrain
----------------
-
 Toute personne membre de l'Incubateur depuis plus de six mois peut marrainer un ou plusieurs nouveaux arrivants.
 
 En tant que marrain, tu t'engages à :
@@ -36,3 +13,18 @@ En tant que marrain, tu t'engages à :
 * Rester dispo pour répondre à toutes les questions du jeune Padawan.
 
 * Faire un follow-up un mois après son arrivée.
+
+
+## Checklist du Marrain :
+
+- [ ] Tu as envoyé un mail de bienvenu et reservé une demi journée pour onboarder la nouvelle recrue
+- [ ] Tu as demandé à ton·ta filleul·e de lire le [Wiki](https://github.com/betagouv/beta.gouv.fr/wiki/)
+- [ ] Tu as créé une adresse email pour ton·ta filleul·e ([Comment faire](https://github.com/betagouv/beta.gouv.fr/wiki/Bienvenue#compte-email))
+- [ ] Ton·ta filleul·e a un compte Github sur lequelle il·elle a activé l'[authentification double facteur](https://github.com/settings/security)
+- [ ] Tu as ajouté ton·ta filleul·e à l'organisation [betagouv](https://github.com/orgs/betagouv/teams) et à la team [beta.gouv.fr](https://github.com/orgs/betagouv/teams/beta-gouv-fr)
+- [ ] Ton·ta filleul·e a une fiche sur https://beta.gouv.fr/communaute/. ([Instructions pour créer une fiche sur beta.gouv.fr/communaute](https://github.com/betagouv/beta.gouv.fr/blob/master/CONTRIBUTING.md#ajouter-un-membre-%C3%A0-la-communaut%C3%A9-betagouv))
+- [ ] Ton·ta filleul·e est sur le [Slack avec son adresse @beta.gouv.fr](https://startups-detat.slack.com/signup) et s'est présenté·e sur #incubateur-nouveaux
+- [ ] Tu as invité ton·ta filleul·e à un standup
+- [ ] Si besoin tu as fait une demande de badge pour accéder à nos locaux (La procédure pour Ségur est disponible sur le channel #bureau-segur dans les fichiers partagés)
+- [ ] Si il·elle est indépendant·e, elle sait à qui adresser ta facture et comment
+- [ ] Si il·elle est contractuel·le DINSIC, il·elle s'est présenté·e au secrétariat de la DINSIC
