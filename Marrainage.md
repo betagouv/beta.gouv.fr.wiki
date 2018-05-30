@@ -14,8 +14,7 @@ En tant que marrain, tu t'engages à :
 
 * Faire un follow-up un mois après son arrivée.
 
-
-## Checklist du Marrain :
+# Checklist du Marrain :
 
 - [ ] Tu as envoyé un mail de bienvenu et reservé une demi journée pour onboarder la nouvelle recrue
 - [ ] Tu as demandé à ton·ta filleul·e de lire le [Wiki](https://github.com/betagouv/beta.gouv.fr/wiki/)
@@ -28,3 +27,14 @@ En tant que marrain, tu t'engages à :
 - [ ] Si besoin tu as fait une demande de badge pour accéder à nos locaux (La procédure pour Ségur est disponible sur le channel #bureau-segur dans les fichiers partagés)
 - [ ] Si il·elle est indépendant·e, elle sait à qui adresser ta facture et comment
 - [ ] Si il·elle est contractuel·le DINSIC, il·elle s'est présenté·e au secrétariat de la DINSIC
+
+# FAQ
+
+Je ne maitrise pas GitHub, comment faire pour crééer la fiche de mon·ma filleul·e ?
+- Parcoure notre petit tutoriel pour t'aider dans tes premiers pas sur l'outil
+- Prend RdV pour l’onboarding avec un membre qui maîtrise (à Ségur ou ailleurs)
+
+Mon·Ma filleul·e ne se servira jamais de GitHub, est-ce essentiel de créer un compte ?
+- Si tu est certain·e qu'il·elle n'en aura jamais besoin, tu peux créer sa fiche pour il·elle et passer à l'étape suivante.
+
+
