@@ -56,7 +56,7 @@ En tant que marrain, tu t'engages à :
 
 ### Compte email
 
-- Ton·ta marrain·e t’accompagnera pour te créer une adresse mail @beta.gouv.fr, il faudra pour cela que tu soit avec lui pour indiquer ton mot de passe personnel.
+- Ton·ta marrain·e t’accompagnera pour [te créer une adresse mail @beta.gouv.fr](https://github.com/betagouv/beta.gouv.fr/wiki/Slack#compte), il faudra pour cela que tu soit avec lui pour indiquer ton mot de passe personnel.
 
 ### Slack
 
