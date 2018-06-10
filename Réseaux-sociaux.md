@@ -25,18 +25,18 @@ Une fois ce document complété et que vous avez une meilleure vision de vos ré
 
 ### Pourquoi envoyer une copie de ce document au service communication de la DINSIC ?
 
-Votre projet a de fortes chances de prendre de l’ampleur au cours de sa conception. Des communications institutionnelles seront peut-être prévues, que ce soit à travers des campagnes nationales ou bien des annonces à la presse. Informer le service communication du SGMAP permet d’anticiper ces moments : cela facilitera les négociations pour, par exemple, avoir vos contenus partagés par de grands comptes et vous ramener du trafic.
+Votre projet a de fortes chances de prendre de l’ampleur au cours de sa conception. Des communications institutionnelles seront peut-être prévues, que ce soit à travers des campagnes nationales ou bien des annonces à la presse. Informer le service communication de la DINSIC permet d’anticiper ces moments : cela facilitera les négociations pour, par exemple, avoir vos contenus partagés par de grands comptes et vous ramener du trafic.
 
-De plus, afin de vous aider à gérer au quotidien vos réseaux sociaux, voici les situations à remonter au service communication du SGMAP afin d’obtenir une assistance :
+De plus, afin de vous aider à gérer au quotidien vos réseaux sociaux, voici les situations à remonter au service communication de la DINSIC afin d’obtenir une assistance :
 
 - En cas de mauvais ramdam ou « bad buzz ».
->Depuis ce matin, une image circule sur Mastodon avec votre logo et des propos diffamatoires sur un ministre. Contactez le service communication du SGMAP afin de définir les éléments de langage et la stratégie pour réagir efficacement.
+>Depuis ce matin, une image circule sur Mastodon avec votre logo et des propos diffamatoires sur un ministre. Contactez le service communication de la DINSIC afin de définir les éléments de langage et la stratégie pour réagir efficacement.
 
 - Quand un journaliste vous contacte.
->Suite à la parution de cette image, votre projet a été remarqué par les médias. Un journaliste vient de vous envoyer un pouet sur Mastodon : on souhaite vous interviewer dans vos locaux. Contactez le service communication du SGMAP afin de pouvoir obtenir les autorisations de tournage. Vous aurez également son soutien et son appui en cas de traitement médiatique défavorable ou si vos propos sont repris à tort.
+>Suite à la parution de cette image, votre projet a été remarqué par les médias. Un journaliste vient de vous envoyer un pouet sur Mastodon : on souhaite vous interviewer dans vos locaux. Contactez le service communication de la DINSIC afin de pouvoir obtenir les autorisations de tournage. Vous aurez également son soutien et son appui en cas de traitement médiatique défavorable ou si vos propos sont repris à tort.
 
 - Lorsqu’on vous demande de mettre en place même partiellement un événement ou une campagne de communication.
->Suite à ce reportage télévisé, votre projet intéresse le grand public. Une institution souhaite lancer une campagne de communication vantant vos services à l’occasion d’une conférence de presse. Vous recevez un message privé sur Mastodon vous demandant de régler les détails. Contactez le service communication du SGMAP : ils pourront prendre le relais.
+>Suite à ce reportage télévisé, votre projet intéresse le grand public. Une institution souhaite lancer une campagne de communication vantant vos services à l’occasion d’une conférence de presse. Vous recevez un message privé sur Mastodon vous demandant de régler les détails. Contactez le service communication de la DINSIC : ils pourront prendre le relais.
 
 ## Certification des comptes des réseaux sociaux
 ### Pourquoi faire certifier vos comptes ?
@@ -49,7 +49,7 @@ Si les réseaux sociaux de votre projet prennent de plus en plus d’importance 
 
 La plupart des réseaux possèdent un formulaire à remplir pour demander la certification. Cependant, une Startup d’État n’étant pas une entreprise, l’obtenir peut demander des efforts supplémentaires.
 
-La solution est d’entrer en contact, via le service communication du SGMAP, avec le SIG, pour faire votre demande de certification. Pour appuyer votre cas, il est nécessaire de présenter votre ligne éditoriale et de la commenter.
+La solution est d’entrer en contact, via le service communication de la DINSIC, avec le SIG, pour faire votre demande de certification. Pour appuyer votre cas, il est nécessaire de présenter votre ligne éditoriale et de la commenter.
 
 Cette ligne éditoriale détaille à la fois votre stratégie (ce que vous publiez, pourquoi vous le publiez, à quelle fréquence, votre public…) et votre ton (quel style vous adoptez, quels contenus vous préférez…). Il est aussi important de préciser quel but vous souhaitez atteindre à travers vos réseaux sociaux et comment ils s’inscrivent dans votre projet.
 
