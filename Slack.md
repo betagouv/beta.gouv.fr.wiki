@@ -48,7 +48,7 @@ Les canaux de startups sont préfixés par `startup-`. Lorsqu'ils atteignent un 
 
 Les préfixes et suffixes sont séparés par des `-`. Les noms de base sont joints par des `_`.
 
-_Voir https://github.com/sgmap/beta.wip/pull/1 pour tout l'historique de ces conventions._
+_Voir https://github.com/betagouv/beta.wip/pull/1 pour tout l'historique de ces conventions._
 
 
 ## Conventions emojis
