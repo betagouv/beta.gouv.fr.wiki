@@ -55,7 +55,7 @@ En cas de mobilisation sur un week-end (hackathon…), 1/2 journée travaillée 
 
 > Bonjour,
 >
-> Je participerai à l'événement XXX organisé par le SGMAP le samedi JJ/MM, et prévois donc de voir 2 jours de récupération crédités sur mon compte eTemptation à l'issue de l'événement.
+> Je participerai à l'événement XXX organisé par la DINSIC le samedi JJ/MM, et prévois donc de voir 2 jours de récupération crédités sur mon compte eTemptation à l'issue de l'événement.
 >
 > Bonne journée,
 
@@ -88,4 +88,4 @@ Processus RH
 En tant qu'agent contractuels de la fonction publiques, plusieurs rituels régissent notre relation RH à l'administration (évaluations annuelles, formation continue, renouvellement…).
 
 - La revue des cadres : Exercice annuel visant à prévoir d'éventuelles évolutions RH (renouvellement, promotion, CDIsation, départ anticipé…).
-Format = réunion avec la direction et la cellule Soutien du SGMAP + tableau des perspectives RH de chaque membre de l'équipe.
+Format = réunion avec la direction et la cellule Soutien de la DINSIC + tableau des perspectives RH de chaque membre de l'équipe.
