@@ -42,7 +42,7 @@ Envoyer les éléments suivants au secrétariat :
 
 ## Montants supérieurs à 100 K€
 
-Pour les montants supérieurs à 100 K€ (achats de prestation en général), présenter une fiche d'engagement au comité d'engagement du SGMAP, préalablement au début des travaux.
+Pour les montants supérieurs à 100 K€ (achats de prestation en général), présenter une fiche d'engagement au comité d'engagement de la DINSIC, préalablement au début des travaux.
 
 ### Achat de prestations
 
