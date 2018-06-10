@@ -21,9 +21,9 @@ Sans remplacer un `plan social media` poussé créé par un expert, il vous perm
 
 [Télécharger le BuzzForm](files/BuzzForm.pdf "BuzzForm")
 
-Une fois ce document complété et que vous avez une meilleure vision de vos réseaux sociaux, pensez à l’envoyer au service communication du SGMAP.
+Une fois ce document complété et que vous avez une meilleure vision de vos réseaux sociaux, pensez à l’envoyer au service communication de la DINSIC.
 
-### Pourquoi envoyer une copie de ce document au service communication du SGMAP ?
+### Pourquoi envoyer une copie de ce document au service communication de la DINSIC ?
 
 Votre projet a de fortes chances de prendre de l’ampleur au cours de sa conception. Des communications institutionnelles seront peut-être prévues, que ce soit à travers des campagnes nationales ou bien des annonces à la presse. Informer le service communication du SGMAP permet d’anticiper ces moments : cela facilitera les négociations pour, par exemple, avoir vos contenus partagés par de grands comptes et vous ramener du trafic.
 
