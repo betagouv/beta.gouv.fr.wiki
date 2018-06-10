@@ -12,7 +12,7 @@ Le "comité de rédaction", c'est-à-dire choisir ce qui va dans la newsletter, 
 
 A la fin du comité de rédaction, mets un reminder dans Slack:
 
-`/remind #incubateur-site "C’est le jour du comité de rédaction de la newsletter ! Le processus est décrit ici https://github.com/sgmap/beta.gouv.fr/wiki/Newsletter" at 2PM in two weeks`
+`/remind #incubateur-site "C’est le jour du comité de rédaction de la newsletter ! Le processus est décrit ici https://github.com/betagouv/beta.gouv.fr/wiki/Newsletter" at 2PM in two weeks`
 
 Ensuite, pendant toute la journée du jeudi, on peut collaborer sur le GDoc (en asynchrone et à distance) pour peaufiner le wording, l'orthographe, etc. Le jeudi à 18h, on gèle le contenu.
 
