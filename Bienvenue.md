@@ -80,7 +80,7 @@ En tant que marrain, tu t'engages à :
 
 - Imprimer le [formulaire de demande de badge](https://raw.github.com/wiki/betagouv/beta.gouv.fr/files/formulaire.pdf)
 - Le remplir
-- Aller le donner à Mme Bodegas, bureau 5.560
+- Aller le donner à Mme Bodegas, bureau 5.707
 
 ### Charte
 
