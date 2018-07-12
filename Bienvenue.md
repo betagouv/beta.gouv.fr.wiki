@@ -46,6 +46,8 @@ En tant que marrain, tu t'engages à :
 
 > Notre organisation gagne en visibilité, plusieurs de nos dépôts sont déployés automatiquement… Bref, notre aspect DevOps combiné au fait de travailler au sein de l'État nécessite un durcissement des accès pour éviter une publication malicieuse sur un service en production.
 
+- Met ta photo (ou une image personnalisé si tu ne veux pas diffuser ta photo) sur Github : [Settings](https://github.com/settings/profile) (Elle servira pour la page communauté de beta.gouv.fr)
+
 - Si tu n'as jamais (ou très peu) utilisé Github, suis le [[tutoriel Github]]
 
 - Demande à ton·ta marrain·e une invitation pour rejoindre l'organisation [betagouv](https://github.com/orgs/betagouv/teams) et au minimum sur la team [beta.gouv.fr](https://github.com/orgs/betagouv/teams/beta-gouv-fr)
