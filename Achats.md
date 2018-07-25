@@ -39,6 +39,14 @@ Envoyer les éléments suivants au secrétariat :
 >
 > Bonne journée,
 
+### Lorsque c'est trop compliqué : la caisse blanche
+Une facilité de paiement par CB est fournie sur la base de 4% de l'achat des prestations de coaching. Cette CB est à disposition auprès de l'équipe compta@beta.gouv.fr. Les achats réalisés sur la caisse blanche sont validés en séminaire ou sur le Slack puisqu'il s'agit d'une ressource partagée. La facture doit être éditée au nom de :
+Informatique Conviviale Conseil
+58 rue de Romainville 
+932600 Les Lilas
+TVA : FR 64 809695166
+
+et transmise à compta@pezziardi.net
 
 ## Montants supérieurs à 100 K€
 
