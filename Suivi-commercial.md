@@ -2,7 +2,7 @@
 
 ## Qu'est-ce que c'est ?
 
-Le suivi commercial est une réunion où l'on fait le point sur les Startups d'État en prospection, l'état d'avancement de leur intégration dans l'incubateur, et les prochaines étapes pour les y intégrer.
+Le suivi commercial consiste à faire le point sur les Startups d'État en prospection, l'état d'avancement de leur intégration dans l'incubateur, et les prochaines étapes pour les y intégrer.
 
 L'objectif est de : 
 * partager les opportunités ou les contacts entrants qui pourraient donner naissance à une Start-up d’État,
@@ -12,10 +12,11 @@ L'objectif est de :
 
 Les coaches, les bizdevs et tous ceux qui font ou veulent faire la promotion de l'incubateur.
 
-## Horaire
+## Quand ?
+Tout le temps, sur le slack #incubateur-commercial.
 
-Le suivi commercial a lieu toutes les mercredis, à 14 h 30.
+## Ressources
 
-## Lieu
+La [https://docs.google.com/spreadsheets/d/1Vbw9BaZkQJL6O-Svq0IrFdxDmJ8udfaS6l9etjOWoG4/edit#gid=0][base contact de BetaGouv] est une ressource importante, où vous trouverez des contacts importants dans toutes les administrations, et surtout la personne à l'incubateur qui peut vous introduire. C'est aussi cette base qui sert aux invitations de l'incubateur. Elle contient des VIP (cabinet, directions, personnalités), des journalistes, et des sympathisants (informaticiens, sponsors, designers, agents publics ..). Ce n'est pas la base OpenLab de chaque startup qui détient sa propre clientèle, pas forcément intéressée par l'incubateur au sens large.
 
-À [Ségur](https://github.com/sgmap/beta.gouv.fr/wiki/Locaux#segur), dans une de nos salles de réunion (arriver en avance pour demander dans l'open space où ça se passe précisément).
+Vous êtes invités à l'utiliser, mais aussi à y contribuer !
