@@ -39,15 +39,6 @@ Envoyer les éléments suivants au secrétariat :
 >
 > Bonne journée,
 
-### Lorsque c'est trop compliqué : la caisse blanche
-Une facilité de paiement par CB est fournie sur la base de 4% de l'achat des prestations de coaching. Cette CB est à disposition auprès de l'équipe compta@beta.gouv.fr. Les achats réalisés sur la caisse blanche sont validés en séminaire ou sur le Slack puisqu'il s'agit d'une ressource partagée. La facture doit être éditée au nom de :
-Informatique Conviviale Conseil
-58 rue de Romainville 
-932600 Les Lilas
-TVA : FR 64 809695166
-
-et transmise à compta@pezziardi.net
-
 ## Montants supérieurs à 100 K€
 
 Pour les montants supérieurs à 100 K€ (achats de prestation en général), présenter une fiche d'engagement au comité d'engagement de la DINSIC, préalablement au début des travaux.
@@ -67,3 +58,13 @@ De façon générale, mettre l'adresse `compta` en copie de tous les mails conte
 - Envoyer le service fait et le PV de livraison au circuit de signature DINSIC pour activer le processus de paiement
 - Signaler au prestataire le service fait, il pourra ainsi émettre la facture (le PV de service fait est pendant ce temps transmis au prestataire par la DINSIC)
 
+## Lorsque c'est trop compliqué : la caisse blanche
+
+Une facilité de paiement par CB est fournie sur la base de 4% de l'achat des prestations de coaching. Cette CB est à disposition auprès de l'équipe compta@beta.gouv.fr. Les achats réalisés sur la caisse blanche sont validés en séminaire ou sur le Slack puisqu'il s'agit d'une ressource partagée. La facture doit être éditée au nom de :
+
+Informatique Conviviale Conseil
+58 rue de Romainville 
+932600 Les Lilas
+TVA : FR 64 809695166
+
+et transmise à compta@pezziardi.net. Informatique Conviviale Conseil met à disposition ce relevé de dépenses et reverse à la DINSIC l'éventuel trop plein en fin de prestation.
