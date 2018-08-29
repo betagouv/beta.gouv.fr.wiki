@@ -1,4 +1,4 @@
-Cette page regroupe toutes les ressources techniques/infra partagées. Un [Trello](https://trello.com/invite/b/LQONIILQ/44ad5ab3073e83030067cc1b1c8ce968/infra) est ouvert pour le suivi des demandes qui ne peuvent être satisfaites de façon instantanée.
+Cette page regroupe toutes les ressources techniques/infra partagées. Tu peux demander de l'aide sur ces sujets sur Slack dans [🔒`#incubateur-ops`](https://startups-detat.slack.com/messages/incubateur-ops/) et, s'il y a un délai important, ouvrir également un ticket dans [Trello](https://trello.com/invite/b/LQONIILQ/44ad5ab3073e83030067cc1b1c8ce968/infra) pour le suivi dans la durée.
 
 # Gitlab
 
