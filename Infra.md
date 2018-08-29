@@ -16,6 +16,16 @@ Mailjet est une solution d'e-mailing hébergée en France et adaptée aux usages
 
 Pour accéder au compte Mailjet le modèle est celui de la délégation, on va t'inviter (typiquement avec les droits admin et typiquement avec ton adresse @beta.gouv.fr). Demande sur le canal `#incubateur-secretaria`.
 
+## Validation de l’expéditeur
+
+L’expéditeur doit être validé. Toutes les adresses `@beta.gouv.fr` sont validées. Si vous utilisez votre propre sous-domaine `startup.beta.gouv.fr`, vous pouvez valider une adresse individuellement sur https://app.mailjet.com/account/sender. L’ajout de tout le sous-domaine nécessitera l’ajout d’un champs dans la configuration DNS.
+
+## DKIM et SPF
+
+Si vous voulez utiliser votre propre sous-domaine, suivez les instruction de Mailjet afin de demander l’ajout des bonnes information dans la configuration DNS.
+
+Cela permet de s’assurer que le mail arrive à destination et ne soit pas considéré comme du SPAM.
+
 # Piwik
 
 Une instance Piwik est disponible [ici](http://stats.data.gouv.fr/). Vous pouvez demander sur [🔒`#incubateur-ops`](https://startups-detat.slack.com/messages/incubateur-ops/) un compte pour votre Startup.
