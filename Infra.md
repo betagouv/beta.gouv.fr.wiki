@@ -31,3 +31,11 @@ Cela permet de s’assurer que le mail arrive à destination et ne soit pas cons
 Une instance Piwik est disponible [ici](http://stats.data.gouv.fr/). Vous pouvez demander sur [🔒`#incubateur-ops`](https://startups-detat.slack.com/messages/incubateur-ops/) un compte pour votre Startup.
 
 # Sendgrid
+
+# Heroku
+
+Certains produits sont hébergés sur Heroku, d'autres l'utilisent uniquement comme hébergement secondaire pour des review apps.
+
+# Docker Hub
+
+On a [un compte](https://hub.docker.com/u/betagouv) pour stocker des images.
