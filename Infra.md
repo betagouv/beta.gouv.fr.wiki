@@ -33,6 +33,7 @@ Pour la gestion des sous-domaines (ajouts d'enregistrement , passer par le proto
 Ont les accès:
 - @hussardnum
 - @hela
+- @julien
 
 ## Mailjet
 
@@ -79,7 +80,7 @@ Ont les accès:
 Ont les accès:
 - @hela
 - @sylvain
--
+- @julien
 
 # Docker Hub
 
