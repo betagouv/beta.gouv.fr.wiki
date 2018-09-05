@@ -1,14 +1,40 @@
-Cette page regroupe toutes les ressources techniques/infra partagées. Tu peux demander de l'aide sur ces sujets sur Slack dans [🔒`#incubateur-ops`](https://startups-detat.slack.com/messages/incubateur-ops/) et, s'il y a un délai important, ouvrir également un ticket dans [Trello](https://trello.com/invite/b/LQONIILQ/44ad5ab3073e83030067cc1b1c8ce968/infra) pour le suivi dans la durée.
+Chaque équipe startup gère son infrastructure de façon souveraine. Elle peut s'appuyer sur une UO dédiée, comme on en trouve par exemple dans le marché Startups de la DINSIC, pour la prise en charge financière, ou passer par des mécanismes de type "caisse blanche".
 
-# Gitlab
+Par exception à cette règle générale, sur un petit nombre de sujets nous gérons des ressources partagées:
+- mails @beta.gouv.fr
+- les sous-domaines <mastartup>.beta.gouv.fr
+- les mails transactionnels (Mailjet)
+- certains hébergement PaaS
+- notre Slack
 
-Aller [Gitlab](https://gitlab.incubateur.net)
+## Comment demander de l'aide ?
 
-Demander le mot de passe _Basic Auth_ dans [🔒`#incubateur-ops`](https://startups-detat.slack.com/messages/incubateur-ops/).
+Tu peux demander de l'aide sur ces sujets sur Slack dans [🔒`#incubateur-ops`](https://startups-detat.slack.com/messages/incubateur-ops/) et, s'il y a un délai important, ouvrir également un ticket dans [Trello](https://trello.com/invite/b/LQONIILQ/44ad5ab3073e83030067cc1b1c8ce968/infra) pour le suivi dans la durée.
 
-Se créer un compte sur le gitlab puis créer ou rejoindre les projets.
+Si tu n'as pas de réponse sous 24h, consulte ci-dessous la liste des gens qui ont accès et les droits suffisants, et fais une relance nominative.
 
-# Mailjet
+## Comment apporter de l'aide ?
+
+Inscris-toi d'abord ci-dessous pour signaler que tu as l'accès aux ressources en question.
+
+- Si tu es dispo quand une demande arrive, réponds en thread sur Slack en disant "Je prends"
+- *Seulement* après, fais ce qu'il faut pour répondre à la demande
+- *Seulement* après, tu peux mettre une réaction ✅ sur le message d'origine, et répondre "fait"
+- Si on te demande à toi directement et que tu ne souhaite pas prendre, réponds "Je passe"
+
+# Les services partagés
+
+## OVH (domaine beta.gouv.fr et adresses mail, mailing lists etc.)
+
+Pour les [mails](https://github.com/betagouv/beta.gouv.fr/wiki/Mail) et les [listes](https://github.com/betagouv/beta.gouv.fr/wiki/Listes-de-diffusion) c'est automatisé, voir la page à ce sujet.
+
+Pour la gestion des sous-domaines (ajouts d'enregistrement , passer par le protocole ci-dessus.
+
+Ont les accès:
+- @hussardnum
+- @hela
+
+## Mailjet
 
 Un compte Mailjet partagé est ouvert à ton équipe si elle souhaite en profiter. Le niveau actuel est "Crystal Premium" qui permet d'envoyer 60,000 mails par mois (on en est encore loin).
 
@@ -16,26 +42,55 @@ Mailjet est une solution d'e-mailing hébergée en France et adaptée aux usages
 
 Pour accéder au compte Mailjet le modèle est celui de la délégation, on va t'inviter (typiquement avec les droits admin et typiquement avec ton adresse @beta.gouv.fr). Demande sur le canal `#incubateur-secretaria`.
 
-## Validation de l’expéditeur
+Ont les accès:
+- @hussardnum
+- @hela
+
+### Validation de l’expéditeur
 
 L’expéditeur doit être validé. Toutes les adresses `@beta.gouv.fr` sont validées. Si vous utilisez votre propre sous-domaine `startup.beta.gouv.fr`, vous pouvez valider une adresse individuellement sur https://app.mailjet.com/account/sender. L’ajout de tout le sous-domaine nécessitera l’ajout d’un champs dans la configuration DNS.
 
-## DKIM et SPF
+### DKIM et SPF
 
 Si vous voulez utiliser votre propre sous-domaine, suivez les instruction de Mailjet afin de demander l’ajout des bonnes information dans la configuration DNS.
 
 Cela permet de s’assurer que le mail arrive à destination et ne soit pas considéré comme du SPAM.
 
-# Piwik
+## Piwik
 
 Une instance Piwik est disponible [ici](http://stats.data.gouv.fr/). Vous pouvez demander sur [🔒`#incubateur-ops`](https://startups-detat.slack.com/messages/incubateur-ops/) un compte pour votre Startup.
 
-# Sendgrid
+Ont les accès:
+- @hussardnum
+- 
 
-# Heroku
+## Sendgrid
+
+## Heroku
 
 Certains produits sont hébergés sur Heroku, d'autres l'utilisent uniquement comme hébergement secondaire pour des review apps.
+
+Ont les accès:
+- @hussardnum
+- 
+
+# Slack
+
+Ont les accès:
+- @hela
+- @sylvain
+-
 
 # Docker Hub
 
 On a [un compte](https://hub.docker.com/u/betagouv) pour stocker des images.
+
+# Autres ressources partagées
+
+## Gitlab **(déprécié)**
+
+Aller [Gitlab](https://gitlab.incubateur.net)
+
+Demander le mot de passe _Basic Auth_ dans [🔒`#incubateur-ops`](https://startups-detat.slack.com/messages/incubateur-ops/).
+
+Se créer un compte sur le gitlab puis créer ou rejoindre les projets.
