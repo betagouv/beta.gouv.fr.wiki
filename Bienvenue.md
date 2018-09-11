@@ -48,11 +48,9 @@ En tant que marrain, tu t'engages à :
 
 - Met ta photo (ou une image personnalisé si tu ne veux pas diffuser ta photo) sur Github : [Settings](https://github.com/settings/profile) (Elle servira pour la page communauté de beta.gouv.fr)
 
-- Si tu n'as jamais (ou très peu) utilisé Github, suis le [[tutoriel Github]]
-
 - Demande à ton·ta marrain·e une invitation pour rejoindre l'organisation [betagouv](https://github.com/orgs/betagouv/teams) et au minimum sur la team [beta.gouv.fr](https://github.com/orgs/betagouv/teams/beta-gouv-fr)
 
-- [Ajoute-toi](https://github.com/betagouv/beta.gouv.fr/blob/master/CONTRIBUTING.md#ajouter-un-membre-%C3%A0-la-communaut%C3%A9-betagouv) sur la page Communauté :camera:
+- [Ajoute-toi](https://github.com/betagouv/beta.gouv.fr/blob/master/CONTRIBUTING.md#ajouter-un-membre-%C3%A0-la-communaut%C3%A9-betagouv) sur la page Communauté :camera: (Si tu n'as jamais ou très peu utilisé Github, tu peux t'aider du [[tutoriel Github]])
 
 - N.B. tu seras automatiquement inscrit sur la mailing list `incubateur@beta.gouv.fr` dans les 24 h. Tu pourras aussi recevoir des rappels pour certains événements importants (renouvellement de contrat), et autres prestations de notre [secrétariat automatisé](https://github.com/betagouv/betaGouvBot).
 
