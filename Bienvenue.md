@@ -56,7 +56,7 @@ En tant que marrain, tu t'engages à :
 
 ### Compte email
 
-- Ton·ta marrain·e t’accompagnera pour [te créer une adresse mail @beta.gouv.fr](https://github.com/betagouv/beta.gouv.fr/wiki/Slack#compte), il faudra lui communiquer une adresse email pour pouvoir recevoir tes identifiants.
+- Ton·ta marrain·e t’accompagnera pour [te créer une adresse mail @beta.gouv.fr](https://github.com/betagouv/beta.gouv.fr/wiki/Slack#compte), il faudra être avec lui pour choisir ton mot de passe ou lui communiquer une adresse email pour pouvoir recevoir tes identifiants (si vous utiliser l'app de secrétariat accessible à partir du chan Slack `#incubateur-secretaria`).
 
 ### Slack
 
