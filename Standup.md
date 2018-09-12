@@ -23,7 +23,7 @@ L’équipe prépare son intervention en affichant son actualité sur le mur des
 - Collez vos **post-its** avant midi :
   - Annonces produit   → A4 du produit
   - Annonce transverse → A4 de l’incubateur
-- Vous n’êtes pas là ? Faites passer votre message sur Slack
+- Vous n’êtes pas là ? Faites passer votre message sur Slack (avant 11h50 !)
 - **Présentez le mur** aux nouveaux·elles
 - Dites **bonjour** aux nouveaux·elles
 - Invitez les nouveaux·elles à se présenter
