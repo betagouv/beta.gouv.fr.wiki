@@ -52,7 +52,7 @@ En tant que marrain, tu t'engages à :
 
 - Ajoute-toi sur la page Communauté :camera: : [plus d'infos ici pour contribuer au site](https://github.com/betagouv/beta.gouv.fr/blob/master/CONTRIBUTING.md#ajouter-un-membre-%C3%A0-la-communaut%C3%A9-betagouv) (Si tu n'as jamais ou très peu utilisé Github, tu peux t'aider du [[tutoriel Github]])
 
-- N.B. tu seras automatiquement inscrit sur la mailing list `incubateur@beta.gouv.fr` dans les 24 h. Tu pourras aussi recevoir des rappels pour certains événements importants (renouvellement de contrat), et autres prestations de notre [secrétariat automatisé](https://github.com/betagouv/betaGouvBot).
+- N.B. tu seras automatiquement inscrit sur la mailing list `incubateur@beta.gouv.fr` dans les 24 h. Tu pourras aussi recevoir des rappels pour certains événements importants (renouvellement de ta participation), et autres prestations de notre [secrétariat automatisé](https://github.com/betagouv/betaGouvBot).
 
 ### Compte email
 
