@@ -79,7 +79,7 @@ En tant que marrain, tu t'engages à :
 ### Badge
 
 - Imprimer le [formulaire de demande de badge](https://raw.github.com/wiki/betagouv/beta.gouv.fr/files/formulaire.pdf)
-- Le remplir
+- Le remplir (Indiquer Hela en demandeur)
 - Le faire valider par Hela
 - Aller le donner à Sacha dans le bureau après celui d'Henri
 
