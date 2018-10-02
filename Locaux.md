@@ -40,7 +40,9 @@ Il convient de fournir à l’opérateur du CAS les indications suivantes :
 S'il y a des besoins en termes de restauration, toutes les demandes doivent être centralisées et obligatoirement validées par le pôle des affaires générales de la DINSIC : affairesgenerales.dinsic@modernisation.gouv.fr - interlocutrice Jany COSTA cheffe de pôle. 
 
 Si cette demande de prise en charge est imputée sur les crédits de fonctionnement , celle-ci devra faire l’objet d’une validation par la Direction.
+
 Si cette demande de prise en charge est imputée sur les crédits métiers, il convient de passer les devis avec le Pôle budget-marchés, votre interlocutrice est Géraldine TAURAND, cheffe du pôle, qui vous informera de votre disponible budgétaire.
+
 S'il n'existe pas de crédits métiers ou de fonctionnement, se rapprocher du pôle des affaires générales afin de trouver une solution. 
 
 La veille il faut fournir à l'accueil (accueil-segur@segur.gouv.fr) :
