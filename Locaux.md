@@ -53,6 +53,8 @@ La veille il faut fournir à l'accueil (accueil-segur@segur.gouv.fr) :
 - Le numéro de téléphone que l'accueil doit joindre en cas de problème ;
 - L'administration organisatrice.
 
+Remarque : il est impossible pour des raisons de sécurité d'obtenir le Wifi dans les salles de réunions.
+
 ### Accès local velo avec son badge
 
 Aller voir M. Delplace au 1.507 pour qu'il active les accès pour votre badge (il doit pouvoir faire ça au téléphone mais pas sûr).
