@@ -1,5 +1,13 @@
 Toute personne membre de l'Incubateur depuis plus de six mois peut marrainer un ou plusieurs nouveaux arrivants.
 
+## Je suis recruteur
+
+Si tu recrutes quelqu'un, tu dois lui trouver un marrain. Pour cela demande sur [🔒`#incubateur-nouveaux`](https://startups-detat.slack.com/messages/incubateur-nouveaux/).
+
+Il doit s'agir d'une personne qui a plus de 6 mois d'ancienneté, qui a de la bande passante pour répondre aux questions du nouvel arrivant, qui n'est pas dans la même équipe. Si plusieurs personnes sont dispo, privilégie celle qui marraine le moins.
+
+## Je suis marrain
+
 En tant que marrain, tu t'engages à :
 
 * Présenter au nouvel arrivant les autres équipes et leurs produits.
