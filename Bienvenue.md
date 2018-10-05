@@ -8,7 +8,7 @@ N'hésite pas à poser tes questions sur la mailing-liste [onboarding](mailto:on
 
 ## Je rejoins la communauté beta.gouv.fr 👋
 
-L'équipe que tu rejoins est chargée de te trouver un marrain.
+L'équipe que tu rejoins est chargée de te trouver un·e marrain·e.
 
 Ton marrain et toi ferez le tour de l'Incubateur, son portefeuille, ses membres, son histoire et son mode de fonctionnement.
 
@@ -16,29 +16,11 @@ Le marrain est un membre de l'Incubateur depuis plus de 6 mois qui travaille sur
 
 N'hésite pas à lui poser toutes les questions qui te viennent en tête, c'est son rôle 😁
 
-## Je suis recruteur
+## Je suis recruteur ou marrain·e
 
-Si tu recrutes quelqu'un, tu dois lui trouver un marrain. Pour cela demande sur [🔒`#incubateur-nouveaux`](https://startups-detat.slack.com/messages/incubateur-nouveaux/).
+Consulte la page dédié aux marrainages [Ici](Marrainage)
 
-Il doit s'agir d'une personne qui a plus de 6 mois d'ancienneté, qui a de la bande passante pour répondre aux questions du nouvel arrivant, qui n'est pas dans la même équipe. Si plusieurs personnes sont dispo, privilégie celle qui marraine le moins.
-
-## Je suis marrain
-
-En tant que marrain, tu t'engages à :
-
-* Présenter au nouvel arrivant les autres équipes et leurs produits.
-
-> N'hésite pas à utiliser le mur des Startups d’État et/ou à faire le tour des équipes sur place pour mettre un visage sur les équipes.
-
-* Présenter l'Incubateur, son histoire et son mode de fonctionnement.
-
-> En attendant la sortie d'un ouvrage collectif officiel 📖, raconte ton histoire et assure-toi que le nouvel arrivant participe au prochain [[séminaire]] !
-
-* Rester dispo pour répondre à toutes les questions du jeune Padawan.
-
-* Faire un follow-up un mois après son arrivée.
-
-### GitHub
+# GitHub
 
 - Se créer un compte GitHub
 
@@ -54,11 +36,11 @@ En tant que marrain, tu t'engages à :
 
   - N.B. tu seras automatiquement ajouté à l'organisation Github. Si ce n'est pas le cas, demande à ton·ta marrain·e une invitation pour rejoindre l'organisation [betagouv](https://github.com/orgs/betagouv/teams) et sur la team [beta.gouv.fr](https://github.com/orgs/betagouv/teams/beta-gouv-fr)
 
-### Compte email
+# Compte email
 
 - Ton·ta marrain·e t’accompagnera pour [te créer une adresse mail @beta.gouv.fr](https://github.com/betagouv/beta.gouv.fr/wiki/Slack#compte), il faudra être avec lui pour choisir ton mot de passe ou lui communiquer une adresse email pour pouvoir recevoir tes identifiants (si ton·ta marrain·e utiliser l'application de secrétariat accessible à partir du chan Slack `#incubateur-secretaria`).
 
-### Slack
+# Slack
 
 - Se [créer un compte](https://startups-detat.slack.com/signup) sur notre Slack.
 
@@ -72,22 +54,22 @@ En tant que marrain, tu t'engages à :
 
 > Il existe une commande [/email](https://github.com/betagouv/beta.gouv.fr/wiki/Slack#emails) qui te permet de lister et de t'inscrire toi-même aux listes qui t'intéressent. N'hésite pas !
 
-### Google Calendar
+# Google Calendar
 
 - Obtenir les droits d'édition de [l'agenda public de l'incubateur](https://calendar.google.com/calendar/embed?src=0ieonqap1r5jeal5ugeuhoovlg%40group.calendar.google.com&ctz=Europe/Paris) : fais ta demande sur [🔒`#incubateur-secretaria`](https://startups-detat.slack.com/messages/secretaria).
 
-### Badge
+# Badge
 
 - Imprimer le [formulaire de demande de badge](https://raw.github.com/wiki/betagouv/beta.gouv.fr/files/formulaire.pdf)
 - Le remplir (Indiquer Hela en demandeur)
 - Le faire valider par Hela
 - Aller le donner à Sacha dans le bureau après celui d'Henri
 
-### Charte
+# Charte
 
 - Lire la [charte](https://github.com/betagouv/beta.gouv.fr/wiki/Charte) de l'Incubateur.
 
-## Je dis bonjour
+# Je dis bonjour
 
 - Présente-toi sur Slack dans [🔒`#general`](https://startups-detat.slack.com/messages/general) ! :wave:
 
@@ -98,9 +80,9 @@ En tant que marrain, tu t'engages à :
 > **ProTip** Tu vas souvent rencontrer des acronymes administratifs étranges. Pour t'aider, la commande `/trad` est disponible sur Slack ! N'hésite pas à enrichir ce glossaire partagé au fur et à mesure de tes découvertes  :wink:
 
 
-## Wouhou, je commence à bosser !
+# Wouhou, je commence à bosser !
 
-### Nouvelle Startup
+## Nouvelle Startup
 
 - [Ecrire la fiche produit pour référencer la Startup](https://github.com/betagouv/beta.gouv.fr/blob/master/CONTRIBUTING.md#ajouter-une-startup) sur `beta.gouv.fr`.
 
@@ -108,7 +90,7 @@ En tant que marrain, tu t'engages à :
 
 - Communiquer sur cette nouvelle Startup dans un article de blog qui reprend les éléments de la fiche produit + Tweet et post LinkedIn… dans les premières semaines de la Startup.
 
-### Startup existante
+## Startup existante
 
 - S'imprégner de la description qui en est faite sur [`beta.gouv.fr`](https://beta.gouv.fr/startups)
 - Rejoindre le ou les canaux de ta Startup dans Slack, identifiables par leur format : `startup-<nom de ta startup>[-<suffixe-optionnel>]`.
