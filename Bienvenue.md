@@ -10,9 +10,9 @@ N'hésite pas à poser tes questions sur la mailing-liste [onboarding](mailto:on
 
 L'équipe que tu rejoins est chargée de te trouver un·e marrain·e.
 
-Ton marrain et toi ferez le tour de l'Incubateur, son portefeuille, ses membres, son histoire et son mode de fonctionnement.
+T·on·a marrain·e et toi ferez le tour de l'Incubateur, son portefeuille, ses membres, son histoire et son mode de fonctionnement.
 
-Le marrain est un membre de l'Incubateur depuis plus de 6 mois qui travaille sur une autre Startup d’État que la tienne.
+L·e·a marrain·e est un membre de l'Incubateur depuis plus de 6 mois qui travaille sur une autre Startup d’État que la tienne.
 
 N'hésite pas à lui poser toutes les questions qui te viennent en tête, c'est son rôle 😁
 
@@ -44,7 +44,7 @@ Consulte la page dédié aux marrainages [Ici](Marrainage)
 
 - Se [créer un compte](https://startups-detat.slack.com/signup) sur notre Slack.
 
-> Avec une adresse `@beta.gouv.fr`, ça devrait rouler tout seul. Sinon, demande à ton marrain, par exemple.
+> Avec une adresse `@beta.gouv.fr`, ça devrait rouler tout seul. Sinon, demande à t·on.a marrain·e, par exemple.
 
 - Prendre connaissance des [conventions de nommage](https://github.com/betagouv/beta.gouv.fr/wiki/Slack#conventions-de-nommage-des-canaux) des canaux de discussion.
 
@@ -75,7 +75,7 @@ Consulte la page dédié aux marrainages [Ici](Marrainage)
 
 - Propose une date pour un pot d'arrivée dans [🔒`#general`](https://startups-detat.slack.com/messages/general) ou à `incubateur@beta.gouv.fr` ! :beer:
 
-- Et si tu as la moindre question, utilise [🔒`#incubateur-nouveaux`](https://startups-detat.slack.com/messages/incubateur-nouveaux), demande à ton [[marrain·ne|Marrainage]] :wink: ou par mail `contact@beta.gouv.fr`
+- Et si tu as la moindre question, utilise [🔒`#incubateur-nouveaux`](https://startups-detat.slack.com/messages/incubateur-nouveaux), demande à t·on·a [[marrain·ne|Marrainage]] :wink: ou par mail `contact@beta.gouv.fr`
 
 > **ProTip** Tu vas souvent rencontrer des acronymes administratifs étranges. Pour t'aider, la commande `/trad` est disponible sur Slack ! N'hésite pas à enrichir ce glossaire partagé au fur et à mesure de tes découvertes  :wink:
 
