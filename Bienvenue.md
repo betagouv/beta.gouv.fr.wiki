@@ -95,6 +95,13 @@ Consulte la page dédié aux marrainages [Ici](Marrainage)
 - S'imprégner de la description qui en est faite sur [`beta.gouv.fr`](https://beta.gouv.fr/startups)
 - Rejoindre le ou les canaux de ta Startup dans Slack, identifiables par leur format : `startup-<nom de ta startup>[-<suffixe-optionnel>]`.
 
+# Pour aller plus loin
+
+- Tu as un contrat directement avec la DINSIC (ou pour les plus anciens le SGMAP) ? Voici quelques conseils pour les [[contractuels SGMAP]].
+- Tu es indépendant ? Va voir [[la page qui t'est dédiée | Indépendants]].
+- Tu es développeur·se ? Quelques infos sur les [[contraintes de développement | Développement-logiciel]].
+- Tu es stagiaire ? [Cette page](https://github.com/sgmap/beta.gouv.fr/wiki/Stagiaires) est pour toi.
+
 ---
 
 Pour toute autre question d'ordre administratif, merci de te référer à la page [[Administration]] ou au canal [🔒`#incubateur-secretaria`](https://startups-detat.slack.com/messages/incubateur-secretaria).
