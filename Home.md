@@ -7,15 +7,9 @@ Il s'agit d'un recueil de consensus, en perpétuelle évolution au gré des appr
 
 [[illustrations/mur.jpg]]
 
-Atterrissage
------------
+# Tu viens de nous rejoindre ? 
 
-- Tu viens de nous rejoindre ? On commence [[ici | Bienvenue]] !
-- Lis donc notre [[charte]]. Ça parle de ce qu'on a le droit de faire plutôt que ce qu'on n'a pas le droit de faire  :)
-- Tu as un contrat directement avec la DINSIC (ou pour les plus anciens le SGMAP) ? Voici quelques conseils pour les [[contractuels SGMAP]].
-- Tu es indépendant ? Va voir [[la page qui t'est dédiée | Indépendants]].
-- Tu es développeur·se ? Quelques infos sur les [[contraintes de développement | Développement-logiciel]].
-- Tu es stagiaire ? [Cette page](https://github.com/sgmap/beta.gouv.fr/wiki/Stagiaires) est pour toi.
+On commence [[ici : page de bienvenue| Bienvenue]] !
 
 
 Offre de services
