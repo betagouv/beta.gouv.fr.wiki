@@ -18,7 +18,7 @@ N'hésite pas à lui poser toutes les questions qui te viennent en tête, c'est 
 
 ## Je suis recruteur ou marrain·e
 
-Consulte la page dédié aux marrainages [Ici](Marrainage)
+Consulte la page dédié aux marrainages [ici](Marrainage).
 
 # GitHub
 
@@ -28,13 +28,13 @@ Consulte la page dédié aux marrainages [Ici](Marrainage)
 
 > Notre organisation gagne en visibilité, plusieurs de nos dépôts sont déployés automatiquement… Bref, notre aspect DevOps combiné au fait de travailler au sein de l'État nécessite un durcissement des accès pour éviter une publication malicieuse sur un service en production.
 
-- Met ta photo (ou une image personnalisé si tu ne veux pas diffuser ta photo) sur Github : [Settings](https://github.com/settings/profile) (Elle servira pour la page communauté de beta.gouv.fr)
+- Met ta photo (ou une image personnalisé si tu ne veux pas diffuser ta photo) sur Github : [Settings](https://github.com/settings/profile) (Elle servira pour la page communauté de beta.gouv.fr).
 
-- Ajoute-toi sur la page Communauté :camera: : [plus d'infos ici pour contribuer au site](https://github.com/betagouv/beta.gouv.fr/blob/master/CONTRIBUTING.md#ajouter-un-membre-%C3%A0-la-communaut%C3%A9-betagouv) (Si tu n'as jamais ou très peu utilisé Github, tu peux t'aider du [[tutoriel Github]])
+- Ajoute-toi sur la page Communauté :camera: : [plus d'infos ici pour contribuer au site](https://github.com/betagouv/beta.gouv.fr/blob/master/CONTRIBUTING.md#ajouter-un-membre-%C3%A0-la-communaut%C3%A9-betagouv) (Si tu n'as jamais ou très peu utilisé Github, tu peux t'aider du [[tutoriel Github]]).
 
   - N.B. tu seras automatiquement inscrit sur la mailing list `incubateur@beta.gouv.fr` dans les 24 h. Tu pourras aussi recevoir des rappels pour certains événements importants (renouvellement de ta participation), et autres prestations de notre [secrétariat automatisé](https://github.com/betagouv/betaGouvBot).
 
-  - N.B. tu seras automatiquement ajouté à l'organisation Github. Si ce n'est pas le cas, demande à ton·ta marrain·e une invitation pour rejoindre l'organisation [betagouv](https://github.com/orgs/betagouv/teams) et sur la team [beta.gouv.fr](https://github.com/orgs/betagouv/teams/beta-gouv-fr)
+  - N.B. tu seras automatiquement ajouté à l'organisation Github. Si ce n'est pas le cas, demande à ton·ta marrain·e une invitation pour rejoindre l'organisation [betagouv](https://github.com/orgs/betagouv/teams) et sur la team [beta.gouv.fr](https://github.com/orgs/betagouv/teams/beta-gouv-fr).
 
 # Compte email
 
