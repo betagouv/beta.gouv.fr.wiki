@@ -64,7 +64,7 @@ Une facilité de paiement par CB est fournie sur la base de 4% de l'achat des pr
 
 Informatique Conviviale Conseil
 58 rue de Romainville 
-932600 Les Lilas
+93260 Les Lilas
 TVA : FR 64 809695166
 
 et transmise à compta@pezziardi.net. Informatique Conviviale Conseil met à disposition ce relevé de dépenses et reverse à la DINSIC l'éventuel trop plein en fin de prestation.
