@@ -39,11 +39,13 @@ Il convient de fournir à l’opérateur du CAS les indications suivantes :
 
 S'il y a des besoins en termes de restauration, toutes les demandes doivent être centralisées et obligatoirement validées par le pôle des affaires générales de la DINSIC : affairesgenerales.dinsic@modernisation.gouv.fr - interlocutrice Jany COSTA cheffe de pôle. 
 
+Voici un [tableur](https://drive.google.com/file/d/1IMrLhfl5Og3fnA4hius5MvWwzbuttCk2/view?usp=sharing) reprenant les principaux éléments qu'il est possible de demander ainsi qu'une estimation des coûts. 
+
 Si cette demande de prise en charge est imputée sur les crédits de fonctionnement , celle-ci devra faire l’objet d’une validation par la Direction.
 
 Si cette demande de prise en charge est imputée sur les crédits métiers, il convient de passer les devis avec le Pôle budget-marchés, votre interlocutrice est Géraldine TAURAND, cheffe du pôle, qui vous informera de votre disponible budgétaire.
 
-S'il n'existe pas de crédits métiers ou de fonctionnement, se rapprocher du pôle des affaires générales afin de trouver une solution. 
+S'il n'existe pas de crédits métiers ou de fonctionnement, se rapprocher du pôle des affaires générales afin de trouver une solution. La solution la plus simple est de faire un chèque à l'ordre d'Elior. Il est désormais impossible pour un particulier de régler en carte bleue.
 
 La veille il faut fournir à l'accueil (accueil-segur@segur.gouv.fr) :
 - Le nom de la réunion ;
@@ -54,7 +56,7 @@ La veille il faut fournir à l'accueil (accueil-segur@segur.gouv.fr) :
 - L'administration organisatrice.
 
 Remarque : il est impossible pour des raisons de sécurité d'obtenir le Wifi dans les salles de réunions.
-
+Remarque 2 : La Salle Jean Monnet n'a pas de fenêtres et pas de réseau téléphonique. 
 ### Accès local velo avec son badge
 
 Aller voir M. Delplace au 1.507 pour qu'il active les accès pour votre badge (il doit pouvoir faire ça au téléphone mais pas sûr).
