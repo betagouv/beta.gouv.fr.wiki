@@ -61,7 +61,26 @@ Consulte la page dédié aux marrainages [ici](Marrainage).
 # Badge
 
 - Imprimer le [formulaire de demande de badge](https://raw.github.com/wiki/betagouv/beta.gouv.fr/files/formulaire.pdf)
-- Le remplir (Indiquer Hela en demandeur)
+- Le remplir
+  - Demandeur
+     - Hela Ghariani
+     - Service : Incubateur de service numérique
+  - Responsable Hiérachique
+     - Hela Ghariani
+     - Fonction : Directrice
+     - Délégation de signature donnée au résident bénéficiaire : Oui
+  - Service d'affectation
+     - Service : Incubateur de service numérique
+     - Direction : DINSIC
+     - Bureau : 5.515
+  - Site d'affectation
+     - Ségur
+  - Site d'accès aux sites
+     - Ségur
+  - Droits ressources Humaines
+     - Accès au restaurant adminsitratif : Ségur-Fontenoy
+     - Gestion du temps : Agent ne bénéficiant pas du badgeage horaire
+  - Ne pas compléter la deuxième page (sauf la date)
 - Le faire valider par Hela
 - Aller le donner à Sacha dans le bureau après celui d'Henri
 
