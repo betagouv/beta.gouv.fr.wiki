@@ -17,7 +17,7 @@ Le local de l'incubateur est au 5<sup>e</sup> étage, salles 5.511 et 5.515, acc
 ### Accès visiteur Ségur
 
 1. Munissez-vous d'une pièce d'identité.
-2. Rendez-vous au 20 avenue de Ségur, Paris 7, métro Ségur, Cambronne, Ecole Militaire ou St-François-Xavier.
+2. Rendez-vous au 20 avenue de Ségur, Paris 7 (métro Ségur, Cambronne, Ecole Militaire ou St-François-Xavier)
 3. À l'accueil, indiquez que vous avez rendez-vous avec l'Incubateur de services numériques de la DINSIC, en indiquant bien le nom de la personne que vous venez voir.
 4. L'accueil va nous appeler et vous délivrer un badge pendant que votre contact vient vous accueillir.
 
