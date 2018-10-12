@@ -68,7 +68,7 @@ Consulte la page dédié aux marrainages [ici](Marrainage).
   - Responsable Hiérachique
      - Hela Ghariani
      - Fonction : Directrice
-     - Délégation de signature donnée au résident bénéficiaire : Oui
+     - Délégation de signature donnée au résident bénéficiaire : Non
   - Service d'affectation
      - Service : Incubateur de service numérique
      - Direction : DINSIC
