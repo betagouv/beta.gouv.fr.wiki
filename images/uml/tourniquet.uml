@@ -1,0 +1,35 @@
+@startuml
+
+participant "Incubateur DINSIC" as dinsic
+participant "Octo" as octo
+participant "Arolla" as arolla
+participant "la Zone" as lazone
+
+== on réemet l'expression de besoin à l'attributaire suivant, jusqu'à l'obtention d'une réponse positive ==
+
+dinsic -> arolla : première Expression de Besoin EB1
+arolla -> dinsic : non EB1
+dinsic -> lazone : ré-Expression de Besoin EB1
+lazone -> dinsic : non EB1
+dinsic -> octo : ré-Expression de Besoin EB1
+octo -> dinsic : oui EB1
+
+== on fait tourner les premières expression de besoins  ==
+
+dinsic -> octo : première Expression de Besoin EB1
+octo -> dinsic : oui EB1
+dinsic -> arolla : première Expression de Besoin EB2
+dinsic -> lazone : première Expression de Besoin EB3
+dinsic -> octo : première Expression de Besoin EB4
+octo -> dinsic : oui EB4
+lazone -> dinsic : oui EB3
+arolla -> dinsic : oui EB2
+
+== un attributaire peut recevoir successivement deux expressions de besoin  ==
+
+dinsic -> arolla : première Expression de Besoin EB1
+arolla -> dinsic : non EB1
+dinsic -> lazone : ré-Expression de besoin de Besoin EB1
+dinsic -> lazone : première Expression de Besoin EB2
+
+@enduml

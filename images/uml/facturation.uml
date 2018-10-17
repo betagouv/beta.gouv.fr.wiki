@@ -1,0 +1,35 @@
+@startuml
+
+participant "Administration tierce" as tiers
+participant "Administration DINSIC" as dinsic
+participant "Incubateur" as incubateur
+participant "Prestataire" as prestataire
+participant "Indépendant\nsous traitant" as indep
+
+tiers -> dinsic : convention de refacturation
+prestataire -> incubateur : devis
+incubateur -> dinsic : devis signé
+dinsic -> prestataire : bon de commande (n°BC)
+activate indep
+indep -> indep : prestation mois 1
+indep -> prestataire : facture1
+indep -> indep : prestation mois 2
+indep -> prestataire : facture2
+prestataire -> indep : paiement facture 1
+indep -> indep : prestation mois 3
+indep -> prestataire : facture3
+deactivate indep
+prestataire -> indep : paiement facture 2
+prestataire -> indep : paiement facture 3
+prestataire -> incubateur : service fait
+incubateur -> dinsic : PV service fait
+incubateur -> prestataire : PV de service fait
+prestataire -> dinsic : facture A sur Chorus Pro (n°BC)
+...30 jours plus tard...
+dinsic -> prestataire : règlement facture A
+dinsic -> tiers : état liquidatif
+tiers -> dinsic : "OK"
+dinsic -> tiers : titre de perception
+tiers -> dinsic : argent refacturé \o/
+
+@enduml
