@@ -76,7 +76,7 @@ La caisse blanche permet de faire des achats pour l'incubateur.
 3. Pour l'adresse de facturation, utilisez `Informatique conviviale conseil 58 rue de Romainville 93260 LES LILAS`
 4. Si vous voulez faire livrer à Ségur: `DINSIC - Beta.gouv.fr - Bureau 5.515 / 5 avenue de saxe / 75007 - Paris` (vous pouvez adapter le numéro du bureau)
 5. Après la dépense effectué: publiez le montant dépensé sur [🔒`#incubateur-secretaria`](https://startups-detat.slack.com/messages/incubateur-secretaria/)  : `[caisse blanche] Imprimante laser monochrome et toners 264€ TTC`
-6. Envoyez la facture à Pierre `pierre@beta.gouv.fr`, mettre comme sujet `[caisse blanche] Imprimante laser monochrome et toners : 264€ TTC `
+6. Envoyez la facture à Pierre `pierre[_AT_]beta.gouv.fr`, mettre comme sujet `[caisse blanche] Imprimante laser monochrome et toners : 264€ TTC `
 
 Note :
 - Pour les livraisons, ne pas oublier le numéro de bureau. Sinon il suffit de passer au service Colis (au RDC, au lieu de prendre l'ascenseur A: continuer dans le couloir jusqu'au niveau de la porte extérieur, il y a des petits escaliers juste avant, c'est le dernier bureau sur la droite)
