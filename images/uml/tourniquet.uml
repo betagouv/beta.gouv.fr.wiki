@@ -5,7 +5,7 @@ participant "Octo" as octo
 participant "Arolla" as arolla
 participant "la Zone" as lazone
 
-== on réemet l'expression de besoin à l'attributaire suivant, jusqu'à l'obtention d'une réponse positive ==
+== principe 1 : on réemet l'expression de besoin à l'attributaire suivant, jusqu'à l'obtention d'une réponse positive ==
 
 dinsic -> arolla : première Expression de Besoin EB1
 arolla -> dinsic : non EB1
@@ -14,7 +14,7 @@ lazone -> dinsic : non EB1
 dinsic -> octo : ré-Expression de Besoin EB1
 octo -> dinsic : oui EB1
 
-== on fait tourner les premières expression de besoins  ==
+== principe 2 : on fait tourner les premières expression de besoins  ==
 
 dinsic -> octo : première Expression de Besoin EB1
 octo -> dinsic : oui EB1
@@ -25,7 +25,7 @@ octo -> dinsic : oui EB4
 lazone -> dinsic : oui EB3
 arolla -> dinsic : oui EB2
 
-== un attributaire peut recevoir successivement deux expressions de besoin  ==
+== conséquence : un attributaire peut recevoir successivement deux expressions de besoin  ==
 
 dinsic -> arolla : première Expression de Besoin EB1
 arolla -> dinsic : non EB1
