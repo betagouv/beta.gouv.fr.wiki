@@ -1,0 +1,21 @@
+@startuml
+
+start
+if (la startup a-t-elle déjà émis une EB dans le cadre du nouveau marché ?) then (oui)
+  :emission de l'EB au même attributaire que l'EB précédente;
+  detach
+else (non)
+  if (la startup tombe-t-elle dans une zone d'attribution existante ?) then (oui)
+    if (cette zone d'attribution reste-elle suffisament petite/cohérente ?) then (oui)
+      :envoyer l'EB à l'attributaire associé à cette zone;
+      detach
+    else (non)
+      :découper une nouvelle zone d'attribution pour cette startup;
+    endif
+  else (non)
+  endif
+  :déclencher un nouveau tourniquet;
+endif
+stop
+
+@enduml
