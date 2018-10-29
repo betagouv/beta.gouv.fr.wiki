@@ -16,7 +16,7 @@ Pour répondre aux questions "la startup a-t-elle déjà émis une EB dans le ca
 
 ## Déclencher un nouveau tourniquet
 
-1. Rappel : Vérifier qu'il est nécessaire de déclencher un nouveau tourniquer (cf chapitre précédent), c'est à dire que la startup ne tombe pas dans une zone d'attribution existante.
+1. Rappel : Vérifier qu'il est nécessaire de déclencher un nouveau tourniquet (cf chapitre précédent), c'est à dire que la startup ne tombe pas dans une zone d'attribution existante.
 
 1. Dans l'onglet "tourniquet dev" de [la feuille citée plus haut](https://docs.google.com/spreadsheets/d/1pZYJvjUeMPF2oWzDOp6SC-CECcb3zmt5xq-udeEcELg/edit?usp=sharing), ajouter une ligne en bas de la liste des domaines ministériels, et émettre une EB à l'attributaire correspondant a la case en vert sur cette même ligne.
 
