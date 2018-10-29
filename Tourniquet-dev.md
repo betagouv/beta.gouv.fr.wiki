@@ -42,3 +42,4 @@ TODO sur cette page :
 - renommer EB en "demande de devis"
 - unifier "zone d'attribution" et "domaine ministériel" en les renommant "champs de politique publique"
 - sortir l'onglet "Tourniquet dev" du tableau de suivi et l'ouvrir à l'édition
+- Documenter qui peut faire une demande de devis
