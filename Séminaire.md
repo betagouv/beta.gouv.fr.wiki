@@ -6,7 +6,7 @@ L’incubateur, en tant qu’organisation, est un produit vivant construit par s
 
 ## Horaire et lieu
 
-Un mercredi sur deux à 15 h dans la [[salle canapé]] à [[Mirabeau | Locaux#mirabeau]], pour une durée variable selon le nombre de sujets.
+Un mercredi sur deux à 15 h dans le petit openspace à [[Ségur| Locaux#segur]], pour une durée variable selon le nombre de sujets.
 
 > À titre indicatif, la durée est généralement comprise entre 30 et 90 minutes.
 
