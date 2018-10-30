@@ -12,13 +12,13 @@ Les attributaires du marché sont, dans l'ordre :
 Quand un nouveau bon de commande doit être émis, la décision de déclencher ou non un tourniquet est soumise au processus suivant :
 [[images/uml/pre-tourniquet.svg]]
 
-Pour répondre aux questions "la startup a-t-elle déjà émis une EB dans le cadre du nouveau marché ?", consulter l'onglet "Tourniquet Dev" de la feuille [Suivi startups d'État](https://docs.google.com/spreadsheets/d/1pZYJvjUeMPF2oWzDOp6SC-CECcb3zmt5xq-udeEcELg/edit?usp=sharing).
+Pour répondre aux questions "la startup a-t-elle déjà émis une EB dans le cadre du nouveau marché ?", consulter l'onglet "Tourniquet Dev" de la feuille [Tourniquet marchés DINSIC](https://docs.google.com/spreadsheets/d/1SpJ1GOV1wWHd5MgJnpvVZV3NhP2ipSnbHSz0Ddox6Ro/edit?usp=sharing).
 
 ## Déclencher un nouveau tourniquet
 
 1. Rappel : Vérifier qu'il est nécessaire de déclencher un nouveau tourniquet (cf chapitre précédent), c'est à dire que la startup ne tombe pas dans une zone d'attribution existante.
 
-1. Dans l'onglet "tourniquet dev" de [la feuille citée plus haut](https://docs.google.com/spreadsheets/d/1pZYJvjUeMPF2oWzDOp6SC-CECcb3zmt5xq-udeEcELg/edit?usp=sharing), ajouter une ligne en bas de la liste des domaines ministériels, et émettre une EB à l'attributaire correspondant a la case en vert sur cette même ligne.
+1. Dans l'onglet "tourniquet dev" de [la feuille citée plus haut](https://docs.google.com/spreadsheets/d/1SpJ1GOV1wWHd5MgJnpvVZV3NhP2ipSnbHSz0Ddox6Ro/edit?usp=sharing), ajouter une ligne en bas de la liste des domaines ministériels, et émettre une EB à l'attributaire correspondant a la case en vert sur cette même ligne.
 
 1. Si l'attributaire répond négativement, envoyer l'EB à l'attributaire suivant dans l'ordre Octo < Arolla < la zone < Octo.
 
@@ -41,5 +41,4 @@ Les principes du tourniquet :
 TODO sur cette page :
 - renommer EB en "demande de devis"
 - unifier "zone d'attribution" et "domaine ministériel" en les renommant "champs de politique publique"
-- sortir l'onglet "Tourniquet dev" du tableau de suivi et l'ouvrir à l'édition
 - Documenter qui peut faire une demande de devis
