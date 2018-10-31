@@ -24,7 +24,7 @@ Pour répondre aux questions "la startup a-t-elle déjà émis une EB dans le ca
 
 1. Si l'attributaire répond positivement (avec un devis), lui envoyer un bon de commande.
 
-1. Renseigner la date démissions d'EB, et une coleur pour la nature des réponses (positives ou négatives) des attributaires sur la ligne de votre domaine ministériel.
+1. Renseigner la date démissions d'EB, et une couleur pour la nature des réponses (positives ou négatives) des attributaires sur la ligne de votre domaine ministériel.
 
 # La logique derrière tout ça
 
