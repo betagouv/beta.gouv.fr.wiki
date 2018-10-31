@@ -4,7 +4,7 @@ L'objectif est qu'on se rencontre, pas de stress ! Tutoiement bienvenu, dress c
 Dev
 ---
 
-On prévoit environ 2 h, sur le canevas suivant :
+On prévoit environ 1h30, sur le canevas suivant :
 
 - (10 min) Qui nous sommes, quelle est la mission.
 - (20 min) Est-ce que tu penses pouvoir faire ce job ? As-tu des questions ?
