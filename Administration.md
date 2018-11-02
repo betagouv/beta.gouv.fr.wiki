@@ -71,7 +71,7 @@ Caisse blanche
 --------------
 
 La caisse blanche permet de faire des achats pour l'incubateur.
-1. Faire une demande d'utilisation de la caisse blanche dans [🔒`#incubateur-secretaria`](https://startups-detat.slack.com/messages/incubateur-secretaria/) (mettre Pierre `@pepe2z` en cc)
+1. Faire une demande d'utilisation de la caisse blanche dans [🔒`#incubateur-secretaria`] en indiquant l'objet et prix (https://startups-detat.slack.com/messages/incubateur-secretaria/) (mettre Pierre `@pepe2z` en cc)
 2. Une fois ok, demander le numéro de carte à Pierre `@pepe2z`
 3. Pour l'adresse de facturation, utilisez `Informatique conviviale conseil 58 rue de Romainville 93260 LES LILAS`
 4. Si vous voulez faire livrer à Ségur: `DINSIC - Beta.gouv.fr - Bureau 5.515 / 5 avenue de saxe / 75007 - Paris` (vous pouvez adapter le numéro du bureau)
