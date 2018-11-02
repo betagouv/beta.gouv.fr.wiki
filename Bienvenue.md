@@ -116,7 +116,7 @@ Consulte la page dédié aux marrainages [ici](Marrainage).
 
 # Pour aller plus loin
 
-- Tu as un contrat directement avec la DINSIC (ou pour les plus anciens le SGMAP) ? Voici quelques conseils pour les [[contractuels SGMAP]].
+- Tu as un contrat directement avec la DINSIC (ou pour les plus anciens le SGMAP) ? Voici quelques conseils pour les [[contractuels DINSIC]].
 - Tu es indépendant ? Va voir [[la page qui t'est dédiée | Indépendants]].
 - Tu es développeur·se ? Quelques infos sur les [[contraintes de développement | Développement-logiciel]].
 - Tu es stagiaire ? [Cette page](https://github.com/sgmap/beta.gouv.fr/wiki/Stagiaires) est pour toi.
