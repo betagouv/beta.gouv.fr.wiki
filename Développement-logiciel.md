@@ -80,6 +80,6 @@ Concernant l'HTTPS, il faut également:
  - ajouter sa configuration nginx via une Merge Request
  - demander à quelqu'un la validation/merge de la MR en question sur #incubateur-ops
 
-## Tracking applicatif
+## Suivi de l'audience d'un site
 
-Une instance de Piwik (maintenant appelé [Matomo](https://matomo.org/)) est [disponible](http://stats.data.gouv.fr). Demande la création d'un compte pour ton projet sur le canal #incubateur-ops du [Slack](https://github.com/betagouv/beta.gouv.fr/wiki/Slack) de beta.gouv. Tu pourras ensuite intégrer le code de tracking fourni par Piwik dans ton application.
+Une instance de  [Matomo](https://matomo.org/)) (anciennement appelé Piwik) est [disponible](http://stats.data.gouv.fr). Demande la création d'un compte pour ton projet sur le canal #incubateur-ops du [Slack](https://github.com/betagouv/beta.gouv.fr/wiki/Slack) de beta.gouv. Tu pourras ensuite intégrer le code de suivi fourni par Matomo dans le code de ton application.
