@@ -60,7 +60,7 @@ Consulte la page dédié aux marrainages [ici](Marrainage).
 
 # Badge
 
-Tu veux travailler à Ségur ? Tu peux demander ton badge :
+Tu veux travailler les bureaux de Ségur ? Demande ton badge !
 
 - Imprimer le [formulaire de demande de badge](https://raw.github.com/wiki/betagouv/beta.gouv.fr/files/formulaire.pdf)
 - Le remplir
