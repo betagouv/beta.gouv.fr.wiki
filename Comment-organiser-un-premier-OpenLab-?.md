@@ -54,14 +54,18 @@ Puis les affichent dans la salle : Thème associé avec les post-its qui  s’y 
 
 ## 2er atelier  - Solution - Après-midi (2h)
 Présenter le deuxièmes atelier et les thèmes du matin. Les participants choisissent sur quel thème (=groupe) ils veulent travailler.
-Travail par groupe
-Demander au groupe : «Quelles solutions ont peut imaginer en lien avec ce thème ?» Qu’est-ce que nous devons mettre dans l’outil pour que vous l'utilisiez ?
+
+### Travail par groupe
+Demander au groupe :
+* «Quelles solutions ont peut imaginer en lien avec ce thème ?» 
+* Qu’est-ce que nous devons mettre dans l’outil pour que vous l'utilisiez ?
 
 Prévoir un facilitateur par groupe.
 Éventuellement : Proposer de réfléchir à une version idéale et une version minimum.
 Éventuellement : proposer de prototyper en dessinant une solution minimum
 Rappeler que le groupe doit restituer et choisir un rapporteur.
-Restitution de chaque groupe
+
+### Restitution de chaque groupe
 Chaque rapporteur restitue les solutions proposées par le groupe.
 
 ## Clôture
