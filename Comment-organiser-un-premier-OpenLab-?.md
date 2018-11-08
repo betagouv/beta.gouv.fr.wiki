@@ -35,17 +35,14 @@ Un faciltateur.trice explique le déroulé de la journée et le premier atelier.
 Partager les participant.e.s par groupe de 7/8 pers (max. 10). par typologie d’utilisateur.trice plutôt que mélangé.
 
 ### Travail par groupe
-Demander de réfléchir aux questions suivantes : Quels bénéfices vous attendez du produit ? A quoi le produit pourrait vous  servir ? Quelles sont vos craintes ?
+Demander de réfléchir aux questions suivantes :
+* Quels bénéfices vous attendez du produit ? 
+* A quoi le produit pourrait vous  servir ? 
+* Quelles sont vos craintes ?
 
-Fournir un espace avec Post-its et tableau.
-
-Si possible un facilitateur.trice par groupe (ou pour deux groupes)
-
+Fournir un espace avec Post-its et tableau. Si possible un facilitateur.trice par groupe (ou pour deux groupes)
 Rappeler que le groupe doit restituer et choisir un rapporteur.trice.
-
-Demander de noter un bénéfice par post-it
-
-Si trop de bénéfices (Plus 10), demander au groupe d’en sélectionner.
+Demander de noter un bénéfice par post-it. Si trop de bénéfices (Plus 10), demander au groupe d’en sélectionner.
 
 ### Restitution devant tout le monde
 Chaque rapporteur.trice restitue les bénéfices du groupe
@@ -55,18 +52,17 @@ Les facilitateurs.trices réunissent l’ensemble des post-its et les rassemblen
 Puis les affichent dans la salle : Thème associé avec les post-its qui  s’y rapportent.
 
 
-
 ## 2er atelier  - Solution - Après-midi (2h)
 Présenter le deuxièmes atelier et les thèmes du matin. Les participants choisissent sur quel thème (=groupe) ils veulent travailler.
 Travail par groupe
 Demander au groupe : «Quelles solutions ont peut imaginer en lien avec ce thème ?» Qu’est-ce que nous devons mettre dans l’outil pour que vous l'utilisiez ?
+
 Prévoir un facilitateur par groupe.
-Éventuellement - Proposer de réfléchir à une version idéale et une version minimum.
+Éventuellement : Proposer de réfléchir à une version idéale et une version minimum.
 Éventuellement : proposer de prototyper en dessinant une solution minimum
 Rappeler que le groupe doit restituer et choisir un rapporteur.
 Restitution de chaque groupe
 Chaque rapporteur restitue les solutions proposées par le groupe.
-
 
 ## Clôture
 Donner rendez vous aux participants pour un prochain OpenLab quelques semaines plus tard, en leur promettant la présentation d’une première version du produit imaginé en séance.
