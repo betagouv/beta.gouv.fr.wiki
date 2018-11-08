@@ -75,13 +75,15 @@ Remercier les participants. Faire un ROTI (return on time invested) c’est à d
 * 5 : c’est génial j’ai apporté ou appris beaucoup de chose
 * 3 : J’ai pas perdu de temps mais pas gagné de temps non-plus 
 * 2 et 4 les niveaux intermédiaire.
+
 Demander leur de voter avec la main tous en même temps…
 
 
 # Comment préparer l’openLab ?
-Une grande partie du travail consiste à trouver le maximum de participant.e.s pour l’OpenLab.
-Avant l’openLab,  lister les thèmes qui peuvent ressortir pour faciliter le travail au jour J.
+Une grande partie du travail consiste à trouver le maximum de participant.e.s pour l’OpenLab. Avant l’openLab,  lister les thèmes qui peuvent ressortir pour faciliter le travail au jour J.
+
 Il est important de choisir un lieu qui soit grand et facilement modulable (pour être organisé en atelier et pas en mode séminaire). 
+
 Le matin avant l’OpenLab , organiser les chaises en format participatif (par groupe). 
 Ne pas négliger les aspects pratiques : Prévoir tableaux, stylos et suffisamment de post-its.
 Le nombre de facilitateur doit être suffisamment important (un par groupe)
