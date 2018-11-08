@@ -6,7 +6,7 @@ Cet article a été écrit suite à l’organisation du premier OpenLab de la st
 # En un mot
 Dans cette page, on considère qu'un OpenLab c’est un atelier de travail collaboratif rassemblant des utilisateurs.trices d’une Startup d'État et toutes ses parties prenantes pendant une journée.
  
-Par exemple : A l’OpenLab Signalement, ii y avait 50 personnes d’horizons différents : Les associations de consommateurs, les professionnels, les agents publics de la DGCCRF...
+_Par exemple : A l’OpenLab Signalement, ii y avait 50 personnes d’horizons différents : Les associations de consommateurs, les professionnels, les agents publics de la DGCCRF..._
 
 # Pourquoi organiser un premier OpenLab ?
 Les objectifs d’un premier OpenLab sont :
@@ -20,14 +20,13 @@ Les objectifs d’un premier OpenLab sont :
 # Quand faire l’OpenLab ?
 L’OpenLab doit être réalisé une fois que le problème de la Startup d'État a été clairement identifié et validé.
 
-Par exemple : Pour l’OpenLab signalement, nous avions rencontrés beaucoup de parties prenantes avant : associations de consommateurs, inter-pro de la grande distribution, interpro de la restauration, directeur qualité d’une grande enseigne... 
+_Par exemple : Pour l’OpenLab signalement, nous avions rencontrés beaucoup de parties prenantes avant : associations de consommateurs, inter-pro de la grande distribution, interpro de la restauration, directeur qualité d’une grande enseigne..._
 
 # Déroulé de l’OpenLab
 Le premier OpenLab Signalement c’est fait en une journée, mais une demie-journée est probablement suffisante. 
 
 ## Accueil / Introduction
-Un sponsor (le plus important possible) lance la journée de l’openLab. Pour l’openLab Signalement la Directrice Générale de la DGCCRF a fait une intervention. 
-
+Un sponsor (le plus important possible) lance la journée de l’openLab (_pour l’openLab Signalement la Directrice Générale de la DGCCRF a fait une intervention_).
 L’intraprenneur.euse présente le produit.
 Un faciltateur.trice explique le déroulé de la journée et le premier atelier.
 
@@ -53,7 +52,7 @@ Puis les affichent dans la salle : Thème associé avec les post-its qui  s’y 
 
 
 ## 2er atelier  - Solution - Après-midi (2h)
-Présenter le deuxièmes atelier et les thèmes du matin. Les participants choisissent sur quel thème (=groupe) ils veulent travailler.
+Présenter le deuxième atelier et les thèmes du matin. Les participants choisissent sur quel thème (=groupe) ils veulent travailler.
 
 ### Travail par groupe
 Demander au groupe :
@@ -79,8 +78,8 @@ Remercier les participants. Faire un ROTI (return on time invested) c’est à d
 Demander leur de voter avec la main tous en même temps…
 
 
-# Comment préparer l’openLab ?
-Une grande partie du travail consiste à trouver le maximum de participant.e.s pour l’OpenLab. Avant l’openLab,  lister les thèmes qui peuvent ressortir pour faciliter le travail au jour J.
+# Comment préparer l’OpenLab ?
+Une grande partie du travail consiste à trouver le maximum de participant.e.s pour l’OpenLab. Avant l’OpenLab,  lister les thèmes qui peuvent ressortir pour faciliter le travail au jour J.
 
 Il est important de choisir un lieu qui soit grand et facilement modulable (pour être organisé en atelier et pas en mode séminaire). 
 
