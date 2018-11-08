@@ -57,7 +57,7 @@ Présenter le deuxièmes atelier et les thèmes du matin. Les participants chois
 
 ### Travail par groupe
 Demander au groupe :
-* «Quelles solutions ont peut imaginer en lien avec ce thème ?» 
+* Quelles solutions ont peut imaginer en lien avec ce thème ?
 * Qu’est-ce que nous devons mettre dans l’outil pour que vous l'utilisiez ?
 
 Prévoir un facilitateur par groupe.
@@ -71,11 +71,11 @@ Chaque rapporteur restitue les solutions proposées par le groupe.
 ## Clôture
 Donner rendez vous aux participants pour un prochain OpenLab quelques semaines plus tard, en leur promettant la présentation d’une première version du produit imaginé en séance.
 Remercier les participants. Faire un ROTI (return on time invested) c’est à dire demander au participant d’évaluer la journée passée de 1 à 5 : 
-1 : Plus jamais ça
-5 : c’est génial j’ai apporté ou appris beaucoup de chose
-3 : J’ai pas perdu de temps mais pas gagné de temps non-plus 
-2 et 4 les niveaux intermédiaire.
-Demander leur de voter avec la main tous en même temps… Compter
+* 1 : Plus jamais ça
+* 5 : c’est génial j’ai apporté ou appris beaucoup de chose
+* 3 : J’ai pas perdu de temps mais pas gagné de temps non-plus 
+* 2 et 4 les niveaux intermédiaire.
+Demander leur de voter avec la main tous en même temps…
 
 
 # Comment préparer l’openLab ?
