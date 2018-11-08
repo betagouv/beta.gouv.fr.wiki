@@ -36,10 +36,15 @@ Partager les participant.e.s par groupe de 7/8 pers (max. 10). par typologie d�
 
 ### Travail par groupe
 Demander de réfléchir aux questions suivantes : Quels bénéfices vous attendez du produit ? A quoi le produit pourrait vous  servir ? Quelles sont vos craintes ?
+
 Fournir un espace avec Post-its et tableau.
+
 Si possible un facilitateur.trice par groupe (ou pour deux groupes)
+
 Rappeler que le groupe doit restituer et choisir un rapporteur.trice.
+
 Demander de noter un bénéfice par post-it
+
 Si trop de bénéfices (Plus 10), demander au groupe d’en sélectionner.
 
 ### Restitution devant tout le monde
