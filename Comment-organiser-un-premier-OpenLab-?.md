@@ -6,7 +6,7 @@ Cet article a été écrit suite à l’organisation du premier OpenLab de la st
 # En un mot
 Dans cette page, on considère qu'un OpenLab c’est un atelier de travail collaboratif rassemblant des utilisateurs.trices d’une Startup d'État et toutes ses parties prenantes pendant une journée.
  
-Par exemple : A l’OpenLab Signalement, ii y avait 50 personnes d’horizons différents : Les associations de consommateurs, les professionnels, les agents publics de la DGCCRF...besoi
+Par exemple : A l’OpenLab Signalement, ii y avait 50 personnes d’horizons différents : Les associations de consommateurs, les professionnels, les agents publics de la DGCCRF...
 
 # Pourquoi organiser un premier OpenLab ?
 Les objectifs d’un premier OpenLab sont :
