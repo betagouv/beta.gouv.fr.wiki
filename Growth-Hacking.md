@@ -10,16 +10,14 @@ Il existe un compte partagé beta.gouv pour envoyer des mails en masse, que ce s
 
 Même si l'utilisation de Mailjet est assez intuitive, afin de permettre l'utilisation en commun, vous devez adopter une convention de nommage de vos ressources : les campagnes et les listes de diffusion.
 
-- Campagnes : [TAG EXPLICITE] Titre de votre campagne.
-Exemples : 
+- Campagnes : [TAG EXPLICITE] Titre de votre campagne. Exemples : 
 > [BetaGouv] Newsletter Novembre 2018
 
 > [MOOC ALPHA] Inscriptions - J-3
 
 **Attention** : une fois la campagne envoyée, il n'est plus possible de l'éditer et vous devez en recréer une. Ainsi, **pour prévisualiser vos campagnes, utilisez l'option "Aperçu et test"**.
 
-- Contacts : [TAG EXPLICITE] Nom de votre liste
-Exemples
+- Contacts : [TAG EXPLICITE] Nom de votre liste. Exemples
 > [BetaGouv] Inscriptions site 
 
 > [A+] Liste traitée Nov18
