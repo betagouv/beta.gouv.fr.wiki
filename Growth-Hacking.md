@@ -8,7 +8,7 @@ Il existe un compte partagé beta.gouv pour envoyer des mails en masse, que ce s
 1. Créez-vous un compte sur mailjet.com
 2. Demandez à être rattaché au compte beta.gouv (@pepe2z, @hussardnum ..) en indiquant le domaine ma-startup.fr duquel vont partir les messages.
 
-Même si l'utilisation de Mailjet est assez intuitive, afin de permettre l'utilisation en commun, vous devez adopter une convention de nommage de vos ressources : les campagnes et les listes de diffusion.
+Même si l'utilisation de Mailjet est assez intuitive, afin de permettre l'utilisation en commun, vous devez adopter une convention de nommage de vos ressources : les **campagnes** et les **listes de diffusion**.
 
 - Campagnes : [TAG EXPLICITE] Titre de votre campagne. Exemples : 
 > [BetaGouv] Newsletter Novembre 2018
