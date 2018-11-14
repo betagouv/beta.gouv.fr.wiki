@@ -20,6 +20,4 @@ Même si l'utilisation de Mailjet est assez intuitive, afin de permettre l'utili
 
 N'oubliez pas de respecter le RGPD lors de la collecte de vos contacts ;)
 
-- 
-
 ### Un exemple : envoyer un message à 33 000 collectivités
