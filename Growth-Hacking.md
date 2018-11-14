@@ -17,7 +17,7 @@ Même si l'utilisation de Mailjet est assez intuitive, afin de permettre l'utili
 
 **Attention** : une fois la campagne envoyée, il n'est plus possible de l'éditer et vous devez en recréer une. Ainsi, **pour prévisualiser vos campagnes, utilisez l'option "Aperçu et test"**.
 
-- Contacts : [TAG EXPLICITE] Nom de votre liste. Exemples
+- Contacts : [TAG EXPLICITE] Nom de votre liste. Exemples :
 > [BetaGouv] Inscriptions site 
 
 > [A+] Liste traitée Nov18
