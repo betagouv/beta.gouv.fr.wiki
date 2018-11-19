@@ -27,9 +27,9 @@ _Note : le standup n’est pas une instance de contrôle où vous faites du rep
 - Lancer sur un écran visible de tous le [logiciel de standup](http://stand-up.surge.sh/) ([code disponible sur GitHub](https://github.com/sgmap/standup/))
 - Nouveaux·elles : **présentez-vous** :)
 - Startups : c’est au max **1m** par **produit**, dont **5-10s** pour le _pitcher_
- -- Évitez les **acronymes**. Si vous ne pouvez pas, traduisez-les
- -- Si vous n’avez rien à dire, dites-le !
- -- **Évitez le dialogue** pendant le standup
+-- Évitez les **acronymes**. Si vous ne pouvez pas, traduisez-les
+-- Si vous n’avez rien à dire, dites-le !
+-- **Évitez le dialogue** pendant le standup
 - Annonces transverses : c’est au max **5m**, tout le monde compris
 
 ### Après
