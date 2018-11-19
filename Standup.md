@@ -16,24 +16,21 @@ _Note : le standup n’est pas une instance de contrôle où vous faites du rep
 
 ## Stand-up « How-to »
 
-L’équipe prépare son intervention en affichant son actualité sur le mur des Startups d’État.
-
 ### Avant
 
+- Pensez à préparer votre pitch et vos sujets à l'avance, qu'y-a-t-il d'intéressant pour les autres (accomplissements) ? pour vous (blocages) ?
 - Vous n’êtes pas là ? Faites passer votre message sur Slack (avant 11h50 !)
-- Dites **bonjour** aux nouveaux·elles
-- Invitez les nouveaux·elles à se présenter
-- Nouveaux·elles : **présentez-vous** :)
-- Afficher sur un écran le [logiciel de standup](http://stand-up.surge.sh/) ([code disponible sur GitHub](https://github.com/sgmap/standup/))
+- Invitez les nouveaux·elles de votre équipe à se présenter
 
 ### Pendant
 
+- Lancer sur un écran visible de tous le [logiciel de standup](http://stand-up.surge.sh/) ([code disponible sur GitHub](https://github.com/sgmap/standup/))
+- Nouveaux·elles : **présentez-vous** :)
 - Startups : c’est au max **1m** par **produit**, dont **5-10s** pour le _pitcher_
-- Pensez à préparer votre pitch et vos sujets à l'avance, qu'y-a-t-il d'intéressant pour les autres ? pour vous ?
-- Annonces transverses : c’est au max **5m**, tout le monde compris
-- Évitez les **acronymes**. Si vous ne pouvez pas, traduisez-les
-- Si vous n’avez rien à dire, dites-le !
-- **Évitez le dialogue** pendant le standup
+ - Évitez les **acronymes**. Si vous ne pouvez pas, traduisez-les
+ - Si vous n’avez rien à dire, dites-le !
+ - **Évitez le dialogue** pendant le standup
+- Annonces transverses : c’est au max **5m**, tout le monde compris
 
 ### Après
 
