@@ -19,3 +19,10 @@ Chaque Startup dispose de sa propre adresse de contact, généralement sous la f
 Vous pouvez gérer les destinataires des listes via les commandes Slack `/emails list` et `/emails join` depuis le salon `#incubateur-secretaria`. Par exemple `/emails list contact@<identifiant_startup>.beta.gouv.fr` et `/emails join contact@<identifiant_startup>.beta.gouv.fr <membre>@beta.gouv.fr`.
 
 Pour créer une nouvelle adresse de contact, il faut le rajouter dans la configuration de la commande `/emails` en faisant une pull request sur le repo github `betagouv/slack-ovh` : https://github.com/betagouv/slack-ovh/blob/master/config.js (Il faut respecter l'ordre alphabétique de la liste).
+
+```
+{
+      id: "handle_de_la_mailing_list",
+      description: "Déscription de l'usage fait de la mailing list",
+},
+```
