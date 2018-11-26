@@ -86,6 +86,9 @@ Ont les accès:
 
 On a [un compte](https://hub.docker.com/u/betagouv) pour stocker des images.
 
+Ont les accès:
+- @florian
+
 # Autres ressources partagées
 
 ## Gitlab **(déprécié)**
