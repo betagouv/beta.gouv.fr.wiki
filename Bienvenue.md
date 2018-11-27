@@ -63,11 +63,11 @@ Consulte la page dédié aux marrainages [ici](Marrainage).
 Tu veux travailler les bureaux de Ségur ? Demande ton badge !
 
 - Imprimer le [formulaire de demande de badge](https://raw.github.com/wiki/betagouv/beta.gouv.fr/files/formulaire.pdf)
-- Le remplir
+- Le remplir avec :
   - Demandeur
      - Hela Ghariani
      - Service : Incubateur de service numérique
-  - Responsable Hiérachique
+  - Responsable Hiérarchique
      - Hela Ghariani
      - Fonction : Directrice
      - Délégation de signature donnée au résident bénéficiaire : Non
@@ -83,8 +83,8 @@ Tu veux travailler les bureaux de Ségur ? Demande ton badge !
      - Accès au restaurant adminsitratif : Ségur-Fontenoy
      - Gestion du temps : Agent ne bénéficiant pas du badgeage horaire
   - Ne pas compléter la deuxième page (sauf la date)
-- Le faire valider par Hela
-- Aller le donner à Sacha dans le bureau après celui d'Henri
+- L'envoyer par email à affairesgenerales.dinsic@modernisation.gouv.fr en mettant Hela en cc.
+- ou le donner à Sacha dans le bureau après celui du directeur.
 
 # Charte
 
