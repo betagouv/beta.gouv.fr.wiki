@@ -84,7 +84,7 @@ Tu veux travailler les bureaux de Ségur ? Demande ton badge !
      - Gestion du temps : Agent ne bénéficiant pas du badgeage horaire
   - Ne pas compléter la deuxième page (sauf la date)
 - L'envoyer par email à affairesgenerales.dinsic@modernisation.gouv.fr en mettant Hela en cc.
-- ou le donner à Sacha dans le bureau après celui du directeur.
+- Ou le donner à Sacha dans le bureau après celui du directeur si vous êtes sur place.
 
 # Charte
 
