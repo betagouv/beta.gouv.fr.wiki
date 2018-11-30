@@ -21,6 +21,6 @@
 
 - En fin d'intervention, ou de manière trimestrielle si l'intervention se prolonge, l'Etat demande de formaliser la livraison de votre travail, en quelques slides seulement. Concrètement il s'agit de lister les réalisations marquantes, en les accompagnant de 2 ou 3 captures d'écran. Ces quelques slides de livraison permettent de faire reconnaître votre travail par l'administration, et conditionnent le paiement de la dernière facture.
 
-## Questions, remarques et demandes particulières
+## Pour toute question
 
 Pour toute demande sur les conditions de votre intervention, vous pouvez contacter dinsic@octo.com, l'équipe en charge de vos interventions à la DINSIC.
