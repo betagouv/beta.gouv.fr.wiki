@@ -9,19 +9,18 @@
 
 ## Facturation et paiement
 
-- Envoyez à chaque fin de mois (entre le 25 et le 2 du mois suivant) votre facture à `facturationATvirtuose.community`, avec `dinsicATocto.com` et `comptaATbeta.gouv.fr` en copie. La facture doit comprendre : 
+- Envoyez à chaque fin de mois (entre le 25 et le 2 du mois suivant) votre facture à `facturation@virtuose.community`, avec `dinsic@octo.com` et `compta@beta.gouv.fr` en copie. La facture doit comprendre : 
   * l'adresse de facturation en entête : **Communauté des Freelances, 118 Avenue de France, 75013 Paris**
   * votre RIB (à la première facture et lors de tout changement)
   * **le libellé du projet et le nombre de jours effectués** (précision à la demi-journée). 1 ligne est nécessaire pour chaque projet sur lequel vous intervenez.
-- Quelques jours avant la fin du mois, vous recevrez par email un lien vers un formulaire à remplir avec le détail de votre activité. Si vous avez déjà envoyée votre facture à dinsicATocto.com, il n'est pas indispensable de remplir le formulaire.
+- Quelques jours avant la fin du mois, vous recevrez par email un lien vers un formulaire à remplir avec le détail de votre activité. Si vous avez déjà envoyée votre facture à dinsic@octo.com, il n'est pas indispensable de remplir le formulaire.
 - Votre facture sera payée dans les 35 jours calendaires suivant sa réception.
 - La prise en charge des frais est convenue lors de chaque contractualisation. Dans tous les cas il convient de joindre vos justificatifs de frais à la facture (contrainte légale de comptabilité)
 
 ## Livraison de votre travail
 
-- En fin d'intervention, ou de manière trimestrielle si l'intervention se prolonge, OCTO Technology vous demandera de formaliser la livraison de votre travail en quelques slides seulement. Concrètement il s'agit de lister les réalisations marquantes, en les accompagnant de 2 ou 3 captures d'écran.
-- Ces quelques slides de livraison permettent de faire reconnaître votre travail par l'administration, et conditionnent le paiement de la dernière facture.
+- En fin d'intervention, ou de manière trimestrielle si l'intervention se prolonge, l'Etat demande de formaliser la livraison de votre travail, en quelques slides seulement. Concrètement il s'agit de lister les réalisations marquantes, en les accompagnant de 2 ou 3 captures d'écran. Ces quelques slides de livraison permettent de faire reconnaître votre travail par l'administration, et conditionnent le paiement de la dernière facture.
 
 ## Questions, remarques et demandes particulières
 
-Pour toute demande sur les conditions de votre intervention, vous pouvez contacter dinsic@octo.com, l'équipe en charge des interventions d'OCTO à la DINSIC.
+Pour toute demande sur les conditions de votre intervention, vous pouvez contacter dinsic@octo.com, l'équipe en charge de vos interventions à la DINSIC.
