@@ -1,6 +1,7 @@
 # Comment recruter
 
 - **La page [`/recrutement`](https://beta.gouv.fr/recrutement/)** vous permet de détailler les caractéristiques du poste, et facilite la clôture des postes une fois pourvus
+- **Les attributaires des marchés publics** peuvent répondre à vos besoins de recrutement. Contacter OCTO Technology, Arolla et La Zone pour vos besoins de recrutement.
 - **Twitter** est un excellent relais pour diffuser l'annonce, n'hésitez pas à tweeter avec le compte de la startup ou le compte BetaGouv; dans le premier cas le RT avec le compte BetaGouv est recommandé, ainsi bien sûr qu'avec le compte personnel
 
 En cas de réponse favorable, voir ensuite **[Entretien d'embauche](https://github.com/sgmap/beta.gouv.fr/wiki/Entretien-d'embauche)**
