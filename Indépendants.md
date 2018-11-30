@@ -1,8 +1,11 @@
 ## Conditions d'engagement
 
-- Avant de commencer une mission, il convient de partager à minima avec la DINSIC et avec OCTO : la période d'intervention, le nombre de jour maximum prévu sur cette période, et le taux journalier.
-- L'accord de principe de la DINSIC sur le devis est bloquant pour le paiement de votre 1re facture. Il est fortement conseillé de s'assurer de ce point avant de commencer une mission.
+- Avant de commencer une mission, il convient de partager à minima avec la DINSIC et avec la **Communauté des freelances d'OCTO** (association loi 1901) : la période d'intervention, le nombre de jour maximum prévu sur cette période, et le taux journalier.
+- L'accord de principe de la DINSIC sur le devis est bloquant pour le paiement de votre 1ère facture. Il est fortement conseillé de s'assurer de ce point avant de commencer une mission.
 - De manière générale, il est conseillé à chaque indépendant de s'assurer d'avoir une ligne budgétaire à la DINSIC, et de respecter le nombre maximum de jours prévus, afin d'éviter toute surprise en fin de mois.
+- L'engagement entre l'association de sous-traitants et le sous-traitant se matérialise par : 
+     * 1 contrat-cadre d'une période de 12 mois (validité fin 2019 actuellement) (=> TODO ajouter template du contrat)
+     * des fiches mission venant préciser les conditions de chaque intervention si possible d'une validité de 6 mois (validité juin 2019 actuellement)
 
 ## Facturation et paiement
 
