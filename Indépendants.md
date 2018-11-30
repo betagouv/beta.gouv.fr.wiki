@@ -12,9 +12,9 @@
 - Envoyez à chaque fin de mois (entre le 25 et le 2 du mois suivant) votre facture à `facturationATvirtuose.community`, avec `dinsicATocto.com` et `comptaATbeta.gouv.fr` en copie. La facture doit comprendre : 
   * l'adresse de facturation en entête : **Communauté des Freelances, 118 Avenue de France, 75013 Paris**
   * votre RIB (à la première facture et lors de tout changement)
-  * **le libellé du projet et le nombre de jours effectués** () (1 ligne pour chaque projet sur lequel vous intervenez)
-- Si vous n'envoyez pas votre facture à temps (quelques jours avant la fin du mois), vous recevrez par email un lien vers un formulaire à remplir dans l'attente de l'envoi de votre facture. Remplissez ce formulaire, puis, quand vous avez le temps, envoyez votre facture comme indiqué au point précédent. Si vous avez déjà envoyé votre facture, ne tenez pas compte du formulaire de relance.
-- Vous serez payés dans les 35 jours calendaires suivants la réception de votre facture.
+  * **le libellé du projet et le nombre de jours effectués** (précision à la demi-journée). 1 ligne est nécessaire pour chaque projet sur lequel vous intervenez.
+- Quelques jours avant la fin du mois, vous recevrez par email un lien vers un formulaire à remplir avec le détail de votre activité. Si vous avez déjà envoyée votre facture à dinsicATocto.com, il n'est pas indispensable de remplir le formulaire.
+- Votre facture sera payée dans les 35 jours calendaires suivant sa réception.
 - La prise en charge des frais est convenue lors de chaque contractualisation. Dans tous les cas il convient de joindre vos justificatifs de frais à la facture (contrainte légale de comptabilité)
 
 ## Livraison de votre travail
