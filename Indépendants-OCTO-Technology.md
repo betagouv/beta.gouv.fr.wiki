@@ -14,7 +14,7 @@
   * votre RIB (à la première facture et lors de tout changement)
   * **le libellé du projet et le nombre de jours effectués** (précision à la demi-journée). 1 ligne est nécessaire pour chaque projet sur lequel vous intervenez.
 - Quelques jours avant la fin du mois, vous recevrez par email un lien vers un formulaire à remplir avec le détail de votre activité. Si vous avez déjà envoyée votre facture à dinsic@octo.com, il n'est pas indispensable de remplir le formulaire.
-- Votre facture sera payée dans les 35 jours calendaires suivant sa réception.
+- Votre facture sera payée dans les 30 jours calendaires suivant sa réception.
 - La prise en charge des frais est convenue lors de chaque contractualisation. Dans tous les cas il convient de joindre vos justificatifs de frais à la facture (contrainte légale de comptabilité)
 
 ## Livraison de votre travail
