@@ -118,16 +118,7 @@ _Commande implémentée par [`betaGouvBot`](https://github.com/sgmap/betaGouvBot
 
 ### `/emails`
 
-Gérer les inscriptions aux mailing-lists.
-
-**Attention : commande à utiliser dans le channel [🔒`#incubateur-secretaria`](https://startups-detat.slack.com/messages/incubateur-secretaria)**
-
-- `/emails list` : affiche les listes de diffusions existantes
-- `/emails list <nom_de_la_liste>` : affiche les personnes dans la liste nom_de_la_liste
-- `/emails join <nom_de_la_liste> <prenom.nom@beta.gouv.fr>` : ajouter prenom.nom@beta.gouv.fr à la liste nom_de_la_liste
-- `/emails leave <nom_de_la_liste> <prenom.nom@beta.gouv.fr>` : retirer prenom.nom@beta.gouv.fr de la liste nom_de_la_liste
-
-_Commande implémentée par [`slack-ovh`](https://github.com/sgmap/slack-ovh) et hébergée sur le Heroku de l'Incubateur._
+Voir le paragraphe sur [[la commande `/emails` | listes-de-diffusion#la-commande-slack-email ]]
 
 ## Paramétrage
 
