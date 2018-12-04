@@ -12,7 +12,7 @@ Les mailing-lists suivantes sont disponibles. Toutes les adresses sont à postfi
 
 
 
-## La commande /email
+## La commande Slack `/email`
 
 **Attention : commande à utiliser dans le channel [🔒`#incubateur-secretaria`](https://startups-detat.slack.com/messages/incubateur-secretaria)**
 
