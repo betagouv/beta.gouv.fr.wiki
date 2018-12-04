@@ -12,7 +12,9 @@ Les mailing-lists suivantes sont disponibles. Toutes les adresses sont à postfi
 
 
 
-## Listes spécifiques aux produits
+## La commande /email
+
+**Attention : commande à utiliser dans le channel [🔒`#incubateur-secretaria`](https://startups-detat.slack.com/messages/incubateur-secretaria)**
 
 Chaque Startup dispose de sa propre adresse de contact, généralement sous la forme `contact@<identifiant_startup>.beta.gouv.fr`. Chaque adresse peut être trouvée sur la [fiche de la Startup](https://beta.gouv.fr/startups).
 
@@ -26,3 +28,10 @@ Pour créer une nouvelle adresse de contact, il faut le rajouter dans la configu
       description: "Déscription de l'usage fait de la mailing list",
 },
 ```
+
+- `/emails list` : affiche les listes de diffusions existantes
+- `/emails list <nom_de_la_liste>` : affiche les personnes dans la liste nom_de_la_liste
+- `/emails join <nom_de_la_liste> <prenom.nom@beta.gouv.fr>` : ajouter prenom.nom@beta.gouv.fr à la liste nom_de_la_liste
+- `/emails leave <nom_de_la_liste> <prenom.nom@beta.gouv.fr>` : retirer prenom.nom@beta.gouv.fr de la liste nom_de_la_liste
+
+_Commande implémentée par [`slack-ovh`](https://github.com/sgmap/slack-ovh) et hébergée sur le Heroku de l'Incubateur._
