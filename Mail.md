@@ -37,5 +37,5 @@ Comme ci-dessous ! (Suggestion de présentation; photo non contractuelle.)
 
 # Voir aussi
 
-[[Liste de diffusion | listes-de-diffusion ]]
+[[Comment gérer ses listes de diffusion | listes-de-diffusion ]]
 
