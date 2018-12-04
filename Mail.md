@@ -35,14 +35,7 @@ Comme ci-dessous ! (Suggestion de présentation; photo non contractuelle.)
 > Service du Premier Ministre <br/>
 > 20 avenue de Ségur, 75007 Paris
 
-# Comment être ajouté à une [[liste de diffusion | listes-de-diffusion ]]
+# Voir aussi
 
-À l'heure actuelle, il faut demander sur [🔒`#incubateur-secretaria`](https://startups-detat.slack.com/messages/incubateur-secretaria/).
+[[Liste de diffusion | listes-de-diffusion ]]
 
-La plupart des listes de diffusion est gérée via l'interface OVH :
-- Rubrique : _Emails_
-    - Section : _beta.gouv.fr_
-        - Bouton à droite : _Gestion des redirections_
-            - Bouton à droite : _Ajouter une redirection_
-
-À la création de la redirection, il est important de **ne pas conserver une copie du mail** pour ne pas encombrer le serveur mail de courriers électroniques _inutiles_.
