@@ -118,7 +118,7 @@ _Commande implémentée par [`betaGouvBot`](https://github.com/sgmap/betaGouvBot
 
 ### `/emails`
 
-Voir le paragraphe sur [[ la commande `/emails` | listes-de-diffusion#la-commande-slack-email ]]
+Voir le paragraphe sur [la commande `/emails`](https://github.com/betagouv/beta.gouv.fr/wiki/Listes-de-diffusion#la-commande-slack-email)
 
 ## Paramétrage
 
