@@ -7,59 +7,59 @@ Il s'agit d'un recueil de consensus, en perpétuelle évolution au gré des appr
 
 # Tu viens de nous rejoindre ? 
 
-- Page de [[Bienvenue]] pour créer tes accès à nos services ! ([💬`#incubateur-nouveaux`](https://startups-detat.slack.com/messages/incubateur-nouveaux/))
+- Page de [[Bienvenue]] pour créer tes accès à nos services ! ([🔒`#incubateur-nouveaux` 💬](https://startups-detat.slack.com/messages/incubateur-nouveaux/))
 
 # Fonctionnement de l’incubateur
 - Agenda 
   - [Agenda Partagé](https://calendar.google.com/calendar/embed?src=0ieonqap1r5jeal5ugeuhoovlg%40group.calendar.google.com&ctz=Europe/Paris)
-- Alpha ([💬`#incubateur-alpha`](https://startups-detat.slack.com/messages/incubateur-alpha/))
+- Alpha ([🔒`#incubateur-alpha` 💬](https://startups-detat.slack.com/messages/incubateur-alpha/))
 - [[Bureaux|Locaux]]
-  - Ségur ([💬`#bureaux-segur`](https://startups-detat.slack.com/messages/bureaux-segur/))
-- Coaching ([💬`#incubateur-coaching`](https://startups-detat.slack.com/messages/incubateur-coaching))
-- Commercial ([💬`#incubateur-commercial`](https://startups-detat.slack.com/messages/incubateur-commercial))
+  - Ségur ([🔒`#bureaux-segur` 💬](https://startups-detat.slack.com/messages/bureaux-segur/))
+- Coaching ([🔒`#incubateur-coaching` 💬](https://startups-detat.slack.com/messages/incubateur-coaching))
+- Commercial ([🔒`#incubateur-commercial` 💬](https://startups-detat.slack.com/messages/incubateur-commercial))
   - [[Suivi commercial]]
-- Communication ([💬`#incubateur-com`](https://startups-detat.slack.com/messages/incubateur-com))
-  - Communication live sur [💬`#incubateur-live`](https://startups-detat.slack.com/messages/incubateur-live))
+- Communication ([🔒`#incubateur-com` 💬](https://startups-detat.slack.com/messages/incubateur-com))
+  - Communication live sur [🔒`#incubateur-live` 💬](https://startups-detat.slack.com/messages/incubateur-live))
   - [[Comment parler de l'Incubateur | comment présenter]] ?
   - [[identité visuelle | identite visuelle]]
-  - Kifs [💬`#incubateur-kifs`](https://startups-detat.slack.com/messages/incubateur-kifs)
+  - Kifs [🔒`#incubateur-kifs` 💬](https://startups-detat.slack.com/messages/incubateur-kifs)
   - [Standup] - Tous les mercredis de 12 h à 12 h 30 à Ségur
-- Compta ([💬`#incubateur-compta`](https://startups-detat.slack.com/messages/incubateur-compta))
+- Compta ([🔒`#incubateur-compta` 💬](https://startups-detat.slack.com/messages/incubateur-compta))
   - [[Conventions]]
-- Embauche ([💬`#incubateur-embauche`](https://startups-detat.slack.com/messages/incubateur-embauche))
+- Embauche ([🔒`#incubateur-embauche` 💬](https://startups-detat.slack.com/messages/incubateur-embauche))
   - [[Entretien d'embauche]]
 - Indépendant
-  - Indép Octo ([💬`#incubateur-indep-octo`](https://startups-detat.slack.com/messages/incubateur-indep-octo))
-- Ops ([💬`#incubateur-ops`](https://startups-detat.slack.com/messages/incubateur-ops))
+  - Indép Octo ([🔒`#incubateur-indep-octo` 💬](https://startups-detat.slack.com/messages/incubateurèdendep-octo))
+- Ops (#incubateur-ops)
   - [[Développement logiciel]]
   - [[Infra]]
-- [[Réseaux sociaux]] ([💬`#incubateur-reseaux`](https://startups-detat.slack.com/messages/incubateur-reseaux))
-- Secrétariat ([💬`#incubateur-secretaria`](https://startups-detat.slack.com/messages/incubateur-secretaria))
+- [[Réseaux sociaux]] ([🔒`#incubateur-reseaux` 💬](https://startups-detat.slack.com/messages/incubateur-reseaux))
+- Secrétariat ([🔒`#incubateur-secretaria` 💬](https://startups-detat.slack.com/messages/incubateur-secretaria))
   - [[Administration]] avec les outils de l'incubateur
   - [[Départ | Au revoir]]
   - [[Mail]]
-- Site ([💬`#incubateur-site`](https://startups-detat.slack.com/messages/incubateur-site))
+- Site ([🔒`#incubateur-site` 💬](https://startups-detat.slack.com/messages/incubateur-site))
    - https://beta.gouv.fr/ (Github https://github.com/betagouv/beta.gouv.fr)
    - [Comment publier du code, du contenu beta.gouv, du blog](https://github.com/sgmap/beta.gouv.fr/blob/master/CONTRIBUTING.md) ?
-- Stratégie ([💬`#incubateur-stratégie`](https://startups-detat.slack.com/messages/incubateur-stratégie))
+- Stratégie ([🔒`#incubateur-stratégie` 💬](https://startups-detat.slack.com/messages/incubateur-stratégie))
    - [[Séminaire]] - Un mercredi sur deux de 15 h à 16 h 30 à Ségur 
 
 # Domaine de compétence
-- AI ([💬`#domaine-ai`](https://startups-detat.slack.com/messages/domaine-ai))
-- Dev ([💬`#domaine-dev`](https://startups-detat.slack.com/messages/domaine-dev))
-- Indeps ([💬`#domaine-indeps`](https://startups-detat.slack.com/messages/domaine-indeps))
-- Intrapreneurs ([💬`#domaine-intrapreneurs`](https://startups-detat.slack.com/messages/domaine-intrapreneurs))
-- Juridique ([💬`#domaine-juridique`](https://startups-detat.slack.com/messages/domaine-juridique))
-- Growth ([💬`#domaine-growth`](https://startups-detat.slack.com/messages/domaine-growth))
-- Graphisme ([💬`#domaine-graphisme`](https://startups-detat.slack.com/messages/domaine-graphisme))
-- Opendata ([💬`#domaine-opendata`](https://startups-detat.slack.com/messages/domaine-opendata))
-- Opengov ([💬`#domaine-opengov`](https://startups-detat.slack.com/messages/domaine-opengov))
-- Opensource ([💬`#domaine-opensource`](https://startups-detat.slack.com/messages/domaine-opensource))
-- Oratoire ([💬`#domaine-oratoire`](https://startups-detat.slack.com/messages/domaine-oratoire))
-- Produit ([💬`#domaine-produit`](https://startups-detat.slack.com/messages/domaine-produit))
-- Santé ([💬`#domaine-santé`](https://startups-detat.slack.com/messages/domaine-santé))
-- Sécu ([💬`#domaine-sécu`](https://startups-detat.slack.com/messages/domaine-sécu))
-- UX ([💬`#domaine-ux`](https://startups-detat.slack.com/messages/domaine-ux))
+- AI ([🔒`#domaine-ai` 💬](https://startups-detat.slack.com/messages/domaine-ai))
+- Dev ([🔒`#domaine-dev` 💬](https://startups-detat.slack.com/messages/domaine-dev))
+- Indeps ([🔒`#domaine-indeps` 💬](https://startups-detat.slack.com/messages/domaine-indeps))
+- Intrapreneurs ([🔒`#domaine-intrapreneurs` 💬](https://startups-detat.slack.com/messages/domaine-intrapreneurs))
+- Juridique ([🔒`#domaine-juridique` 💬](https://startups-detat.slack.com/messages/domaine-juridique))
+- Growth ([🔒`#domaine-growth` 💬](https://startups-detat.slack.com/messages/domaine-growth))
+- Graphisme ([🔒`#domaine-graphisme` 💬](https://startups-detat.slack.com/messages/domaine-graphisme))
+- Opendata ([🔒`#domaine-opendata` 💬](https://startups-detat.slack.com/messages/domaine-opendata))
+- Opengov ([🔒`#domaine-opengov` 💬](https://startups-detat.slack.com/messages/domaine-opengov))
+- Opensource ([🔒`#domaine-opensource` 💬](https://startups-detat.slack.com/messages/domaine-opensource))
+- Oratoire ([🔒`#domaine-oratoire` 💬](https://startups-detat.slack.com/messages/domaine-oratoire))
+- Produit ([🔒`#domaine-produit` 💬](https://startups-detat.slack.com/messages/domaine-produit))
+- Santé ([🔒`#domaine-santé` 💬](https://startups-detat.slack.com/messages/domaine-santé))
+- Sécu ([🔒`#domaine-sécu` 💬](https://startups-detat.slack.com/messages/domaine-sécu))
+- UX ([🔒`#domaine-ux` 💬](https://startups-detat.slack.com/messages/domaine-ux))
 
 Autres
 ---------
