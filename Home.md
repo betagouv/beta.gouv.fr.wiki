@@ -5,11 +5,9 @@ Ce wiki documente ce que les membres des Startups d'État ont appris.
 
 Il s'agit d'un recueil de consensus, en perpétuelle évolution au gré des apprentissages et des mouvements de personnes au sein de l'Incubateur.
 
-
-
 # Tu viens de nous rejoindre ? 
 
-- Page de [Bienvenue] pour créer tes accès à nos services ! ([🔒`#incubateur-nouveaux`](https://startups-detat.slack.com/messages/incubateur-nouveaux/))
+- Page de [[Bienvenue]] pour créer tes accès à nos services ! ([🔒`#incubateur-nouveaux`](https://startups-detat.slack.com/messages/incubateur-nouveaux/))
 
 
 Offre de services
