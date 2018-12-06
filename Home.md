@@ -7,7 +7,7 @@ Il s'agit d'un recueil de consensus, en perpétuelle évolution au gré des appr
 
 # Tu viens de nous rejoindre ? 
 
-- Page de [[Bienvenue]] pour créer tes accès à nos services ! ([:lock:`#incubateur-help` :speech_balloon:](https://startups-detat.slack.com/messages/incubateur-help/) pour demander de l'aide)
+- Page de [[Bienvenue]] pour créer tes accès à nos services ! ([:lock:`#incubateur-help` :speech_balloon:](https://startups-detat.slack.com/messages/incubateur-help/) ou par mail `contact@beta.gouv.fr` pour demander de l'aide)
 
 # Fonctionnement de l’incubateur
 - Agenda 
