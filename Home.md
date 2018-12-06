@@ -11,7 +11,7 @@ Il s'agit d'un recueil de consensus, en perpétuelle évolution au gré des appr
 
 # Fonctionnement de l’incubateur
 - Aide
-  - Slack [:lock:`#incubateur-help` :speech_balloon:](https://startups-detat.slack.com/messages/incubateur-help/ 
+  - Slack [:lock:`#incubateur-help` :speech_balloon:](https://startups-detat.slack.com/messages/incubateur-help/)
   - Mail `contact@beta.gouv.fr` 
 - Agenda 
   - [Agenda Google Calendar Partagé](https://calendar.google.com/calendar/embed?src=0ieonqap1r5jeal5ugeuhoovlg%40group.calendar.google.com&ctz=Europe/Paris)
