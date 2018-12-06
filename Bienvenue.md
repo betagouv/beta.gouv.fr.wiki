@@ -96,7 +96,7 @@ Tu veux travailler les bureaux de Ségur ? Demande ton badge !
 
 - Propose une date pour un pot d'arrivée dans [🔒`#general`](https://startups-detat.slack.com/messages/general) ou à `incubateur@beta.gouv.fr` ! :beer:
 
-- Et si tu as la moindre question, utilise [🔒`#incubateur-nouveaux`](https://startups-detat.slack.com/messages/incubateur-nouveaux), demande à t·on·a [[marrain·ne|Marrainage]] :wink: ou par mail `contact@beta.gouv.fr`
+- Et si tu as la moindre question, utilise [🔒`#incubateur-help`](https://startups-detat.slack.com/messages/incubateur-help), demande à t·on·a [[marrain·ne|Marrainage]] :wink: ou par mail `contact@beta.gouv.fr`
 
 > **ProTip** Tu vas souvent rencontrer des acronymes administratifs étranges. Pour t'aider, la commande `/trad` est disponible sur Slack ! N'hésite pas à enrichir ce glossaire partagé au fur et à mesure de tes découvertes  :wink:
 
