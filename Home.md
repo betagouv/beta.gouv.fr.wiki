@@ -11,7 +11,7 @@ Il s'agit d'un recueil de consensus, en perpétuelle évolution au gré des appr
 
 # Fonctionnement de l’incubateur
 - Agenda 
-  - [Agenda Partagé](https://calendar.google.com/calendar/embed?src=0ieonqap1r5jeal5ugeuhoovlg%40group.calendar.google.com&ctz=Europe/Paris)
+  - [Agenda Google Calendar Partagé](https://calendar.google.com/calendar/embed?src=0ieonqap1r5jeal5ugeuhoovlg%40group.calendar.google.com&ctz=Europe/Paris)
 - Alpha ([:lock:`#incubateur-alpha` :speech_balloon:](https://startups-detat.slack.com/messages/incubateur-alpha/))
 - [[Bureaux|Locaux]]
   - Ségur ([:lock:`#bureaux-segur` :speech_balloon:](https://startups-detat.slack.com/messages/bureaux-segur/))
