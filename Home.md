@@ -29,8 +29,8 @@ Il s'agit d'un recueil de consensus, en perpétuelle évolution au gré des appr
 - Embauche ([:lock:`#incubateur-embauche` :speech_balloon:](https://startups-detat.slack.com/messages/incubateur-embauche))
   - [[Entretien d'embauche]]
 - Indépendant
-  - Indép Octo ([:lock:`#incubateur-indep-octo` :speech_balloon:](https://startups-detat.slack.com/messages/incubateurèdendep-octo))
-- Ops (#incubateur-ops)
+  - Indép Octo ([:lock:`#incubateur-indep-octo` :speech_balloon:](https://startups-detat.slack.com/messages/incubateur-indep-octo))
+- Ops ([:lock:`#incubateur-ops` :speech_balloon:](https://startups-detat.slack.com/messages/incubateur-ops))
   - [[Développement logiciel]]
   - [[Infra]]
 - [[Réseaux sociaux]] ([:lock:`#incubateur-reseaux` :speech_balloon:](https://startups-detat.slack.com/messages/incubateur-reseaux))
