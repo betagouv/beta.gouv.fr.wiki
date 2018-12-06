@@ -7,7 +7,7 @@ Il s'agit d'un recueil de consensus, en perpétuelle évolution au gré des appr
 
 # Tu viens de nous rejoindre ? 
 
-- Page de [[Bienvenue]] pour créer tes accès à nos services ! ([:lock:`#incubateur-nouveaux` :speech_balloon:](https://startups-detat.slack.com/messages/incubateur-nouveaux/))
+- Page de [[Bienvenue]] pour créer tes accès à nos services ! ([:lock:`#incubateur-help` :speech_balloon:](https://startups-detat.slack.com/messages/incubateur-help/) pour demander de l'aide)
 
 # Fonctionnement de l’incubateur
 - Agenda 
