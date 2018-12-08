@@ -33,6 +33,10 @@ Il s'agit d'un recueil de consensus, en perpétuelle évolution au gré des appr
   - [[Entretien d'embauche]]
 - Indépendant
   - Indép Octo ([:lock:`#incubateur-indep-octo` :speech_balloon:](https://startups-detat.slack.com/messages/incubateur-indep-octo))
+- Méthodes
+  - Comment [organiser un hackathon](https://github.com/sgmap/beta.gouv.fr/wiki/files/Charte-Hackathon.pdf) ?
+  - Comment [[piloter par l'impact]] ?
+  - Faire une [[Démo]].
 - Ops ([:lock:`#incubateur-ops` :speech_balloon:](https://startups-detat.slack.com/messages/incubateur-ops))
   - [[Développement logiciel]]
   - [[Infra]]
@@ -70,9 +74,6 @@ Autres
     - Pour les [[collectivités territoriales | service aux collectivités territoriales ]].
     - Pour les [[opérateurs de l'État | service aux opérateurs de l'État ]].
     - Pour les [[entreprises | service aux entreprises ]].
-- Comment [organiser un hackathon](https://github.com/sgmap/beta.gouv.fr/wiki/files/Charte-Hackathon.pdf) ?
-- Comment [[piloter par l'impact]] ?
-- [[Démo]].
 - Un mercredi sur deux (celui pendant lequel n'a pas lieu le séminaire) de 15 h à 16 h à Ségur pour [l'atelier d'écriture](https://github.com/sgmap/beta.gouv.fr/wiki/L'atelier-d'%C3%A9criture).
 
 Nous avons également ces opportunités régulières de lien avec le reste de l'administration :
