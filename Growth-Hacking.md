@@ -34,7 +34,7 @@ Comme d'habitude, il faut commencer par créer une nouvelle campagne :
 
 Ensuite, il faut choisir la liste de contacts "Mairie de France" . Elle est facile à reconnaitre: il y a plus de 31 000 emails dedans ;)
 
-![](https://i.postimg.cc/HnY7BRSt/68747470733a2f2f692e706f7374696d672e63632f73664a4742484d6a2f4361.png)
+![](https://i.postimg.cc/hvQqWP34/68747470733a2f2f692e706f7374696d672e63632f73664a4742484d6a2f4361.jpg)
 
 Vous pouvez filtrer cette liste. En effet, il peut être intéressant de n'envoyer des messages qu'à des villes de certaines régions ou de certains départements. Pour cela, il faut utiliser la fonctionnalité 'Filtres', puis region (ou zipcode). Dans cet exemple, mon filtre permet de ne sélectionner uniquement les villes du Grand Est.
 
