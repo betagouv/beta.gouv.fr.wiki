@@ -20,7 +20,7 @@ Même si l'utilisation de Mailjet est assez intuitive, afin de permettre l'utili
 - Contacts : [TAG EXPLICITE] Nom de votre liste. Exemples :
 > [BetaGouv] Inscriptions site 
 
-> [A+] Liste traitée Nov18
+> [À+] Liste traitée Nov18
 
 N'oubliez pas de respecter le RGPD lors de la collecte de vos contacts, ils sont supposés avoir consenti à vous lire ;) Le pied de page "se désinscrire" est heureusement totalement géré par Mailjet.
 
@@ -57,6 +57,6 @@ C'est exactement le même principe pour inclure le nom de la ville ou de la rég
 
 Bon emaling !
 
-### Booster son taux d'ouverture et de clique avec les tests A/B
+### Booster son taux d'ouverture et de clic avec les tests A/B
 
-A venir
+À venir
