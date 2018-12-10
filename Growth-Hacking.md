@@ -24,4 +24,4 @@ Même si l'utilisation de Mailjet est assez intuitive, afin de permettre l'utili
 
 N'oubliez pas de respecter le RGPD lors de la collecte de vos contacts, ils sont supposés avoir consenti à vous lire ;) Le pied de page "se désinscrire" est heureusement totalement géré par Mailjet.
 
-### Un exemple : envoyer un message à 33 000 collectivités
+### Un exemple : envoyer un message à 31 576 collectivités
