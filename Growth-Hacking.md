@@ -25,3 +25,35 @@ Même si l'utilisation de Mailjet est assez intuitive, afin de permettre l'utili
 N'oubliez pas de respecter le RGPD lors de la collecte de vos contacts, ils sont supposés avoir consenti à vous lire ;) Le pied de page "se désinscrire" est heureusement totalement géré par Mailjet.
 
 ### Un exemple : envoyer un message à 31 576 collectivités
+
+Sur le compte Mailjet il existe une liste des toutes les villes de France, classée par région, code postale et nom. 
+
+Comme d'habitude, il faut commencer par créer une nouvelle campagne : 
+![](https://i.postimg.cc/RhGWjhk6/Capture-d-e-cran-2018-12-10-12-07-50.png)
+
+
+Ensuite, il faut choisir la liste de contacts "Mairie de France" . Elle est facile à reconnaitre: il y a plus de 31 000 emails dedans ;)
+
+![](https://i.postimg.cc/sfJGBHMj/Capture-d-e-cran-2018-12-10-12-08-57.png)
+
+
+
+Vous pouvez filtrer cette liste. En effet, il peut être intéressant de n'envoyer des messages qu'à des villes de certaines régions ou de certains départements. Pour cela, il faut utiliser la fonctionnalité 'Filtres', puis region (ou zipcode). Dans cet exemple, mon filtre permet de ne sélectionner uniquement les villes du Grand Est.
+
+![](https://i.postimg.cc/T1Ty7g4v/Capture-d-e-cran-2018-12-10-12-12-38.png)
+![](https://i.postimg.cc/V6qrWD4F/Capture-d-e-cran-2018-12-10-12-13-04.png)
+
+
+Pensez bien à 'Enregister et appliquer' votre filtre. Si c'est le cas, vous verrez le nombre de contacts diminué.
+
+
+Astuce : personnalisez le sujet de votre email avec le nom de la ville. Vous améliorez sensiblement votre taux d'ouverture. 
+
+Il suffit pour cela, au moment de saisir l'objet de l'emailing, de cliquer sur 'insérer une variable'
+![](https://i.postimg.cc/ZqGk06gh/Capture-d-e-cran-2018-12-10-12-14-44.png)
+![](https://i.postimg.cc/fTDNxjbz/Capture-d-e-cran-2018-12-10-12-14-35.png)
+
+C'est exactement le même principe pour inclure le nom de la ville ou de la région dans le corps de l'email. 
+
+Bon emaling !
+
