@@ -34,7 +34,7 @@ Comme d'habitude, il faut commencer par créer une nouvelle campagne :
 
 Ensuite, il faut choisir la liste de contacts "Mairie de France" . Elle est facile à reconnaitre: il y a plus de 31 000 emails dedans ;)
 
-![](https://i.postimg.cc/sfJGBHMj/Capture-d-e-cran-2018-12-10-12-08-57.png)
+![](https://i.postimg.cc/HnY7BRSt/68747470733a2f2f692e706f7374696d672e63632f73664a4742484d6a2f4361.png)
 
 
 
