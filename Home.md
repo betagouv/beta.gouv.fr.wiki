@@ -22,7 +22,7 @@ Il s'agit d'un recueil de consensus, en perpétuelle évolution au gré des appr
 - Commercial ([:lock:`#incubateur-commercial` :speech_balloon:](https://startups-detat.slack.com/messages/incubateur-commercial))
   - [[Suivi commercial]]
 - Communication ([:lock:`#incubateur-com` :speech_balloon:](https://startups-detat.slack.com/messages/incubateur-com))
-  - Communication live sur [:lock:`#incubateur-live` :speech_balloon:](https://startups-detat.slack.com/messages/incubateur-live))
+  - Communication live sur [:lock:`#incubateur-live` :speech_balloon:](https://startups-detat.slack.com/messages/incubateur-live)
   - [[Comment parler de l'Incubateur | comment présenter]] ?
   - [[identité visuelle | identite visuelle]]
   - Kifs [:lock:`#incubateur-kifs` :speech_balloon:](https://startups-detat.slack.com/messages/incubateur-kifs)
