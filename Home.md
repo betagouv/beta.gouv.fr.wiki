@@ -53,7 +53,7 @@ Il s'agit d'un recueil de consensus, en perpétuelle évolution au gré des appr
 
 # Domaine de compétence
 - AI ([:lock:`#domaine-ai` :speech_balloon:](https://startups-detat.slack.com/messages/domaine-ai))
-- Dev ([:lock:`#domaine-dev` :speech_balloon:](https://startups-detat.slack.com/messages/domaine-dev))
+- Dev ([:lock:`#domaine-dev` :speech_balloon:](https://startups-detat.slack.com/messages/domaine-dev) : connecté entre-incubateur)
 - Indeps ([:lock:`#domaine-indeps` :speech_balloon:](https://startups-detat.slack.com/messages/domaine-indeps))
 - Intrapreneurs ([:lock:`#domaine-intrapreneurs` :speech_balloon:](https://startups-detat.slack.com/messages/domaine-intrapreneurs))
 - Juridique ([:lock:`#domaine-juridique` :speech_balloon:](https://startups-detat.slack.com/messages/domaine-juridique))
@@ -66,7 +66,7 @@ Il s'agit d'un recueil de consensus, en perpétuelle évolution au gré des appr
 - Produit ([:lock:`#domaine-produit` :speech_balloon:](https://startups-detat.slack.com/messages/domaine-produit))
 - Santé ([:lock:`#domaine-santé` :speech_balloon:](https://startups-detat.slack.com/messages/domaine-santé))
 - Sécu ([:lock:`#domaine-sécu` :speech_balloon:](https://startups-detat.slack.com/messages/domaine-sécu))
-- UX ([:lock:`#domaine-ux` :speech_balloon:](https://startups-detat.slack.com/messages/domaine-ux))
+- UX ([:lock:`#domaine-ux` :speech_balloon:](https://startups-detat.slack.com/messages/domaine-ux) : connecté entre-incubateur)
 
 Autres
 ---------
