@@ -44,4 +44,4 @@ Un bon moyen de l'identifier consiste à [[organiser un pitch day]].
 ## On a un budget pour les 6 premiers mois
 
 * Intrapreneur libéré·e à au moins 60 % de son temps.
-* Investissement de l’ordre de 200k€ (autour de 2 développeurs + 1 intrapreneur pendant 6 mois) pour la grande majorité des Startups, parfois plus.
+* Investissement de l’ordre de 100k€ (autour de 1 développeur + 1 intrapreneur pendant 6 mois) pour la grande majorité des Startups, parfois plus.
