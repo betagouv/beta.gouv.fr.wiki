@@ -7,8 +7,7 @@
      * 1 contrat-cadre d'une période de 12 mois (validité fin 2019 actuellement)
      * des fiches mission venant préciser les conditions de chaque intervention si possible d'une validité de 6 mois (validité juin 2019 actuellement)
 - L'établissement des contrat et fiche de mission nécessite la fourniture des documents légaux suivants (s'ils sont applicables aux status et à la situation de l'intervenant) :
-     * Attestation URSSAF de moins de 6 mois
-     * Extrait de Kbis
+     * TODO : A PRECISER
 
 ## Facturation et paiement
 
