@@ -25,4 +25,4 @@
 
 ## Pour toute question
 
-Pour toute demande sur les conditions de votre intervention, vous pouvez contacter dinsic@octo.com, l'équipe en charge de vos interventions à la DINSIC.
+Pour toute demande sur les conditions de votre intervention, vous pouvez contacter dinsic@octo.com, l'équipe OCTO en charge de vos interventions à la DINSIC.
