@@ -36,3 +36,7 @@ Pour créer une nouvelle adresse de contact, il faut le rajouter dans la configu
 - `/emails leave <nom_de_la_liste> <prenom.nom@beta.gouv.fr>` : retirer prenom.nom@beta.gouv.fr de la liste nom_de_la_liste
 
 _Commande implémentée par [`slack-ovh`](https://github.com/sgmap/slack-ovh) et hébergée sur le Heroku de l'Incubateur._
+
+**Fonctionnements contre-intuitif** :
+- La commande `/emails` échoue souvent la première fois qu'elle est lancée : il faut le temps que la dyno Heroku se réveille.
+- La commande `/emails leave` affiche un message d'erreur même quand la désinscription a bien eu lieu. Ce problème vient du retour que fait ovh.
