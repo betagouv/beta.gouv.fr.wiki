@@ -28,7 +28,7 @@ Il s'agit d'un recueil de consensus, en perpétuelle évolution au gré des appr
   - Kifs [:lock:`#incubateur-kifs` :speech_balloon:](https://startups-detat.slack.com/messages/incubateur-kifs)
   - [[Standup]] - Revu des projets tous les mercredis de 12 h à 12 h 30 à Ségur
 - Compta ([:lock:`#incubateur-compta` :speech_balloon:](https://startups-detat.slack.com/messages/incubateur-compta))
-  - [[Conventions]]
+  - [[Etablir une convention de partenariat]]
 - Embauche ([:lock:`#incubateur-embauche` :speech_balloon:](https://startups-detat.slack.com/messages/incubateur-embauche))
   - [[Entretien d'embauche]]
 - Indépendant
