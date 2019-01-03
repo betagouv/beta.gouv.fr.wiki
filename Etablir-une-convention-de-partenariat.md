@@ -1,5 +1,3 @@
-Etablir une convention avec une administration partenaire
-
 Bonne nouvelle : une administration partenaire souhaite lancer une nouvelle Startup d’Etat, ou refinancer une Startup d’Etat existante qui a eu un succès avéré. L’étape suivante consiste souvent à établir une convention avec cette administration pour matérialiser le partenariats public-public et mettre en place très rapidement des équipes autonomes et dédiées focalisées sur les problèmes identifiés.
 
 Les Startups d'État sont toutes financées par leur administration porteuse. Le plus souvent, cependant, celles-ci ne disposent pas de supports contractuels leur permettant de payer les frais techniques d’hébergement, ni de recruter des équipes composées de coachs, développeurs, designers, chargés de déploiement, etc. La DINSIC, elle, dispose de marchés publics cadres Startups d’État qui peuvent permettre aux administrations qui le souhaitent de réaliser le portage financier (frais techniques et rémunération des membres des Startups d’État). Les administrations désirant utiliser ces supports doivent signer avec la DINSIC une **convention de délégation de gestion** (cas des administrations d’État) ou une **convention de partenariat public-public** (autres cas, comme les collectivités territoriales ou les autres agences publiques). 
@@ -7,8 +5,6 @@ Les Startups d'État sont toutes financées par leur administration porteuse. Le
 **Remarques** : l’utilisation de ces supports est facultative et les administrations disposant déjà de supports contractuels peuvent tout à fait les utiliser en étant accompagnées par beta.gouv.fr. Par ailleurs, nous établissons rarement des conventions pour des montants inférieurs à 50k€ car la charge administrative est non nulle dans l’établissement de ce type de dispositif.
 
 Ce document récapitule les bonnes pratiques à suivre dans la rédaction de ta convention.
-
-[[TOC]]
 
 ### Etape 1 : Déterminer le type de convention à mettre en place
 
