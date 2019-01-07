@@ -14,7 +14,7 @@ Il s'agit d'un recueil de consensus, en perpétuelle évolution au gré des appr
   - Slack [:lock:`#incubateur-help` :speech_balloon:](https://startups-detat.slack.com/messages/incubateur-help/)
   - Mail `contact@beta.gouv.fr` 
 - Agenda 
-  - [:lock:`Agenda Google Calendar Partagé`](https://calendar.google.com/calendar/embed?src=0ieonqap1r5jeal5ugeuhoovlg%40group.calendar.google.com&ctz=Europe/Paris) (Obtenir les droits de l'agenda public de l'incubateur [:lock:`#incubateur-secretaria` :speech_balloon:](https://startups-detat.slack.com/messages/incubateur-secretaria))
+  - [:lock:`Agenda Google Calendar Partagé`](https://calendar.google.com/calendar/embed?src=0ieonqap1r5jeal5ugeuhoovlg%40group.calendar.google.com&ctz=Europe/Paris) (Obtenir les droits de l'agenda public de l'incubateur sur [:lock:`#incubateur-secretaria` :speech_balloon:](https://startups-detat.slack.com/messages/incubateur-secretaria))
 - Alpha ([:lock:`#incubateur-alpha` :speech_balloon:](https://startups-detat.slack.com/messages/incubateur-alpha/))
 - [[Bureaux|Locaux]]
   - Ségur ([:lock:`#bureaux-segur` :speech_balloon:](https://startups-detat.slack.com/messages/bureaux-segur/))
