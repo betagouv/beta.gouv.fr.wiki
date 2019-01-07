@@ -24,7 +24,7 @@ En tant que marrain, tu t'engages à :
 
 # Checklist du Marrain :
 
-- [ ] Tu as envoyé un mail de bienvenu et reservé une demi journée pour onboarder la nouvelle recrue
+- [ ] Tu as envoyé un mail de bienvenue et reservé une demi journée pour onboarder la nouvelle recrue
 - [ ] Tu as demandé à ton·ta filleul·e de lire le [Wiki](https://github.com/betagouv/beta.gouv.fr/wiki/)
 - [ ] _(Optionnel) Ton·ta filleul·e a un compte Github sur lequelle il·elle a activé l'[authentification double facteur](https://github.com/settings/security)_
 - [ ] _(Optionnel) Tu as ajouté ton·ta filleul·e à l'organisation [betagouv](https://github.com/orgs/betagouv/teams) et à la team [beta.gouv.fr](https://github.com/orgs/betagouv/teams/beta-gouv-fr)_
