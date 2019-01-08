@@ -7,67 +7,67 @@ Il s'agit d'un recueil de consensus, en perpétuelle évolution au gré des appr
 
 # Tu viens de nous rejoindre ? 
 
-- Page de [[Bienvenue]] pour créer tes accès à nos services ! ([:lock:`#incubateur-help` :speech_balloon:](https://startups-detat.slack.com/messages/incubateur-help/) ou par mail `contact@beta.gouv.fr` pour demander de l'aide)
+- Page de [[Bienvenue]] pour créer tes accès à nos services ! ([:speech_balloon:`#incubateur-help`](https://startups-detat.slack.com/messages/incubateur-help/) ou par mail `contact@beta.gouv.fr` pour demander de l'aide)
 
 # Fonctionnement de l’incubateur
 - Aide
-  - Slack [:lock:`#incubateur-help` :speech_balloon:](https://startups-detat.slack.com/messages/incubateur-help/)
+  - Slack [:speech_balloon:`#incubateur-help`](https://startups-detat.slack.com/messages/incubateur-help/)
   - Mail `contact@beta.gouv.fr` 
 - [[Bureaux|Locaux]]
-  - Ségur ([:lock:`#bureaux-segur` :speech_balloon:](https://startups-detat.slack.com/messages/bureaux-segur/))
-- Coaching ([:lock:`#incubateur-coaching` :speech_balloon:](https://startups-detat.slack.com/messages/incubateur-coaching))
-- Commercial ([:lock:`#incubateur-commercial` :speech_balloon:](https://startups-detat.slack.com/messages/incubateur-commercial))
+  - Ségur ([:speech_balloon:`#bureaux-segur`](https://startups-detat.slack.com/messages/bureaux-segur/))
+- Coaching ([:speech_balloon:`#incubateur-coaching`](https://startups-detat.slack.com/messages/incubateur-coaching))
+- Commercial ([:speech_balloon:`#incubateur-commercial`](https://startups-detat.slack.com/messages/incubateur-commercial))
   - [[Suivi commercial]]
-- Communication ([:lock:`#incubateur-com` :speech_balloon:](https://startups-detat.slack.com/messages/incubateur-com))
-  - [`Agenda Google Calendar Partagé`](https://calendar.google.com/calendar/embed?src=0ieonqap1r5jeal5ugeuhoovlg%40group.calendar.google.com&ctz=Europe/Paris) (Obtenir les droits de l'agenda public de l'incubateur sur [:lock:`#incubateur-secretaria` :speech_balloon:](https://startups-detat.slack.com/messages/incubateur-secretaria))
-  - Communication live sur [:lock:`#incubateur-live` :speech_balloon:](https://startups-detat.slack.com/messages/incubateur-live)
+- Communication ([:speech_balloon:`#incubateur-com`](https://startups-detat.slack.com/messages/incubateur-com))
+  - [`Agenda Google Calendar Partagé`](https://calendar.google.com/calendar/embed?src=0ieonqap1r5jeal5ugeuhoovlg%40group.calendar.google.com&ctz=Europe/Paris) (Obtenir les droits de l'agenda public de l'incubateur sur [:speech_balloon:`#incubateur-secretaria`](https://startups-detat.slack.com/messages/incubateur-secretaria))
+  - Communication live sur [:speech_balloon:`#incubateur-live`](https://startups-detat.slack.com/messages/incubateur-live)
   - [[Comment parler de l'Incubateur | comment présenter]] ?
   - [[identité visuelle | identite visuelle]]
-  - Kifs [:lock:`#incubateur-kifs` :speech_balloon:](https://startups-detat.slack.com/messages/incubateur-kifs)
+  - Kifs [:speech_balloon:`#incubateur-kifs`](https://startups-detat.slack.com/messages/incubateur-kifs)
   - [[Standup]] - Revu des projets tous les mercredis de 12 h à 12 h 30 à Ségur
-- Compta ([:lock:`#incubateur-compta` :speech_balloon:](https://startups-detat.slack.com/messages/incubateur-compta))
+- Compta ([:speech_balloon:`#incubateur-compta`](https://startups-detat.slack.com/messages/incubateur-compta))
   - [[Etablir une convention de partenariat]]
-- Embauche ([:lock:`#incubateur-embauche` :speech_balloon:](https://startups-detat.slack.com/messages/incubateur-embauche))
+- Embauche ([:speech_balloon:`#incubateur-embauche`](https://startups-detat.slack.com/messages/incubateur-embauche))
   - [[Entretien d'embauche]]
 - Formation
-   - [Alpha](https://beta.gouv.fr/alpha/) ([:lock:`#incubateur-alpha` :speech_balloon:](https://startups-detat.slack.com/messages/incubateur-alpha/))
+   - [Alpha](https://beta.gouv.fr/alpha/) ([:speech_balloon:`#incubateur-alpha`](https://startups-detat.slack.com/messages/incubateur-alpha/))
 - Indépendant
-  - Indép Octo ([:lock:`#incubateur-indep-octo` :speech_balloon:](https://startups-detat.slack.com/messages/incubateur-indep-octo))
-  - Indép La Zone ([:lock:`#incubateur-indep-zone` :speech_balloon:](https://startups-detat.slack.com/messages/incubateur-indep-zone))
+  - Indép Octo ([:speech_balloon:`#incubateur-indep-octo`](https://startups-detat.slack.com/messages/incubateur-indep-octo))
+  - Indép La Zone ([:speech_balloon:`#incubateur-indep-zone`](https://startups-detat.slack.com/messages/incubateur-indep-zone))
 - Méthodes
   - Comment [organiser un hackathon](https://github.com/sgmap/beta.gouv.fr/wiki/files/Charte-Hackathon.pdf) ?
   - Comment [[piloter par l'impact]] ?
   - Faire une [[Démo]].
-- Ops ([:lock:`#incubateur-ops` :speech_balloon:](https://startups-detat.slack.com/messages/incubateur-ops))
+- Ops ([:speech_balloon:`#incubateur-ops`](https://startups-detat.slack.com/messages/incubateur-ops))
   - [[Développement logiciel]]
   - [[Infra]]
-- [[Réseaux sociaux]] ([:lock:`#incubateur-reseaux` :speech_balloon:](https://startups-detat.slack.com/messages/incubateur-reseaux))
-- Secrétariat ([:lock:`#incubateur-secretaria` :speech_balloon:](https://startups-detat.slack.com/messages/incubateur-secretaria))
+- [[Réseaux sociaux]] ([:speech_balloon:`#incubateur-reseaux`](https://startups-detat.slack.com/messages/incubateur-reseaux))
+- Secrétariat ([:speech_balloon:`#incubateur-secretaria`](https://startups-detat.slack.com/messages/incubateur-secretaria))
   - [[Administration]] avec les outils de l'incubateur
   - [[Départ | Au revoir]]
   - [[Mail]]
-- Site ([:lock:`#incubateur-site` :speech_balloon:](https://startups-detat.slack.com/messages/incubateur-site))
+- Site ([:speech_balloon:`#incubateur-site`](https://startups-detat.slack.com/messages/incubateur-site))
    - https://beta.gouv.fr/ (Github https://github.com/betagouv/beta.gouv.fr)
    - [Comment publier du code, du contenu beta.gouv, du blog](https://github.com/sgmap/beta.gouv.fr/blob/master/CONTRIBUTING.md) ?
-- Stratégie ([:lock:`#incubateur-stratégie` :speech_balloon:](https://startups-detat.slack.com/messages/incubateur-stratégie))
+- Stratégie ([:speech_balloon:`#incubateur-stratégie`](https://startups-detat.slack.com/messages/incubateur-stratégie))
    - [[Séminaire]] - Un mercredi sur deux de 15 h à 16 h 30 à Ségur 
 
 # Domaine de compétence
-- AI ([:lock:`#domaine-ai` :speech_balloon:](https://startups-detat.slack.com/messages/domaine-ai))
-- Dev ([:lock:`#domaine-dev` :speech_balloon:](https://startups-detat.slack.com/messages/domaine-dev) : connecté entre-incubateur)
-- Indeps ([:lock:`#domaine-indeps` :speech_balloon:](https://startups-detat.slack.com/messages/domaine-indeps))
-- Intrapreneurs ([:lock:`#domaine-intrapreneurs` :speech_balloon:](https://startups-detat.slack.com/messages/domaine-intrapreneurs))
-- Juridique ([:lock:`#domaine-juridique` :speech_balloon:](https://startups-detat.slack.com/messages/domaine-juridique))
-- Growth ([:lock:`#domaine-growth` :speech_balloon:](https://startups-detat.slack.com/messages/domaine-growth))
-- Graphisme ([:lock:`#domaine-graphisme` :speech_balloon:](https://startups-detat.slack.com/messages/domaine-graphisme))
-- Opendata ([:lock:`#domaine-opendata` :speech_balloon:](https://startups-detat.slack.com/messages/domaine-opendata))
-- Opengov ([:lock:`#domaine-opengov` :speech_balloon:](https://startups-detat.slack.com/messages/domaine-opengov))
-- Opensource ([:lock:`#domaine-opensource` :speech_balloon:](https://startups-detat.slack.com/messages/domaine-opensource))
-- Oratoire ([:lock:`#domaine-oratoire` :speech_balloon:](https://startups-detat.slack.com/messages/domaine-oratoire))
-- Produit ([:lock:`#domaine-produit` :speech_balloon:](https://startups-detat.slack.com/messages/domaine-produit))
-- Santé ([:lock:`#domaine-santé` :speech_balloon:](https://startups-detat.slack.com/messages/domaine-santé))
-- Sécu ([:lock:`#domaine-sécu` :speech_balloon:](https://startups-detat.slack.com/messages/domaine-sécu))
-- UX ([:lock:`#domaine-ux` :speech_balloon:](https://startups-detat.slack.com/messages/domaine-ux) : connecté entre-incubateur)
+- AI ([:speech_balloon:`#domaine-ai`](https://startups-detat.slack.com/messages/domaine-ai))
+- Dev ([:speech_balloon:`#domaine-dev`](https://startups-detat.slack.com/messages/domaine-dev) : connecté entre-incubateur)
+- Indeps ([:speech_balloon:`#domaine-indeps`](https://startups-detat.slack.com/messages/domaine-indeps))
+- Intrapreneurs ([:speech_balloon:`#domaine-intrapreneurs`](https://startups-detat.slack.com/messages/domaine-intrapreneurs))
+- Juridique ([:speech_balloon:`#domaine-juridique`](https://startups-detat.slack.com/messages/domaine-juridique))
+- Growth ([:speech_balloon:`#domaine-growth`](https://startups-detat.slack.com/messages/domaine-growth))
+- Graphisme ([:speech_balloon:`#domaine-graphisme`](https://startups-detat.slack.com/messages/domaine-graphisme))
+- Opendata ([:speech_balloon:`#domaine-opendata`](https://startups-detat.slack.com/messages/domaine-opendata))
+- Opengov ([:speech_balloon:`#domaine-opengov`](https://startups-detat.slack.com/messages/domaine-opengov))
+- Opensource ([:speech_balloon:`#domaine-opensource`](https://startups-detat.slack.com/messages/domaine-opensource))
+- Oratoire ([:speech_balloon:`#domaine-oratoire`](https://startups-detat.slack.com/messages/domaine-oratoire))
+- Produit ([:speech_balloon:`#domaine-produit`](https://startups-detat.slack.com/messages/domaine-produit))
+- Santé ([:speech_balloon:`#domaine-santé`](https://startups-detat.slack.com/messages/domaine-santé))
+- Sécu ([:speech_balloon:`#domaine-sécu`](https://startups-detat.slack.com/messages/domaine-sécu))
+- UX ([:speech_balloon:`#domaine-ux`](https://startups-detat.slack.com/messages/domaine-ux) : connecté entre-incubateur)
 
 Autres
 ---------
