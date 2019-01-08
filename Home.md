@@ -13,14 +13,13 @@ Il s'agit d'un recueil de consensus, en perpétuelle évolution au gré des appr
 - Aide
   - Slack [:lock:`#incubateur-help` :speech_balloon:](https://startups-detat.slack.com/messages/incubateur-help/)
   - Mail `contact@beta.gouv.fr` 
-- Agenda 
-  - [:lock:`Agenda Google Calendar Partagé`](https://calendar.google.com/calendar/embed?src=0ieonqap1r5jeal5ugeuhoovlg%40group.calendar.google.com&ctz=Europe/Paris) (Obtenir les droits de l'agenda public de l'incubateur sur [:lock:`#incubateur-secretaria` :speech_balloon:](https://startups-detat.slack.com/messages/incubateur-secretaria))
 - [[Bureaux|Locaux]]
   - Ségur ([:lock:`#bureaux-segur` :speech_balloon:](https://startups-detat.slack.com/messages/bureaux-segur/))
 - Coaching ([:lock:`#incubateur-coaching` :speech_balloon:](https://startups-detat.slack.com/messages/incubateur-coaching))
 - Commercial ([:lock:`#incubateur-commercial` :speech_balloon:](https://startups-detat.slack.com/messages/incubateur-commercial))
   - [[Suivi commercial]]
 - Communication ([:lock:`#incubateur-com` :speech_balloon:](https://startups-detat.slack.com/messages/incubateur-com))
+  - [`Agenda Google Calendar Partagé`](https://calendar.google.com/calendar/embed?src=0ieonqap1r5jeal5ugeuhoovlg%40group.calendar.google.com&ctz=Europe/Paris) (Obtenir les droits de l'agenda public de l'incubateur sur [:lock:`#incubateur-secretaria` :speech_balloon:](https://startups-detat.slack.com/messages/incubateur-secretaria))
   - Communication live sur [:lock:`#incubateur-live` :speech_balloon:](https://startups-detat.slack.com/messages/incubateur-live)
   - [[Comment parler de l'Incubateur | comment présenter]] ?
   - [[identité visuelle | identite visuelle]]
