@@ -42,7 +42,7 @@ Voici un modèle à suivre : modèle de convention de partenariat sur fonds de c
 
 * [Un exemple de convention tripartite](https://static.data.gouv.fr/resources/conventions-de-partenariat/20181129-154628/convention-mobilite-inclusive-prefetlot-ademe-dinsic-14112018.pdf) (+ de 2 partenaires impliqués) ;
 
-* Un exemple de convention de partenariat avec une collectivité territoriale (à venir).
+* [Un exemple de convention de partenariat avec une collectivité territoriale] (https://static.data.gouv.fr/resources/conventions-de-partenariat/20190104-160134/convention-signee-des-2-parties.pdf).
 
 ### Etape 3 : faire valider la convention par les parties
 
