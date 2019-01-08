@@ -25,7 +25,7 @@ Il s'agit d'un recueil de consensus, en perpétuelle évolution au gré des appr
   - [[identité visuelle | identite visuelle]]
   - Kifs [:speech_balloon: `#incubateur-kifs`](https://startups-detat.slack.com/messages/incubateur-kifs)
   - [[Standup]] - Revu des projets tous les mercredis de 12 h à 12 h 30 à Ségur
-- Compta ([:speech_balloon: `#incubateur-compta`](https://startups-detat.slack.com/messages/incubateur-compta))
+- Compta ([:speech_balloon: `#incubateur-compta`](https://startups-detat.slack.com/messages/incubateur-compta),`@hela`,`@guillett`)
   - [[Achats]]
   - [[Etablir une convention de partenariat]]
 - Embauche ([:speech_balloon: `#incubateur-embauche`](https://startups-detat.slack.com/messages/incubateur-embauche))
