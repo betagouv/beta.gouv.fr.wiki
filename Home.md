@@ -15,7 +15,6 @@ Il s'agit d'un recueil de consensus, en perpétuelle évolution au gré des appr
   - Mail `contact@beta.gouv.fr` 
 - Agenda 
   - [:lock:`Agenda Google Calendar Partagé`](https://calendar.google.com/calendar/embed?src=0ieonqap1r5jeal5ugeuhoovlg%40group.calendar.google.com&ctz=Europe/Paris) (Obtenir les droits de l'agenda public de l'incubateur sur [:lock:`#incubateur-secretaria` :speech_balloon:](https://startups-detat.slack.com/messages/incubateur-secretaria))
-- Alpha ([:lock:`#incubateur-alpha` :speech_balloon:](https://startups-detat.slack.com/messages/incubateur-alpha/))
 - [[Bureaux|Locaux]]
   - Ségur ([:lock:`#bureaux-segur` :speech_balloon:](https://startups-detat.slack.com/messages/bureaux-segur/))
 - Coaching ([:lock:`#incubateur-coaching` :speech_balloon:](https://startups-detat.slack.com/messages/incubateur-coaching))
@@ -31,6 +30,8 @@ Il s'agit d'un recueil de consensus, en perpétuelle évolution au gré des appr
   - [[Etablir une convention de partenariat]]
 - Embauche ([:lock:`#incubateur-embauche` :speech_balloon:](https://startups-detat.slack.com/messages/incubateur-embauche))
   - [[Entretien d'embauche]]
+- Formation
+   - [Alpha](https://beta.gouv.fr/alpha/) ([:lock:`#incubateur-alpha` :speech_balloon:](https://startups-detat.slack.com/messages/incubateur-alpha/))
 - Indépendant
   - Indép Octo ([:lock:`#incubateur-indep-octo` :speech_balloon:](https://startups-detat.slack.com/messages/incubateur-indep-octo))
   - Indép La Zone ([:lock:`#incubateur-indep-zone` :speech_balloon:](https://startups-detat.slack.com/messages/incubateur-indep-zone))
