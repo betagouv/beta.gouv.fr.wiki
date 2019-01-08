@@ -33,6 +33,7 @@ Il s'agit d'un recueil de consensus, en perpétuelle évolution au gré des appr
   - [[Entretien d'embauche]]
 - Indépendant
   - Indép Octo ([:lock:`#incubateur-indep-octo` :speech_balloon:](https://startups-detat.slack.com/messages/incubateur-indep-octo))
+  - Indép La Zone ([:lock:`#incubateur-indep-zone` :speech_balloon:](https://startups-detat.slack.com/messages/incubateur-indep-zone))
 - Méthodes
   - Comment [organiser un hackathon](https://github.com/sgmap/beta.gouv.fr/wiki/files/Charte-Hackathon.pdf) ?
   - Comment [[piloter par l'impact]] ?
