@@ -38,7 +38,7 @@ Consulte la page dédié aux marrainages [ici](Marrainage).
 
 # Compte email
 
-- Ton·ta marrain·e t’accompagnera pour [te créer une adresse mail @beta.gouv.fr](https://github.com/betagouv/beta.gouv.fr/wiki/Slack#compte), il faudra être avec lui pour choisir ton mot de passe ou lui communiquer une adresse email pour pouvoir recevoir tes identifiants (si ton·ta marrain·e utiliser l'application de secrétariat accessible à partir du chan Slack `#incubateur-secretaria`).
+- Ton·ta marrain·e t’accompagnera pour [te créer une adresse mail @beta.gouv.fr](https://secretariat-beta.herokuapp.com), il faudra être avec lui pour choisir ton mot de passe ou lui communiquer une adresse email pour pouvoir recevoir tes identifiants.
 
 # Slack
 
