@@ -40,6 +40,8 @@ Consulte la page dédié aux marrainages [ici](Marrainage).
 
 - Ton·ta marrain·e t’accompagnera pour [te créer une adresse mail @beta.gouv.fr](https://secretariat-beta.herokuapp.com), il faudra être avec lui pour choisir ton mot de passe ou lui communiquer une adresse email pour pouvoir recevoir tes identifiants.
 
+> Ton·ta marrain·e se connectera en premier. Il recevra un courriel avec un lien de connexion périssable. En cliquant sur le lien, il pourra choisir entre te créer une redirection ou un compte @beta.gouv.fr.
+
 # Slack
 
 - Se [créer un compte](https://startups-detat.slack.com/signup) sur notre Slack.
