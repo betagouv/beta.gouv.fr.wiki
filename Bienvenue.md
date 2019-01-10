@@ -85,8 +85,8 @@ Tu veux travailler les bureaux de Ségur ? Demande ton badge !
      - Accès au restaurant adminsitratif : Ségur-Fontenoy
      - Gestion du temps : Agent ne bénéficiant pas du badgeage horaire
   - Ne pas compléter la deuxième page (sauf la date)
-- L'envoyer par email à affairesgenerales.dinsic@modernisation.gouv.fr en mettant Hela en cc et une photo carrée couleur et de face en pj.
-- Ou le donner à Sacha dans le bureau après celui du directeur si vous êtes sur place.
+- Envoyer simultanément le formulaire et une photo carré couleur de face à l'email à affairesgenerales.dinsic@modernisation.gouv.fr en mettant Hela en cc
+- Ou le donner à Angela dans le bureau après celui du directeur si vous êtes sur place.
 
 # Charte
 
