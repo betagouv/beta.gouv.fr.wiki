@@ -24,7 +24,7 @@ Pour créer une nouvelle adresse de contact, il faut le rajouter dans la configu
 ```
 {
       id: "handle_de_la_mailing_list",
-      description: "Déscription de l'usage fait de la mailing list",
+      description: "Description de l'usage fait de la mailing list",
 },
 ```
 
