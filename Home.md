@@ -30,7 +30,7 @@ Il s'agit d'un recueil de consensus, en perpétuelle évolution au gré des appr
 - Embauche ([:speech_balloon:`#incubateur-embauche`](https://startups-detat.slack.com/messages/incubateur-embauche))
   - [[Entretien d'embauche]]
 - Formation
-   - [Alpha](https://beta.gouv.fr/alpha/) ([:speech_balloon:`#incubateur-alpha`](https://startups-detat.slack.com/messages/incubateur-alpha/))
+   - [Alpha](https://beta.gouv.fr/alpha/) ([:speech_balloon:`#incubateur-alpha`](https://startups-detat.slack.com/messages/incubateur-alpha/) et `@Jihane`)
 - Indépendant
   - Indép Octo ([:speech_balloon:`#incubateur-indep-octo`](https://startups-detat.slack.com/messages/incubateur-indep-octo))
   - Indép La Zone ([:speech_balloon:`#incubateur-indep-zone`](https://startups-detat.slack.com/messages/incubateur-indep-zone))
