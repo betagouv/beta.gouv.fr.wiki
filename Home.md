@@ -25,12 +25,12 @@ Il s'agit d'un recueil de consensus, en perpétuelle évolution au gré des appr
   - [[identité visuelle | identite visuelle]]
   - Kifs [:speech_balloon:`#incubateur-kifs`](https://startups-detat.slack.com/messages/incubateur-kifs)
   - [[Standup]] - Revu des projets tous les mercredis de 12 h à 12 h 30 à Ségur
-- Compta ([:speech_balloon:`#incubateur-compta`](https://startups-detat.slack.com/messages/incubateur-compta))
+- Compta ([:speech_balloon:`#incubateur-compta`](https://startups-detat.slack.com/messages/incubateur-compta) / :speech_balloon:`@hela` / :speech_balloon:`@guillett` )
   - [[Etablir une convention de partenariat]]
-- Embauche ([:speech_balloon:`#incubateur-embauche`](https://startups-detat.slack.com/messages/incubateur-embauche))
+- Embauche ([:speech_balloon:`#incubateur-embauche`](https://startups-detat.slack.com/messages/incubateur-embauche) / :speech_balloon:`@Jihane`)
   - [[Entretien d'embauche]]
 - Formation
-   - [Alpha](https://beta.gouv.fr/alpha/) ([:speech_balloon:`#incubateur-alpha`](https://startups-detat.slack.com/messages/incubateur-alpha/) et `@Jihane`)
+   - [Alpha](https://beta.gouv.fr/alpha/) ([:speech_balloon:`#incubateur-alpha`](https://startups-detat.slack.com/messages/incubateur-alpha/) / :speech_balloon:`@Jihane`)
 - Indépendant
   - Indép Octo ([:speech_balloon:`#incubateur-indep-octo`](https://startups-detat.slack.com/messages/incubateur-indep-octo))
   - Indép La Zone ([:speech_balloon:`#incubateur-indep-zone`](https://startups-detat.slack.com/messages/incubateur-indep-zone))
@@ -38,7 +38,7 @@ Il s'agit d'un recueil de consensus, en perpétuelle évolution au gré des appr
   - Comment [organiser un hackathon](https://github.com/sgmap/beta.gouv.fr/wiki/files/Charte-Hackathon.pdf) ?
   - Comment [[piloter par l'impact]] ?
   - Faire une [[Démo]].
-- Ops ([:speech_balloon:`#incubateur-ops`](https://startups-detat.slack.com/messages/incubateur-ops))
+- Ops ([:speech_balloon:`#incubateur-ops`](https://startups-detat.slack.com/messages/incubateur-ops) / :speech_balloon:`@hussardnum` / :speech_balloon:`@julien`)
   - [[Développement logiciel]]
   - [[Infra]]
 - [[Réseaux sociaux]] ([:speech_balloon:`#incubateur-reseaux`](https://startups-detat.slack.com/messages/incubateur-reseaux))
