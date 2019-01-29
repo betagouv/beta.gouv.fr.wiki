@@ -41,7 +41,7 @@ Il s'agit d'un recueil de consensus, en perpétuelle évolution au gré des appr
 - Ops ([:speech_balloon:`#incubateur-ops`](https://startups-detat.slack.com/messages/incubateur-ops) / :speech_balloon:`@hussardnum` / :speech_balloon:`@julien`)
   - [[Développement logiciel]]
   - [[Infra]]
-- [[Réseaux sociaux]] ([:speech_balloon:`#incubateur-reseaux`](https://startups-detat.slack.com/messages/incubateur-reseaux)):speech_balloon:`@Jihane`
+- [[Réseaux sociaux]] ([:speech_balloon:`#incubateur-reseaux`](https://startups-detat.slack.com/messages/incubateur-reseaux) / :speech_balloon:`@Jihane`)
 - Secrétariat ([:speech_balloon:`#incubateur-secretaria`](https://startups-detat.slack.com/messages/incubateur-secretaria))
   - [[Administration]] avec les outils de l'incubateur
   - [[Départ | Au revoir]]
