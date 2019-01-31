@@ -20,9 +20,9 @@ Une convention de délégation de gestion doit être publiée. C’est faisable 
 
 #### Cas des autres administrations publiques : convention de partenariat sur fonds de concours
 
-Un fonds de concours est "compte bancaire" sur lequel l’Etat peut recevoir des recettes. L’Incubateur de la DINSIC a créé un fonds de concours dédié au financement des Startups d'État. Il permet notamment à des partenaires, hors Etat (collectivités, opérateurs, GIP…) de financer la création et le développement de leur Startup d'État en passant par les marchés de la DINSIC. 
+Un fonds de concours est un "compte bancaire" sur lequel l’Etat peut recevoir des recettes. L’Incubateur de la DINSIC a créé un fonds de concours dédié au financement des Startups d'État. Il permet notamment à des partenaires, hors Etat (collectivités, opérateurs, GIP…) de financer la création et le développement de leur Startup d'État en passant par les marchés de la DINSIC. 
 
-**Remarques** **importantes **: 
+**Remarques importantes**: 
 
 * **validation par le CBCM** : le contrôleur budgétaire et comptable ministériel (CBCM) a demandé à valider l’ensemble des conventions de partenariat que nous établissons avec des administrations hors Etat. Il faut donc transmettre le projet de convention de partenariat au plus vite au pôle de la commande publique et des affaires financières de la DINSIC pour que celui-ci puisse faire valider le principe de la convention et ainsi éviter d’ajouter un délai inutile.
 
@@ -42,7 +42,7 @@ Voici un modèle à suivre : modèle de convention de partenariat sur fonds de c
 
 * [Un exemple de convention tripartite](https://static.data.gouv.fr/resources/conventions-de-partenariat/20181129-154628/convention-mobilite-inclusive-prefetlot-ademe-dinsic-14112018.pdf) (+ de 2 partenaires impliqués) ;
 
-* [Un exemple de convention de partenariat avec une collectivité territoriale] (https://static.data.gouv.fr/resources/conventions-de-partenariat/20190104-160134/convention-signee-des-2-parties.pdf).
+* [Un exemple de convention de partenariat avec une collectivité territoriale](https://static.data.gouv.fr/resources/conventions-de-partenariat/20190104-160134/convention-signee-des-2-parties.pdf).
 
 ### Etape 3 : faire valider la convention par les parties
 
