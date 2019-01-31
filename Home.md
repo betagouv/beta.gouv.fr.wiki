@@ -27,7 +27,7 @@ Il s'agit d'un recueil de consensus, en perpétuelle évolution au gré des appr
   - [[Standup]] - Revu des projets tous les mercredis de 12 h à 12 h 30 à Ségur
 - Compta ([:speech_balloon:`#incubateur-compta`](https://startups-detat.slack.com/messages/incubateur-compta) / :speech_balloon:`@hela` / :speech_balloon:`@guillett` )
   - [[Etablir une convention de partenariat]]
-  - [[Budget - Gestion - Suivi]]
+  - [[Budget]]
 - Embauche ([:speech_balloon:`#incubateur-embauche`](https://startups-detat.slack.com/messages/incubateur-embauche) / :speech_balloon:`@Jihane`)
   - [[Entretien d'embauche]]
 - Formation
