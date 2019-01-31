@@ -1,0 +1,31 @@
+Les Startup d'État sont des équipes autonomes et responsables. La gestion de leurs ressources fait partie des choses qu'elles doivent maîtriser.
+
+
+> Un fichier de suivi global est disponible via le canal Slack #incubateur-compta.
+
+## Quel est mon budget ?
+
+C'est dans l'onglet "Budget alloué par équipe" du fichier de suivi.
+
+
+## Quelles dépenses ai-je déjà fait ?
+
+C'est dans l'onglet "Dépenses réalisées par équipe" du fichier de suivi.
+
+
+## Où en est mon devis ?
+
+Les premières étapes d'un devis
+
+1. Saisie des informations dans le fichier de suivi
+2. Expression de besoin auprès au prestataire
+3. Envoi du devis à compta@
+4. Signature de la demande d'achat (= un devis signé) au sein de l'incubateur de la DINSIC
+5. Traitement par l'équipe gestion au sein de la DINSIC
+6. Émission d'un bon de commande (= une demande d'achat validée) par l'administration
+7. Saisie du numéro de bon de commande dans le fichier de suivi
+
+:tada: 
+
+
+### Vous avez d'autres questions ? Posez-les sur #incubateur-compta et dites qu'il serait bien que les réponses soient disponibles ici.
