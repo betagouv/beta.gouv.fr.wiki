@@ -25,6 +25,8 @@ Configure un compte d'envoi sur ton client mail, en le reliant au serveur `ssl0.
 
 Voir [le guide](https://docs.ovh.com/fr/fr/web/emails/) de configuration.
 
+**Evite d'utiliser ta boîte mail pour des envois en masse**, utilise plutôt un service dédié. L'envoi en masse depuis un compte individuel est susceptible de lever des alertes chez nos fournisseurs d'infrastructure : en gros si tu abuses, tu risques de bloquer l'envoi de mails pour tous les copains ! Plusieurs services sont utilisés (SendInBlue, Mailjet, etc.) - demande sur #incubateur-ops par exemple si tu ne sais pas par où commencer.
+
 ## Comment configurer la signature de ton mail @beta.gouv.fr ?
 
 Comme ci-dessous ! (Suggestion de présentation; photo non contractuelle.)
