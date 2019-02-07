@@ -37,6 +37,10 @@ Comme ci-dessous ! (Suggestion de présentation; photo non contractuelle.)
 > Service du Premier Ministre <br/>
 > 20 avenue de Ségur, 75007 Paris
 
+## Que faire si t'as perdu ton mot de passe ?
+
+Il faut passer par OVH. Demandes à quelqu'un qui y a accès de t'aider.
+
 # Voir aussi
 
 [[Comment gérer ses listes de diffusion | listes-de-diffusion ]]
