@@ -69,6 +69,8 @@ Tu veux travailler dans les bureaux de Ségur ? Demande ton badge !
   - Demandeur
      - Hela Ghariani
      - Service : Incubateur de service numérique
+  - Résident bénéficiaire 
+     - Bien indiquer une date de prise de fonction et une date de fin de fonction (même approximative).
   - Responsable Hiérarchique
      - Hela Ghariani
      - Fonction : Directrice
