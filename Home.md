@@ -73,7 +73,7 @@ Il s'agit d'un recueil de consensus, en perpétuelle évolution au gré des appr
 Autres
 ---------
 - Offre de service
-    - Pour les [[collectivités territoriales | service aux collectivités territoriales ]] @LeryJ.
+    - Pour les [[collectivités territoriales | service aux collectivités territoriales ]] :speech_balloon: @LeryJ.
     - Pour les [[opérateurs de l'État | service aux opérateurs de l'État ]].
     - Pour les [[entreprises | service aux entreprises ]].
 - Un mercredi sur deux (celui pendant lequel n'a pas lieu le séminaire) de 15 h à 16 h à Ségur pour [l'atelier d'écriture](https://github.com/sgmap/beta.gouv.fr/wiki/L'atelier-d'%C3%A9criture).
