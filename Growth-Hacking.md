@@ -1,4 +1,4 @@
-# Ateliers sur Growth Hacking beta.gouv 
+# Ateliers sur le Growth Hacking
 
 ## présentation du Growth Hacking
 
