@@ -4,31 +4,32 @@
 
 [![Présentation du Growth Hacking](https://img.youtube.com/vi/avAsqn5a-SU/0.jpg)](https://youtu.be/avAsqn5a-SU)
 
+[https://youtu.be/avAsqn5a-SU](https://youtu.be/avAsqn5a-SU)
 1h49, par Chaïb Martinez
 
 ## Acquisition
 
 [![Acquisition Growth Hacking](https://img.youtube.com/vi/bhYMp2mSjO0/0.jpg)](https://youtu.be/bhYMp2mSjO0)
 
-1h11, par Chaïb Martinez
+[https://youtu.be/bhYMp2mSjO0](https://youtu.be/bhYMp2mSjO0) 1h11, par Chaïb Martinez
 
 ## Activation 
 
 [![Activation Growth Hacking](https://img.youtube.com/vi/XzzjUncS55c/0.jpg)](https://youtu.be/XzzjUncS55c)
 
-1h30, par Chaïb Martinez
+[https://youtu.be/XzzjUncS55c](https://youtu.be/XzzjUncS55c) 1h30, par Chaïb Martinez
 
 
 [![Activation Growth Hacking](https://img.youtube.com/vi/hFbsE5aC5Pk/0.jpg)](https://youtu.be/hFbsE5aC5Pk)
 
-1h30, par Chaïb Martinez
+[https://youtu.be/hFbsE5aC5Pk](https://youtu.be/hFbsE5aC5Pk) 1h30, par Chaïb Martinez
 
 
 ## Rétention
 
 [![Rétention Growth Hacking](https://img.youtube.com/vi/P7mfCoFwtuI/0.jpg)](https://youtu.be/P7mfCoFwtuI)
 
-1h02, par Chaïb Martinez
+[https://youtu.be/P7mfCoFwtuI](https://youtu.be/P7mfCoFwtuI)  1h02, par Chaïb Martinez
 
 
 # Quelques ressources pour outiller vos stratégies d'acquisition et de rétention
