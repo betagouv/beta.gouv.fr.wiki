@@ -4,6 +4,8 @@
 
 [![Présentation du Growth Hacking](https://img.youtube.com/vi/avAsqn5a-SU/0.jpg)](https://youtu.be/avAsqn5a-SU)
 
+[Les slides](https://www.evernote.com/l/AsnMrUNsw3VNcLkMRXKuiX6eRZFg7L3eLrE)
+
 [https://youtu.be/avAsqn5a-SU](https://youtu.be/avAsqn5a-SU)
 1h49, par Chaïb Martinez
 
