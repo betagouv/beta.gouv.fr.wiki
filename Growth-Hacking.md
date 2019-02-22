@@ -1,3 +1,21 @@
+# Ateliers sur Growth Hacking beta.gouv 
+
+## présentation du Growth Hacking
+
+https://youtu.be/avAsqn5a-SU
+
+## Acquisition
+
+https://youtu.be/bhYMp2mSjO0
+
+## Activation 
+
+https://youtu.be/hFbsE5aC5Pk
+
+## Rétention
+
+https://youtu.be/P7mfCoFwtuI
+
 # Quelques ressources pour outiller vos stratégies d'acquisition et de rétention
 
 ## Mailing en masse
