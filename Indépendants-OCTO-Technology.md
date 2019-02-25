@@ -13,11 +13,11 @@
  
 ## Facturation et paiement
 
-- Envoyez à chaque fin de mois (entre le 25 et le 2 du mois suivant) votre facture à `facturation@virtuose.community`, avec `dinsic@octo.com` en copie. La facture doit comprendre : 
-  * l'adresse de facturation en entête : **Communauté des Freelances, 118 Avenue de France, 75013 Paris**
+- Envoyez de préférence à chaque fin de mois votre facture sans oublier la référence WBS qui te sera communiqué à `facturation@virtuose.community`, avec `dinsic@octo.com` en copie. La facture doit comprendre : 
+  * l'adresse de facturation en entête : **Communauté des Freelances, 118 Avenue de France, 75013 Paris, Siret : 841 590 052 000 12, N° TVA: FR42 841 590 05**
   * votre RIB (à la première facture et lors de tout changement)
   * **le libellé du projet et le nombre de jours effectués** (précision à la demi-journée). 1 ligne est nécessaire pour chaque projet sur lequel vous intervenez.
-- Quelques jours avant la fin du mois, vous recevrez par email un lien vers un formulaire à remplir avec le détail de votre activité. 
+- En raison de notre clôture mensuelle, quelques jours avant la fin du mois, vous recevrez par email un lien vers un formulaire à remplir avec le détail de votre activité. 
 - Votre facture sera payée au plus tard dans les 30 jours calendaires suivant sa réception.
 - La prise en charge des frais est convenue lors de chaque contractualisation. Dans tous les cas il convient de joindre vos justificatifs de frais à la facture (contrainte légale de comptabilité)
 
