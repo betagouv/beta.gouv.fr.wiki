@@ -56,7 +56,8 @@ La veille il faut fournir à l'accueil (accueil-segur@segur.gouv.fr) :
 - L'administration organisatrice.
 
 Remarque : il est impossible pour des raisons de sécurité d'obtenir le Wifi dans les salles de réunions.
-Remarque 2 : La Salle Jean Monnet n'a pas de fenêtres et pas de réseau téléphonique. 
+Remarque 2 : La Salle Jean Monnet n'a pas de fenêtres et pas de réseau téléphonique.
+ 
 ### Accès local velo avec son badge
 
 Aller voir M. Delplace au 1.507 pour qu'il active les accès pour votre badge (il doit pouvoir faire ça au téléphone mais pas sûr).
@@ -64,3 +65,7 @@ L'accès se fait rue d'Estrées, il faut passer par la petite porte à droite du
 Il faut descendre et le local velo est en bas à gauche, la porte de l'accès est rouge.
 Il y a un petit ascenseur, en sortant au bout du local à velo puis sur la gauche. 
 Cet ascenseur permet d'accès au niveau de l'accueil et au 1er étage.
+
+### Imprimer
+
+Une imprimante est disponible physiquement au fond de la salle de droite, et sur le réseau imprimante.segur.beta.gouv.fr
