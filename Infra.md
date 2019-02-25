@@ -91,13 +91,15 @@ Ont les accès:
 - @hussardnum
 - @jerome
 - @totakoko
+- @jpic
 
 # Autres ressources partagées
 
-## Gitlab **(déprécié)**
+## Gitlab **(déprécié?)**
 
 Aller [Gitlab](https://gitlab.incubateur.net)
 
-Demander le mot de passe _Basic Auth_ dans [🔒`#incubateur-ops`](https://startups-detat.slack.com/messages/incubateur-ops/).
+S'enregistrer avec une email @beta.gouv.fr, puis créer ou rejoindre les projets.
 
-Se créer un compte sur le gitlab puis créer ou rejoindre les projets.
+Support:
+- @jpic (24/7) sur [🔒`#incubateur-ops`](https://startups-detat.slack.com/messages/incubateur-ops/)
