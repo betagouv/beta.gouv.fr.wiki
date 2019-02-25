@@ -17,4 +17,4 @@ Idéalement, évitons de prévoir le prochain club intrapreneur en même temps q
 4. Le lundi précédent le club intrapreneur, envoyer un email à `dsaf.confirmation-reunion@pm.gouv.fr` pour réserver une salle en indiquant: le jour / l'horaire : 10h30-12h00 / le nombre de personnes attendues / si besoin d'un video pro ou d'un paperboard.
 5. Dès que tu as la réponse, informe les participants du numéro de la salle réservée sur Slack.
 
-##Tu trouves qu'il manque des infos? Tu peux les mettre à jour directement! 
+## Tu trouves qu'il manque des infos? Tu peux les mettre à jour directement! 
