@@ -14,3 +14,9 @@ Pour la même raison ces incubateurs ressembleront à celui de la DINSIC, mais n
 
 Comme toute publication officielle émanant de beta.gouv.fr, ces articles et ces prises de paroles engagent la personne publique. Il est donc important que ces restitutions fassent l'objet de revues par les pairs afin de garantir leur qualité, leur sincérité et leur impartialité, sans remettre en question nos valeurs de transparence.
 
+# Où rédiger son projet d'article pour le blog?
+Il existe au moins trois façons différentes de partager son projet d'article:
+* Vous pouvez commencer à rédiger votre projet d'article sur [ce site très facile d'accès](https://blog.beta.gouv.fr/admin/#/collections/posts/new)
+* Vous pouvez l'intégrer directement dans le [github du blog](https://github.com/betagouv/blog.beta.gouv.fr)
+* Vous pouvez adresser votre projet sur [#incubateur-ecriture](https://startups-detat.slack.com/messages/incubateur-ecriture/)
+
