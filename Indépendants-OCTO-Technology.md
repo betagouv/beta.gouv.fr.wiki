@@ -31,14 +31,14 @@ Pour toute demande sur les conditions de votre intervention, vous pouvez contact
 
 
 ## Qui sont vos interlocuteurs ? 
-- Opérationnel:
+- Opérationnel :
 	* Diariata Diaw - Assistante projet Secteur Public - ddiaw@octo.com - 06 84 67 75 43
 	* Eric Lenglemetz - Partner Secteur Public - elenglemetz@octo.com - 06 07 40 23 84
 	* Elise Martin - Business Manager - emartin@octo.com - 06 32 16 25 52
-- Administratif et financier:
+- Administratif et financier :
 	* Envoi de facture / question paiement : facturation@virtuose.community (inclue Clélia et Diariata)
 	* Clélia Aucouturier - Responsable administrative et financière de Virtuose - caucouturier@ext.octo.com
-- Association et communauté:
+- Association et communauté :
 	* Xaviera McGown - Product manager - xmcgown@octo.com - 06 78 88 42 44
 	* Guillaume Lazzara - Community manager - glazzara@octo.com - 06 12 91 27 17
 
