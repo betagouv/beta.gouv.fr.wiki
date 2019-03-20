@@ -24,9 +24,13 @@ Sans changer fondamentalement vos pratiques, vous pouvez conseiller à votre DSI
 
 - Certifiez l'identité des usagers avec [FranceConnect](https://api.gouv.fr/api/franceconnect).
 - Exploitez les référentiels géographiques avec la [GéoAPI](https://api.gouv.fr/api/geoapi).
-- Obtenez des informations sur les entreprises de votre territoire avec [API Entreprise](https://api.gouv.fr/api/api-entreprise).
-- Coût d'embauche, prestations sociales… explorez toutes les [API publiques](https://api.gouv.fr/apis) disponibles et référencez les vôtres !
+- Obtenez des informations sur les entreprises de votre territoire avec : 
+    - [entreprise.data.gouv.fr](https://entreprise.data.gouv.fr/) pour les informations publiques ;
+    - [API Entreprise](https://entreprise.api.gouv.fr/) pour les informations soumises à habilitation.
+- Récupérez les informations de l'avis d'imposition et de la situation CAF des particulier avec [API Particulier](https://particulier.api.gouv.fr/)
+- Coût d'embauche, prestations sociales… explorez toutes les [API publiques](https://api.gouv.fr/) disponibles et référencez les vôtres !
 
+Pour plus d'informations sur le cadre d'utilisation de ces différentes API, il existe une [vidéo explicative](https://www.dailymotion.com/video/x749pyg) à destination des collectivités territoriales. 
 
 ## En quelques mois : créer ses propres outils au service de ses propres enjeux.
 
