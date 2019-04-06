@@ -4,7 +4,7 @@ L’incubateur, en tant qu’organisation, est un produit vivant construit par s
 
 ## Horaire et lieu
 
-Tous les mercredis à 12 h dans l’[[open space]] à [[Ségur | Locaux#segur]], pour une durée variable selon le nombre de produits et de sujets transverses.
+Tous les mercredis à 12 h dans l’[[open space]] à [[Ségur | Locaux#segur]], pour une durée variable selon le nombre de produits et de sujets transverses. Ce rendez-vous est ouvert à tous.
 
 > À titre indicatif, la durée est généralement comprise entre 25 et 40 minutes.
 
