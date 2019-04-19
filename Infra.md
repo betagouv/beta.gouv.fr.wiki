@@ -103,3 +103,13 @@ S'enregistrer avec une email @beta.gouv.fr, puis créer ou rejoindre les projets
 
 Support:
 - @jpic (24/7) sur [🔒`#incubateur-ops`](https://startups-detat.slack.com/messages/incubateur-ops/)
+
+# Services pratiques pour lancer un site Web
+
+Un certain nombre de startups utilisent des services de déploiement facile de sites Web pour éviter d'avoir à gérer un serveur complet. 
+
+L'étape la plus simple est d'utiliser les Github pages, mais d'autres services comme Netlify ou Zeit permettent d'aller beaucoup plus loin : déploiement automatique des PR github (fortement recommandé), HTTPS automatique, [lambdas](https://hackernoon.com/what-is-serverless-architecture-what-are-its-pros-and-cons-cc4b804022e9), etc.
+
+> Attention : si vous partez sur Netlify, sachez qu'un bug vous empêchera d'ajouter simplement un site xxx.beta.gouv.fr, car le domaine de plus haut niveau beta.gouv.fr est lui-même hébergé sur Netlify. 
+
+   
