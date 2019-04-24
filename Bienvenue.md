@@ -120,6 +120,22 @@ Tu veux travailler dans les bureaux de Ségur ? Demande ton badge !
 - S'imprégner de la description qui en est faite sur [`beta.gouv.fr`](https://beta.gouv.fr/startups)
 - Rejoindre le ou les canaux de ta Startup dans Slack, identifiables par leur format : `startup-<nom de ta startup>[-<suffixe-optionnel>]`.
 
+## Onboarding en Batch
+**Proposition**
+On pense au batch suite à des loupés en 1 on 1
+Fréquence régulière : 1xpar mois -->10 pers MAX  avec 2 mentors
+Arrivée : 11h45
+12h : Standup
+13h : dej
+14h
+- Une partie "Choose your own adventure": 
+    - C'est quoi l'incubateur **aujourd'hui** (ça peut changer et les nouveaux arrivants sont encouragés à changer les choses qu'ils souhaitent changer)
+    -  Les rituels : Slack, stand-up, grand séminaire
+    - Niveaux d'engagement
+15h séminaite
+17h00  "Install party"  --> CMS, Github, adresse mail ...
+TEST : le 2 mai
+
 # Pour aller plus loin
 
 - Tu as un contrat directement avec la DINSIC (ou pour les plus anciens le SGMAP) ? Voici quelques conseils pour les [[contractuels DINSIC]].
