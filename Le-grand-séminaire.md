@@ -70,6 +70,25 @@ Pour y arriver, nous vous proposons de prendre la voiture de **Pierre**.
 
 Bonne route !☕🚘🏞
 ``` 
+### Les repas
+Etape 1 : Prévoir un menu qui peut se décliné en végé
+Etape 2 : Noter les quantités pour 5 personnes, puis multiplier par 10 (si on est 50)
+Etape 3 : Donner sa liste à la personne en chage des course. N'hésitez pas à mettre des photos des produits s'ils sont difficiles à trouver.
+Etape 4: Planifier le temps qu'il faut pour cuisiner.
+Etape 5: Proposer la préparation comme atelier du forum ouvert.
+
+Les plats proposés jusqu'ici : 
+- Chili sin/con carne
+- Curry de légume avec tofu fumé
+- Raclette 
+- Poulet à la sauce tomates
+- Granola
+- Pains maison
+- Cake au citron
+- Oeufs brouillés / Oeufs à la coque
+- Salades composées en buffet
+
+
 ## annexes
 
 mails pour le doodle
