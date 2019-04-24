@@ -120,29 +120,29 @@ Tu veux travailler dans les bureaux de Ségur ? Demande ton badge !
 - S'imprégner de la description qui en est faite sur [`beta.gouv.fr`](https://beta.gouv.fr/startups)
 - Rejoindre le ou les canaux de ta Startup dans Slack, identifiables par leur format : `startup-<nom de ta startup>[-<suffixe-optionnel>]`.
 
-## Onboarding en Batch
-**Proposition**
+## Onboarding en groupe
 
-On pense au batch suite à des loupés en 1 on 1
+_(Proposition: première session test : le 2 mai 2019)_
 
-Fréquence régulière : 1xpar mois -->10 pers MAX  avec 2 mentors
+On pense au batch suite à des loupés en 1 on 1.
 
-11h45 : Arrivée
-12h : Standup
-13h : dej
-14h
-- Une partie "Choose your own adventure": 
-    - C'est quoi l'incubateur **aujourd'hui** (ça peut changer et les nouveaux arrivants sont encouragés à changer les choses qu'ils souhaitent changer)
-    -  Les rituels : Slack, stand-up, grand séminaire
+Fréquence régulière : 1 fois par mois, 10 participants maximum et 2 mentors minimum
+
+* 11h45 : Arrivée
+* 12h : Standup
+* 13h : Déj
+* 14h :
+  - Une partie "Choose your own adventure": 
+    - C'est quoi l’incubateur **aujourd'hui** (ça peut changer et les nouveaux arrivants sont encouragés à changer les choses qu'ils souhaitent changer)
+    - Les rituels : Slack, stand-up, grand séminaire
     - Niveaux d'engagement
-15h séminaire
-17h00  "Install party"  --> CMS, Github, adresse mail ...
-TEST : le 2 mai
+* 15h Séminaire
+* 17h "Install party" (CMS, Github, adresse mail…)
 
 # Pour aller plus loin
 
 - Tu as un contrat directement avec la DINSIC (ou pour les plus anciens le SGMAP) ? Voici quelques conseils pour les [[contractuels DINSIC]].
-- Tu es indépendant ? Va voir [[la page qui t'est dédiée | Indépendants]].
+- Tu es indépendant ? Va voir [[la page qui t'est dédiée | Indépendants-OCTO-Technology]].
 - Tu es développeur·se ? Quelques infos sur les [[contraintes de développement | Développement-logiciel]].
 - Tu es stagiaire ? [Cette page](https://github.com/sgmap/beta.gouv.fr/wiki/Stagiaires) est pour toi.
 
