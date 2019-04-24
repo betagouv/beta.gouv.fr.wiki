@@ -122,7 +122,7 @@ Tu veux travailler dans les bureaux de Ségur ? Demande ton badge !
 
 ## Onboarding en groupe
 
-_(Proposition: première session test : le 2 mai 2019)_
+_(Proposition : première session test le 2 mai 2019)_
 
 On pense au batch suite à des loupés en 1 on 1.
 
