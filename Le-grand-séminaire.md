@@ -44,7 +44,34 @@ Etape 5 : Envoyer le smore avec les informations à etalab et incubateur et sur 
 Etape 6 : Relancer les personnes pour que roles soient remplis
 Etape 7 : Aller au séminaire !
 
+## Les apprentissages
+### Les transports
+4 options ont été explorées pour le moment:
+- Car
+- Train + car
+- Train + Velo
+- Voitures individuelles
+
+Emails pour les voitures
+Objet : [Grand Séminaire] Votre itinéraire
+
+```
+Hello !
+
+🙌Le grand séminaire, c'est le 24 et 25 octobre prochain !🙌
+
+Ça se passe au :
+
+1 Ferme de la Montagne, 02290 Ressons-le-Long
+
+Pour y arriver, nous vous proposons de prendre la voiture de **Pierre**.
+
+@conducteur·rice : A quelle station de métro pourrais-tu récupérer les passagers ? Et vers quelle heure ? ( L'idée est d'arriver sur place à 10h.)
+
+Bonne route !☕🚘🏞
+``` 
 ## annexes
+
 mails pour le doodle
 ```
 Chers tous,
