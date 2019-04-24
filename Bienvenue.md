@@ -122,9 +122,12 @@ Tu veux travailler dans les bureaux de Ségur ? Demande ton badge !
 
 ## Onboarding en Batch
 **Proposition**
+
 On pense au batch suite à des loupés en 1 on 1
+
 Fréquence régulière : 1xpar mois -->10 pers MAX  avec 2 mentors
-Arrivée : 11h45
+
+11h45 : Arrivée
 12h : Standup
 13h : dej
 14h
@@ -132,7 +135,7 @@ Arrivée : 11h45
     - C'est quoi l'incubateur **aujourd'hui** (ça peut changer et les nouveaux arrivants sont encouragés à changer les choses qu'ils souhaitent changer)
     -  Les rituels : Slack, stand-up, grand séminaire
     - Niveaux d'engagement
-15h séminaite
+15h séminaire
 17h00  "Install party"  --> CMS, Github, adresse mail ...
 TEST : le 2 mai
 
