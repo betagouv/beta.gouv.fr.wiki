@@ -36,13 +36,13 @@ Vous hésitez encore ? Posez toutes vos questions sur Slack, sur #tmp-grandsemin
 
 ## Préparation du grand séminaire
 
-Etape 1 : Un membre de la communauté porte le sujet lors d'un petit séminaire, généralement courant février ou septembre
-Etape 2 : Un doodle est partagé sur le slack et incubateur@beta.gouv.fr pour connaitre le nombre de participants pour plusieurs date. La date qui rassemble le plus de participants est choisie.
-Etape 3 : Trouver un lieu. Par le passé, nous sommes allées à l'hermitage et à la ferme de la montagne.
-Etape 4 : Créer un nouveau google doc qui contient les roles et le rsvp
-Etape 5 : Envoyer le smore avec les informations à etalab et incubateur et sur le slack.
-Etape 6 : Relancer les personnes pour que roles soient remplis
-Etape 7 : Aller au séminaire !
+* Etape 1 : Un membre de la communauté porte le sujet lors d'un petit séminaire, généralement courant février ou septembre
+* Etape 2 : Un doodle est partagé sur le slack et incubateur@beta.gouv.fr pour connaitre le nombre de participants pour plusieurs date. La date qui rassemble le plus de participants est choisie.
+* Etape 3 : Trouver un lieu. Par le passé, nous sommes allées à l'hermitage et à la ferme de la montagne.
+* Etape 4 : Créer un nouveau google doc qui contient les roles et le rsvp
+* Etape 5 : Envoyer le smore avec les informations à etalab et incubateur et sur le slack.
+* Etape 6 : Relancer les personnes pour que roles soient remplis
+* Etape 7 : Aller au séminaire !
 
 ## Les apprentissages
 ### Les transports
@@ -71,11 +71,11 @@ Pour y arriver, nous vous proposons de prendre la voiture de **Pierre**.
 Bonne route !☕🚘🏞
 ``` 
 ### Les repas
-Etape 1 : Prévoir un menu qui peut se décliné en végé
-Etape 2 : Noter les quantités pour 5 personnes, puis multiplier par 10 (si on est 50)
-Etape 3 : Donner sa liste à la personne en chage des course. N'hésitez pas à mettre des photos des produits s'ils sont difficiles à trouver.
-Etape 4: Planifier le temps qu'il faut pour cuisiner.
-Etape 5: Proposer la préparation comme atelier du forum ouvert.
+* Etape 1 : Prévoir un menu qui peut se décliné en végé
+* Etape 2 : Noter les quantités pour 5 personnes, puis multiplier par 10 (si on est 50)
+* Etape 3 : Donner sa liste à la personne en chage des course. N'hésitez pas à mettre des photos des produits s'ils sont difficiles à trouver.
+* Etape 4: Planifier le temps qu'il faut pour cuisiner.
+* Etape 5: Proposer la préparation comme atelier du forum ouvert.
 
 Les plats proposés jusqu'ici : 
 - Chili sin/con carne
