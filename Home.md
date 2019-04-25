@@ -30,6 +30,10 @@ Il s'agit d'un recueil de consensus, en perpétuelle évolution au gré des appr
   - [[Gérer son budget]]
 - Embauche ([:speech_balloon:`#incubateur-embauche`](https://startups-detat.slack.com/messages/incubateur-embauche) / :speech_balloon:`@Jihane`)
   - [[Entretien d'embauche]]
+- Emails
+   - [[ Boite emails | Administration#boîtes-mail ]]
+   - [[ Créé une liste de diffusion pour sa startup | Listes-de-diffusion#comment-créer-une-nouvelle-liste-de-diffusion]] (Par exemple contact@startup.beta.gouv.fr)
+   - [[Listes de diffusion]]
 - Formation
    - [Alpha](https://beta.gouv.fr/alpha/) ([:speech_balloon:`#incubateur-alpha`](https://startups-detat.slack.com/messages/incubateur-alpha/) / :speech_balloon:`@Jihane`)
 - Indépendant
