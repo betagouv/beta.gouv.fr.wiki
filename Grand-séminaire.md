@@ -80,12 +80,13 @@ La veille du Grand Séminaire, l'avant garde arrive sur les lieux et :
 * fait le tour du lieu avec l'hôte et vérifie les espaces disponibles pour les ateliers 
 * compte les couchages disponibles et leur emplacement (information à communiquer au _Lady Marmalade*_)
 * prépare un plan des lieux pour indiquer où sont les espaces disponibles 
+  * nommer les espaces intérieur et extérieur (la terrasse, la cuisine, la grotte, le salon, comme dans Cluedo quoi !)
 * prépare la signalétique pour indiquer comment se rendre aux espaces disponibles
 * aménage les espaces de travail (en y laissant notamment le matériel nécessaire - post-it, feuilles, marqueurs, paper board...)
 * aménage la salle de plénière (en mettant en rond autant de chaises que ne participants prévus)
 * prépare un panneau rappelant les règles d'un [forum ouvert](https://fr.wikipedia.org/wiki/M%C3%A9thodologie_Forum_Ouvert#M%C3%A9thode)
 * prépare un panneau rappelant le planning général du Grand Séminaire - en particulier les temps collectifs
-  * mettre les horaires sur des post-it pour que les people shaman puisse le faire évoluer facilement
+  * mettre les horaires sur des post-it pour que les _people shaman*_ puisse les faire évoluer facilement
 * prépare un grand panneau pour afficher l'ordre du jour des ateliers proposer par les participants
 
 > *ces rôles sont définis dans l'onglet "qui fait quoi" du google doc d'auto-organisation du Grand Séminaire.
