@@ -87,7 +87,7 @@ La veille du Grand Séminaire, l'avant garde arrive sur les lieux et :
 * prépare un panneau rappelant le planning général du Grand Séminaire - en particulier les temps collectifs
 * prépare un grand panneau pour afficher l'ordre du jour des ateliers proposer par les participants 
 
-> * ces rôles sont définis dans l'onglet "qui fait quoi" du tableau d'auto-organisation du Grand Séminaire.
+> *ces rôles sont définis dans l'onglet "qui fait quoi" du google doc d'auto-organisation du Grand Séminaire.
 
 ### Les repas
 * Etape 1 : Prévoir un menu qui peut se décliné en végé
