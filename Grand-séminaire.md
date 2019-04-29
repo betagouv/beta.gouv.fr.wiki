@@ -85,14 +85,15 @@ La veille du Grand Séminaire, l'avant garde arrive sur les lieux et :
 * aménage la salle de plénière (en mettant en rond autant de chaises que ne participants prévus)
 * prépare un panneau rappelant les règles d'un [forum ouvert](https://fr.wikipedia.org/wiki/M%C3%A9thodologie_Forum_Ouvert#M%C3%A9thode)
 * prépare un panneau rappelant le planning général du Grand Séminaire - en particulier les temps collectifs
-* prépare un grand panneau pour afficher l'ordre du jour des ateliers proposer par les participants 
+  * mettre les horaires sur des post-it pour que les people shaman puisse le faire évoluer facilement
+* prépare un grand panneau pour afficher l'ordre du jour des ateliers proposer par les participants
 
 > *ces rôles sont définis dans l'onglet "qui fait quoi" du google doc d'auto-organisation du Grand Séminaire.
 
 ### Les repas
 * Etape 1 : Prévoir un menu qui peut se décliné en végé
 * Etape 2 : Noter les quantités pour 5 personnes, puis multiplier par 10 (si on est 50)
-* Etape 3 : Donner sa liste à la personne en chage des course. N'hésitez pas à mettre des photos des produits s'ils sont difficiles à trouver.
+* Etape 3 : Donner sa liste à la personne en charge des course. N'hésitez pas à mettre des photos des produits s'ils sont difficiles à trouver.
 * Etape 4: Planifier le temps qu'il faut pour cuisiner.
 * Etape 5: Proposer la préparation comme atelier du forum ouvert.
 
