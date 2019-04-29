@@ -11,7 +11,7 @@ https://docs.google.com/spreadsheets/d/1E00VFIZee20S5Ceq241aSUgu42IqKHKh_AxNt1ZB
 
 Tous les 6 mois, la communauté beta.gouv.fr propose à l’ensemble des personnes intervenants sur des Startups d’État ou dans des incubateurs de se réunir pendant 2 jours à l’air frais.
 
-Il concerne tous les incubateurs et tout bétagouv.
+Il concerne tous les incubateurs et tout betagouv.
 
 Il a pour objectif de : 
 - Créer du capital social entre les membres de la communauté
@@ -70,6 +70,25 @@ Pour y arriver, nous vous proposons de prendre la voiture de **Pierre**.
 
 Bonne route !☕🚘🏞
 ``` 
+
+### L'avant garde
+Une petite équipe arrive sur les lieux du Grand Séminaire avant le reste de la troupe. Sa mission est de s'assurer que tout soit prêt pour que le Grand Séminaire se déroule au mieux.
+
+La veille du Grand Séminaire, l'avant garde arrive sur les lieux et : 
+* apporte les courses (dont la liste a été définie par les _food masters*_ et les achats réalisés par le _food supplier*_) 
+* apporte le matériel (prévu par le _post-it hipster*_)
+* fait le tour du lieu avec l'hôte et vérifie les espaces disponibles pour les ateliers 
+* compte les couchages disponibles et leur emplacement (information à communiquer au _Lady Marmalade*_)
+* prépare un plan des lieux pour indiquer où sont les espaces disponibles 
+* prépare la signalétique pour indiquer comment se rendre aux espaces disponibles
+* aménage les espaces de travail (en y laissant notamment le matériel nécessaire - post-it, feuilles, marqueurs, paper board...)
+* aménage la salle de plénière (en mettant en rond autant de chaises que ne participants prévus)
+* prépare un panneau rappelant les règles d'un [forum ouvert](https://fr.wikipedia.org/wiki/M%C3%A9thodologie_Forum_Ouvert#M%C3%A9thode)
+* prépare un panneau rappelant le planning général du Grand Séminaire - en particulier les temps collectifs
+* prépare un grand panneau pour afficher l'ordre du jour des ateliers proposer par les participants 
+
+> * ces rôles sont définis dans l'onglet "qui fait quoi" du tableau d'auto-organisation du Grand Séminaire.
+
 ### Les repas
 * Etape 1 : Prévoir un menu qui peut se décliné en végé
 * Etape 2 : Noter les quantités pour 5 personnes, puis multiplier par 10 (si on est 50)
