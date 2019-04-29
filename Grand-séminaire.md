@@ -82,6 +82,7 @@ La veille du Grand Séminaire, l'avant garde arrive sur les lieux et :
 * prépare un plan des lieux pour indiquer où sont les espaces disponibles 
   * nommer les espaces intérieur et extérieur (la terrasse, la cuisine, la grotte, le salon, comme dans Cluedo quoi !)
 * prépare la signalétique pour indiquer comment se rendre aux espaces disponibles
+  * vous pouvez utiliser des codes couleurs. Privilégier la pate à fixe au scotch pour accrocher aux murs et portes
 * aménage les espaces de travail (en y laissant notamment le matériel nécessaire - post-it, feuilles, marqueurs, paper board...)
 * aménage la salle de plénière (en mettant en rond autant de chaises que ne participants prévus)
 * prépare un panneau rappelant les règles d'un [forum ouvert](https://fr.wikipedia.org/wiki/M%C3%A9thodologie_Forum_Ouvert#M%C3%A9thode)
