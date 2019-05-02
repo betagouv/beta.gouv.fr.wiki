@@ -46,6 +46,7 @@ Pour accéder au compte Mailjet le modèle est celui de la délégation, on va t
 Ont les accès:
 - @hussardnum
 - @hela
+- @julien
 
 ### Validation de l’expéditeur
 
@@ -95,7 +96,7 @@ Ont les accès:
 
 # Autres ressources partagées
 
-## Gitlab **(déprécié?)**
+## Gitlab
 
 Aller [Gitlab](https://gitlab.incubateur.net)
 
