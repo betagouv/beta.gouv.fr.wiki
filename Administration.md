@@ -26,11 +26,7 @@ Les évènements communs à tout l'incubateur sont référencés sur un [agenda 
 Boîtes mail
 -----------
 
-Les membres des Startups peuvent obtenir une boîte mail de type `prenom.nom@beta.gouv.fr`. Pour la créer, suivez la [documentation d'OVH](https://www.ovh.com/fr/g1343.creation-adresse-e-mail). Si vous n'avez pas les droits d'accès, demandez-les dans [🔒`#incubateur-secretaria`](https://startups-detat.slack.com/messages/incubateur-secretaria/) sur Slack.
-
-### Redirections
-
-Certains membres choisissent de gérer leur mails `@beta.gouv.fr` via une redirection vers un autre adresse email. Pour la mettre en place, **après avoir créé un compte mail** en suivant la documentation ci-dessus, créez une redirection en suivant la [documentation d'OVH](https://docs.ovh.com/fr/fr/web/emails/guide-des-redirections-emails/). Attention, il est important de créer un vrai compte mail sur ovh en plus de la redirection : sinon il sera impossible d'envoyer des mails depuis l'adresse `@beta.gouv.fr`.
+Les membres des Startups peuvent obtenir une boîte mail de type `prenom.nom@beta.gouv.fr`. Pour l'obtenir, renseignez-vous sur la page [Marrainage](https://github.com/betagouv/beta.gouv.fr/wiki/Marrainage).
 
 
 #### <a name="configuration-gmail"></a>Envoi de mails `@beta.gouv.fr` depuis gmail
