@@ -19,6 +19,7 @@ Idéalement, évitons de prévoir le prochain club intrapreneur en même temps q
 
 ## Quelques outils à partager entre intrapreneur 
 [Modèle de fiche poste "Intrapreneur de startup d'Etat"](https://github.com/betagouv/beta.gouv.fr/files/3069081/Fiche.poste.Intrapreneur.startup.d.Etat.VBETA.docx)
+[Toutes les conventions et avenants des SE](https://www.data.gouv.fr/fr/datasets/conventions-de-partenariat/)
 
 ## certification des intrapreneurs : 
 
