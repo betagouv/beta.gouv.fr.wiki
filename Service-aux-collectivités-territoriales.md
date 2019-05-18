@@ -10,11 +10,12 @@ En corollaire, nous ne sommes pas de bons interlocuteurs pour produire des sché
 
 Vous voulez agir dès demain matin ? Diffusez dans votre entourage les Startups d’État les plus pertinentes dans votre contexte :
 * Sensibiliser les fonctions achat à l’utilisation plus massive des [Marchés Publics Simplifiés](https://mps.apientreprise.fr/).
-* Sensibiliser vos missions locales et vos structures concernées par le retour à l’emploi (missions locales, maisons de l’emploi…) à [La Bonne Boîte](http://labonneboite.pole-emploi.fr/) et à [La Bonne Formation](http://labonneformation.pole-emploi.fr/).
+* Sensibiliser vos missions locales et vos structures concernées par le retour à l’emploi (missions locales, maisons de l’emploi…) à [La Bonne Boîte](http://labonneboite.pole-emploi.fr/), à [La Bonne Formation](http://labonneformation.pole-emploi.fr/) et à la recherche rapide de job sans CV avec [Maintenant](https://maintenant.pole-emploi.fr/).
 * Sensibiliser vos structures d’accueil social (CCAS…) à [Mes Aides](https://mes-aides.gouv.fr/) et intégrer vos aides sociales extra-légales en mobilisant un informaticien de la collectivité pendant quelques jours. Grâce à [A+](https://beta.gouv.fr/startups/aplus.html), décloisonnez vos services publics locaux pour résoudre tous les blocages administratifs.
+* Dématérialisez en quelques minutes n'importe quelle démarche administrative de la collectivité avec [Démarches Simplifiées](https://www.demarches-simplifiees.fr/)
 * Lutter contre l'illectronisme, améliorer les compétences numériques avec [PIX](https://pix.fr)
 * Développer le [co-voiturage](http://covoiturage.beta.gouv.fr/) sur votre territoire
-* Information géographique, végétalisation urbaine, inscriptions au collège, éducation artistique & culturelle, rénovation… jetez un œil à [nos autres produits](https://beta.gouv.fr/startups/) !
+* Information géographique, végétalisation urbaine, inscriptions au collège, éducation artistique & culturelle, rénovation d'habitat … jetez un œil à [nos autres produits](https://beta.gouv.fr/startups/) !
 
 Mettre en place ces outils localement ne réclame que quelques heures de travail. Pourtant, et vous le verrez, ce n'est pas si simple de rompre une habitude. Nous pouvons vous aider à obtenir des résultats rapidement.
 
