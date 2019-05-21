@@ -36,7 +36,9 @@ Consulte la page dédié aux marrainages [ici](Marrainage).
 
 > Tu seras automatiquement ajouté à l'organisation Github. Si ce n'est pas le cas, demande à ton·ta marrain·e une invitation pour rejoindre l'organisation [betagouv](https://github.com/orgs/betagouv/teams) et sur la team [beta.gouv.fr](https://github.com/orgs/betagouv/teams/beta-gouv-fr).
 
-# Compte email (Faire sa fiche sur Github avant)
+# Compte email
+
+_Avez-vous bien suivi les étapes pour créé la fiche sur beta.gouv.fr en passant par Github ? Si ce n'est pas le cas, vous ne pourrez pas créer l'adresse email._
 
 - Ton·ta marrain·e pourra [te créer une adresse mail @beta.gouv.fr](https://secretariat-beta.herokuapp.com), il faudra lui communiquer une adresse email pour pouvoir recevoir tes identifiants.
 
