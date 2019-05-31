@@ -19,8 +19,8 @@ Pour éviter de genrer les outils et les rendre ainsi plus inclusifs, construise
 
 Vous pouvez par exemple expliciter le sujet, en utilisant des termes génériques ([épicènes](https://fr.wikipedia.org/wiki/Épicène)) tels que « personne ».
 
-En désespoir de cause, faites apparaître les formulations masculines et féminines dans la même phrase, comme le classique « né(e) en ».
-Cependant, pour fluidifier la lecture, plutôt que des parenthèses, utilisez le [point médian](https://fr.wikipedia.org/wiki/Point_médian#Utilisation_dans_le_langage_non_sexiste) : `·` (`U+00B7`, raccourci sous macOS : `⎇⇧F`).
+En désespoir de cause, faites apparaître les formulations masculines et féminines dans la même phrase, comme le classique « né(e) en » ou le [point médian](https://fr.wikipedia.org/wiki/Point_médian#Utilisation_dans_le_langage_non_sexiste) : « né·e ». 
+Cependant, pour simplifier la lecture, plutôt que des parenthèses ou le point médian, indiquer les deux genre pour les noms ( par exemple: "les salariées et les salariés") ou utiliser des formulations verbales (Par exemple :  « leur rôle : responsable de produit, informaticien·ne, coach, designer, chargé·e de développement,… » devient « leur rôle : porter un produit, développer, coacher, designer, déployer,… » ).
 
 > Pour en savoir plus, le [Haut Conseil à l’Égalité entre les femmes et les hommes](http://www.haut-conseil-egalite.gouv.fr/) a élaboré un [Guide pratique pour une communication publique sans stéréotype de sexe](http://www.haut-conseil-egalite.gouv.fr/IMG/pdf/hcefh__guide_pratique_com_sans_stereo-_vf-_2015_11_05.pdf).
 
