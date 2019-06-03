@@ -60,7 +60,7 @@ De façon générale, mettre l'adresse `compta` en copie de tous les mails conte
 
 ## Lorsque c'est trop compliqué : la caisse blanche
 
-Une facilité de paiement est fournie sur la base de 4% de l'achat des prestations de coaching. Cette CB est à disposition auprès de l'équipe compta@beta.gouv.fr. Les achats réalisés sur la caisse blanche sont validés en séminaire ou sur le Slack puisqu'il s'agit d'une ressource partagée. La facture doit être éditée au nom de :
+Une facilité de paiement est fournie sur la base de 4% de l'achat des prestations de coaching. Cette CB est à disposition auprès de l'équipe compta@beta.gouv.fr. Les achats réalisés sur la caisse blanche sont validés en séminaire ou sur le Slack  [🔒`#incubateur-secretaria`] en indiquant l'objet et prix (https://startups-detat.slack.com/messages/incubateur-secretaria/) (mettre Pierre `@pepe2z` en cc) puisqu'il s'agit d'une ressource partagée. La facture doit être éditée au nom de :
 
 Informatique Conviviale Conseil
 58 rue de Romainville 
@@ -70,5 +70,7 @@ TVA : FR 64 809695166
 et transmise à compta@pezziardi.net. La prestation peut être payée 
 * __ex-ante__ par CB : demander les codes par SMS au détenteur de la carte et effacez ces codes une fois réglé. Attention, un paiement en ligne 3D Secure va nécessiter une confirmation SMS au détenteur, assurez-vous qu'il est disponible lors de l'acte de paiement.
 * __ex-post__ par virement : demandez un RIB/IBAN au fournisseur et annoncez un règlement en moins de 30 jours.
+
+Si vous voulez faire livrer à Ségur: `DINSIC - Beta.gouv.fr - Bureau 5.515 / 5 avenue de saxe / 75007 - Paris` (vous pouvez adapter le numéro du bureau). Sinon il suffit de passer au service Colis (au RDC, au lieu de prendre l'ascenseur A: continuer dans le couloir jusqu'au niveau de la porte extérieur, il y a des petits escaliers juste avant, c'est le dernier bureau sur la droite)
 
 Informatique Conviviale Conseil met à disposition ce relevé de dépenses et reverse à la DINSIC l'éventuel trop plein en fin de prestation.
