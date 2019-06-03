@@ -63,16 +63,3 @@ La réponse ne sera pas nécessairement positive: l'intention sous-jacente est d
 
 Il est bien évidemment hors de question de transmettre la clé et le mot de passe par le même canal. Le mot de passe ne doit **jamais** être transmis par écrit, uniquement à l'oral (en direct ou par téléphone), et la clé devrait être transmise uniquement par transfert physique (clé USB…). Si vous n'avez pas le choix et devez la transmettre par un moyen électronique, chiffrez-la avant de la transmettre.
 
-Caisse blanche
---------------
-
-La caisse blanche permet de faire des achats pour l'incubateur.
-1. Faire une demande d'utilisation de la caisse blanche dans [🔒`#incubateur-secretaria`] en indiquant l'objet et prix (https://startups-detat.slack.com/messages/incubateur-secretaria/) (mettre Pierre `@pepe2z` en cc)
-2. Une fois ok, demander le numéro de carte à Pierre `@pepe2z`
-3. Pour l'adresse de facturation, utilisez `Informatique conviviale conseil 58 rue de Romainville 93260 LES LILAS`
-4. Si vous voulez faire livrer à Ségur: `DINSIC - Beta.gouv.fr - Bureau 5.515 / 5 avenue de saxe / 75007 - Paris` (vous pouvez adapter le numéro du bureau)
-5. Après la dépense effectué: publiez le montant dépensé sur [🔒`#incubateur-secretaria`](https://startups-detat.slack.com/messages/incubateur-secretaria/)  : `[caisse blanche] Imprimante laser monochrome et toners 264€ TTC`
-6. Envoyez la facture à Pierre `pierre[_AT_]beta.gouv.fr`, mettre comme sujet `[caisse blanche] Imprimante laser monochrome et toners : 264€ TTC `
-
-Note :
-- Pour les livraisons, ne pas oublier le numéro de bureau. Sinon il suffit de passer au service Colis (au RDC, au lieu de prendre l'ascenseur A: continuer dans le couloir jusqu'au niveau de la porte extérieur, il y a des petits escaliers juste avant, c'est le dernier bureau sur la droite)
