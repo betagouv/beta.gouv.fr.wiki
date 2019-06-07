@@ -20,6 +20,9 @@ pose ainsi problème. Matti Schneider, un ancien de la communauté beta.gouv.fr,
 >
 >« Produire rapidement et durablement des outils numériques qui améliorent le service public », c’est très bien. Ou « Les Startups d’État, un moyen de construire des produits numériques qui améliorent le service public ».
 
+Et une citation d'Hela Ghariani : 
+> Partir d’un problème précis identifié sur le terrain, construire une équipe animée et motivée pour le résoudre et avancer pas à pas pour construire la solution et sa stratégie de déploiement. 
+
 ## Parler de nos résultats plutôt que de nos moyens
 
 Une bonne manière de présenter beta.gouv.fr, c'est d'insister sur l'impact de nos réalisations plutôt que de la méthode.
