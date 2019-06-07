@@ -12,7 +12,7 @@ Ainsi l'expression :
 
 > ##### Méthode « startup d’État », la nouvelle manière de construire les projets de l’administration
 
-pose ainsi problème. Matti Schneider, un ancien de la communauté beta.gouv.fr, l'expliquait déjà en 2016 pourquoi, en espérant que cela guidera de futurs points rédactionnels : 
+pose ainsi problème. Matti Schneider, un ancien de la communauté beta.gouv.fr, expliquait déjà en 2016 pourquoi, en espérant que cela guidera de futurs points rédactionnels : 
 
 >1. Ce n’est pas la nouvelle manière de construire mais une manière, qui ne doit surtout pas être perçue par des acteurs publics comme le moyen d’être hype sans se remettre en question. Ce n’est pas une évolution naturelle de tous les projets administratifs avec une part de numérique, mais une possibilité de construire de manière exploratoire un service encore inconnu. On reçoit déjà assez de demandes mal qualifiées comme ça, il faut limiter notre exposition.
 >2. Ce ne sont pas des projets mais des produits, ou éventuellement des services numériques. C’est très important : un projet a un début et une fin connues, un produit vivra et évoluera en permanence. On est sur un changement de pensée majeur pour l’administration. La notion de service est encore plus lointaine, et c’est peut-être même un peu tôt pour l’introduire, mais on peut faire le lien avec service public numérique.
@@ -30,7 +30,7 @@ Une bonne manière de présenter beta.gouv.fr, c'est d'insister sur l'impact de 
 Ainsi, nous construisons des services publics numériques qui peuvent : 
 - Simplifier la vie des usagers (parents d'élèves et intendants grâce à [Dossiersco](https://beta.gouv.fr/startups/dossiersco.html), entreprises grâce à Mon-entreprise.fr, agents publics grâce à [Zam](https://beta.gouv.fr/startups/zam.html)) ;
 - Rendre des politiques publiques plus efficaces grâce au levier du numérique (la lutte contre le non-recours grâce à mes-aides.gouv.fr, l'aide aux entreprises en difficulté grâce à Signaux Faibles) ;
-- Construire des politiques publiques nouvelles dans des champs que la puisance publique n'avait pas investi jusqu'à présent (le développement du covoiturage avec le [registre de preuve de covoiturage](http://covoiturage.beta.gouv.fr/), l'amélioration des compétences numériques grâce à Pix.fr)
+- Construire des politiques publiques nouvelles dans des champs que la puissance publique n'avait pas investi jusqu'à présent (le développement du covoiturage avec le [registre de preuve de covoiturage](http://covoiturage.beta.gouv.fr/), l'amélioration des compétences numériques grâce à Pix.fr)
 
 L'impact réel de ces services numériques est en général mis à jour sur une page *url_startup/stats*. Exemple : pix.fr/stats.
 
