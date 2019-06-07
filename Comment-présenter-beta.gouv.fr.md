@@ -48,7 +48,7 @@ beta.gouv.fr est un réseau au carrefour du monde du numérique (startups, commu
 
 Il est souvent tentant d'adopter le langage de ces mondes (multiplier les acronymes administratifs obscurs, discuter "open innovation", "méthodes agiles", "hackathon", "disruption") parce qu'ils sont à la mode ou qu'ils sont confortables dans une logique d'entresoi. 
 
-Ces habitudes de langage, souvent confortables en interne, nuisent cependant à l'objectif que nous poursuivons (améliorer le service public de l'intérieur grâce au levier du numérique) principalement à deux titres : 
+Ces habitudes de langage nuisent cependant à l'objectif que nous poursuivons (améliorer le service public de l'intérieur grâce au levier du numérique) principalement à deux titres : 
 - elles complexifient la compréhension de ce que l'on fait par notre public (les administrations que nous accompagnons, le grand public que nous essayons d'aider, etc) et, en conséquence, ralentit la diffusion des savoirs et des bonnes pratiques ;
 - elles diluent notre message dans un flot d'expressions souvent truffées d'anglicisme "à la mode", soi-disant "dans l'air du temps" mais souvent perçues comme ridicules voire excluantes, alors que la langue française permet très bien d'exprimer nos idées de manière claire et intelligible par tous.
 
