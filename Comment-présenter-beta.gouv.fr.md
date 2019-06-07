@@ -6,7 +6,7 @@ L'expression "Startup d'État" a été employée pour la première fois en 2013,
 
 Le plus souvent, la "Startup d'État" n'a pas de personnalité juridique. Il s'agit simplement d'une équipe en charge de résoudre un problème, hébergée au sein de l'État, qui utilise un certain nombre d'éléments de méthodes, d'outils, de pratiques développées par les entreprises du numérique, et notamment par les startups privées, pour apporter le maximum de valeur aux usagers. 
 
-Pour mieux faire comprendre tout cela, il est possible d'éviter de parler de "Startup d'État" pour désigner les services développés, mais de privilégier l'expression "approche Startup d'État". (Avec la majuscule à Startup d’Étatn qui signifie qu’on introduit un concept entier, par opposition à startup d’État, qui laisse entendre que c’est une startup de l’État, avec toutes les questions de statut moral ; c’est comme les guillemets, mais sans l’aspect dépréciatif). 
+Pour mieux faire comprendre tout cela, il est possible d'éviter de parler de "Startup d'État" pour désigner les services développés, mais de privilégier l'expression "approche Startup d'État". (Avec la majuscule à Startup d’État qui signifie qu’on introduit un concept entier, par opposition à startup d’État, qui laisse entendre que c’est une startup de l’État, avec toutes les questions de statut moral ; c’est comme les guillemets, mais sans l’aspect dépréciatif). 
 
 Ainsi l'expression : 
 
