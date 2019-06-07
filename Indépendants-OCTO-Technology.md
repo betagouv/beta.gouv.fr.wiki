@@ -34,8 +34,8 @@ Pour toute demande sur les conditions de votre intervention, vous pouvez contact
 	* Elise Martin - Business Manager - emartin@octo.com - 06 32 16 25 52
 - Administratif et financier :
 	* Envoi de facture : soustraitance@octo.com (y compris Fati et Diariata)
-        * Questions relatives au statut d’une facture : ap.france.support@accenture.com ou par téléphone au 0800-919-690 (ligne gratuite en France)
-        * Suivi de règlement de facture : https://eme.mysupplierportal.com/ACC/Pages/UI/Login.aspx
+	* Questions relatives au statut d’une facture : ap.france.support@accenture.com ou par téléphone au 0800-919-690 (ligne gratuite en France)
+	* Suivi de règlement de facture : https://eme.mysupplierportal.com/ACC/Pages/UI/Login.aspx
 
 Channel sur le Slack beta.gouv.fr : #incubateur-indép-octo
 
