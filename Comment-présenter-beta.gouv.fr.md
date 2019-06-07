@@ -53,7 +53,7 @@ Ces habitudes de langage, souvent confortables en interne, nuisent cependant à 
 - elles diluent notre message dans un flot d'expressions souvent truffées d'anglicisme "à la mode", soi-disant "dans l'air du temps" mais souvent perçues comme ridicules voire excluantes, alors que la langue française permet très bien d'exprimer nos idées de manière claire et intelligible par tous.
 
 Voici quelques exemples non exhaustifs d'expressions issues de la "culture startup" à éviter, avec à chaque fois des suggestions d'améliorations : 
-- "Hackathon", "openlab", "datathon"  => "rencontre publique", "rencontre ouverte", "atelier
+- "Hackathon", "openlab", "datathon"  => "rencontre publique", "rencontre ouverte", "atelier de co-construction"
 - "Méthodologies agiles", "lean" => "développement au plus près des besoins des usagers"
 - "Pivoter" => "apprendre de ses erreurs"
 - "Pitcher" => "présenter brièvement"
