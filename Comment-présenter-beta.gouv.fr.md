@@ -1,7 +1,3 @@
-Comment parler de beta.gouv.fr
-==============================
-
-- - - -
 ## "Startup d'État" ?
 
 => En résumé : "Startup d'État" est à considérer comme une marque ou une approche.
