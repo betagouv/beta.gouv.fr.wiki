@@ -29,7 +29,7 @@ Une bonne manière de présenter beta.gouv.fr, c'est d'insister sur l'impact de 
 
 Ainsi, nous construisons des services publics numériques qui peuvent : 
 - Simplifier la vie des usagers (parents d'élèves et intendants grâce à [Dossiersco](https://beta.gouv.fr/startups/dossiersco.html), entreprises grâce à Mon-entreprise.fr, agents publics grâce à [Zam](https://beta.gouv.fr/startups/zam.html)) ;
-- Rendre des politiques publiques plus efficaces grâce au levier du numérique (la lutte contre le non-recours grâce à mes-aides.gouv.fr, l'aide aux entreprises en difficulté grâce à Signaux Faibles) ;
+- Rendre des politiques publiques plus efficaces grâce au levier du numérique (la lutte contre le non-recours grâce à [mes-aides.gouv.fr](https://mes-aides.gouv.fr/), l'aide aux entreprises en difficulté grâce à Signaux Faibles) ;
 - Construire des politiques publiques nouvelles dans des champs que la puissance publique n'avait pas investi jusqu'à présent (le développement du covoiturage avec le [registre de preuve de covoiturage](http://covoiturage.beta.gouv.fr/), l'amélioration des compétences numériques grâce à Pix.fr)
 
 L'impact réel de ces services numériques est en général mis à jour sur une page *url_startup/stats*. Exemple : pix.fr/stats.
