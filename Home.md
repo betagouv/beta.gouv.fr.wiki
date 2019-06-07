@@ -21,7 +21,7 @@ Il s'agit d'un recueil de consensus, en perpétuelle évolution au gré des appr
 - Communication ([:speech_balloon:`#incubateur-com`](https://startups-detat.slack.com/messages/incubateur-com))
   - [`Agenda Google Calendar Partagé`](https://calendar.google.com/calendar/embed?src=0ieonqap1r5jeal5ugeuhoovlg%40group.calendar.google.com&ctz=Europe/Paris) (Obtenir les droits de l'agenda public de l'incubateur sur [:speech_balloon:`#incubateur-secretaria`](https://startups-detat.slack.com/messages/incubateur-secretaria))
   - Communication live sur [:speech_balloon:`#incubateur-live`](https://startups-detat.slack.com/messages/incubateur-live)
-  - [[Comment parler de l'Incubateur | comment présenter]] ?
+  - [[Comment parler de l'Incubateur | comment présenter beta.gouv.fr]] ?
   - [[identité visuelle | identite visuelle]]
   - Kifs [:speech_balloon:`#incubateur-kifs`](https://startups-detat.slack.com/messages/incubateur-kifs)
   - [[Standup]] - Revu des projets tous les mercredis de 12 h à 12 h 30 à Ségur
