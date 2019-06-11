@@ -4,7 +4,7 @@ Cette page a été réalisée sur la base de nos retours d'expériences pour aid
 
 => En résumé : Startup d'État est à considérer comme une marque ou une approche.
 
-L'expression Startup d'État a été employée pour la première fois en 2013, avec pour objectif d'intriguer, de provoquer la conversation. Elle prête toutefois à confusion : qu'est-ce qu'une Startup d'État ? Est-ce une entreprise privée financée par des fonds publics ? (réponse : non.) Quel est son statut juridique ?
+L'expression Startup d'État a été employée pour la première fois en 2013, avec pour objectif d'intriguer, de susciter la conversation par cette oxymore. Elle prête toutefois à confusion : qu'est-ce qu'une Startup d'État ? Est-ce une entreprise privée financée par des fonds publics ? (réponse : non.) Quel est son statut juridique ?
 
 Le plus souvent, la Startup d'État n'a pas de personnalité juridique. Il s'agit simplement d'une équipe en charge de résoudre un problème, hébergée au sein de l'État, qui utilise un certain nombre d'éléments de méthodes, d'outils, de pratiques développées par les entreprises du numérique. L'objectif est toujours d'apporter le maximum de valeur aux usagers, en résolvant des problèmes concrets. 
 
