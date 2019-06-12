@@ -54,7 +54,3 @@ Pour fond noir :
 [SVG compressé](images/marianne.svg)
 
 Attention, la Marianne appartient au [SIG](http://www.gouvernement.fr/service-d-information-du-gouvernement-sig). Ne pas l'utiliser sans discussion interne.
-
-### Logo OpenFisca
-
-Stocké et hotlinkable depuis [`openfisca/openfisca-web-site`](https://github.com/openfisca/openfisca-web-site/tree/master/openfisca_web_site/static/hotlinks).
