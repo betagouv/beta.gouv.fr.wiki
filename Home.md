@@ -22,9 +22,9 @@ Il s'agit d'un recueil de consensus, en perpétuelle évolution au gré des appr
   - [`Agenda Google Calendar Partagé`](https://calendar.google.com/calendar/embed?src=0ieonqap1r5jeal5ugeuhoovlg%40group.calendar.google.com&ctz=Europe/Paris) (Obtenir les droits de l'agenda public de l'incubateur sur [:speech_balloon:`#incubateur-secretaria`](https://startups-detat.slack.com/messages/incubateur-secretaria))
   - Communication live sur [:speech_balloon:`#incubateur-live`](https://startups-detat.slack.com/messages/incubateur-live)
   - [[Comment parler de l'Incubateur | comment présenter beta.gouv.fr]] ?
-  - [[identité visuelle | identite visuelle]]
+  - [[identité visuelle | Identite-visuelle---Logo---Image]]
   - Kifs [:speech_balloon:`#incubateur-kifs`](https://startups-detat.slack.com/messages/incubateur-kifs)
-  - [[Standup]] - Revu des projets tous les mercredis de 12 h à 12 h 30 à Ségur
+  - [[Stand-up]] - Revu des projets tous les mercredis de 12 h à 12 h 30 à Ségur
 - Compta ([:speech_balloon:`#incubateur-compta`](https://startups-detat.slack.com/messages/incubateur-compta) / :speech_balloon:`@hela` / :speech_balloon:`@guillett` )
   - [[Etablir une convention de partenariat]]
   - [[Gérer son budget]]
