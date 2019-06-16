@@ -109,8 +109,44 @@ Support:
 
 Un certain nombre de startups utilisent des services de déploiement facile de sites Web pour éviter d'avoir à gérer un serveur complet. 
 
-L'étape la plus simple est d'utiliser les Github pages, mais d'autres services comme Netlify ou Zeit permettent d'aller beaucoup plus loin : déploiement automatique des PR github (fortement recommandé), HTTPS automatique, [lambdas](https://hackernoon.com/what-is-serverless-architecture-what-are-its-pros-and-cons-cc4b804022e9), etc.
+## Hébergement d'un site statique
+
+Voici des hébergements simple pour un site statique : 
+- AlwaysData (Francais, offre gratuite de 100mo)
+- Github page (Américains, offre gratuite)
+- Netlify (Américains, offre gratuite, hébergé sur AWS)
+- Zeit (Américains, offre gratuite, hébergé sur AWS)
+
+> Netlify et Zeit permettent d'aller beaucoup plus loin : déploiement automatique des PR github (fortement recommandé), HTTPS automatique, [lambdas](https://hackernoon.com/what-is-serverless-architecture-what-are-its-pros-and-cons-cc4b804022e9), etc.
 
 > Attention : si vous partez sur Netlify, sachez qu'un bug vous empêchera d'ajouter simplement un site xxx.beta.gouv.fr, car le domaine de plus haut niveau beta.gouv.fr est lui-même hébergé sur Netlify. 
 
-   
+## Recommandations d'hébergement simplifié d'une application
+
+Il existe des hébergeurs qui automatisent la mise en prod de votre application et gère la base de donnée.
+Ils sont recommandé pour le lancement d'une startup d'état (**Ne perdez pas du temps avec de l'ops** : concentrez-vous sur le produit).
+Voici une liste d'hébergeur permettant d'héberger simplement une application : (non exhaustive) 
+- Clever Cloud (Français)
+- Heroku (Américain, propose d'un offre gratuite utile pour des applications de tests)
+- Scalingo (Français, propose une offre pour les startups d'état : 100€/mois pendant 6 mois)
+
+> Pour ces hébergeurs vous devez respecter certaines normes, comme la configuration par les variables d'environnement (ce qui est toujours bon à faire, aller faire un tour sur les [The Twelve-factor app](https://12factor.net/)). 
+
+> Eviter de persister des fichiers avec l'app (les mettre dans un stockage objet par exemple, ils en fournissent en générale). En respectant ces normes, vous gagnez : auto-scaling, gestion des backup automatiques, redémarrage de l'app en cas de crash, déploiement avec un push, mise à jour de sécurité des systèmes d'exploitation.
+
+> On ne cite pas ici les offres comme AWS Elastic Beanstalk ou Kubernetes managé par OVH, car ces 2 hébergeurs ont des offres plus avancé mais cela inclut plus de complexité.
+
+## Recommandations d'hébergement d'un application en mode IaaS
+
+Voici des recommandations d'hébergeur permettant de louer machine virtuel ou serveur.
+- AlwaysData : Français, propose une offre d'hébergement mutualisé multi-languages aussi, ainsi que les emails et les DNS (domaine de second niveau)
+- AWS : Américain, services très varié autour de machine virtuel, propose une offre de 2000$ pour les startups d'état
+- OVH : Français, services très varié de machine virtuel, bare-metal, base de donnée managé, emails et DNS (commence à faire de l'orchestration avec kubernetes, on pourra bientôt le classer en simple)
+- Scaleway : Français, services très varié de machine virtuel, bare-metal, base de donnée managé, emails et DNS (et bientôt kubernetes manager)
+
+> Choisissez l'hébergement en fonction des critères pour la start-up : 
+> - Est-ce que je garde les données en France ? (en général, c'est recommandé pour votre prod mais pour votre environnement de demo, c'est moins sensible)
+> - Quel est la confidentialité de mes données ? (quand on se lance, au début on n'a pas ou peu de données)
+> - Quel est le coût ? (tu as un coût, une journée dev peut équivaloir à 1 an d'hébergement sur certains de ces services: **si ça te fais gagner du temps, tu peux payer l'hébergement plus cher**)
+
+
