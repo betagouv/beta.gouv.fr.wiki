@@ -140,9 +140,9 @@ Voici une liste d'hébergeur permettant d'héberger simplement une application :
 
 Voici des recommandations d'hébergeur permettant de louer machine virtuel ou serveur.
 - AlwaysData : Français, propose une offre d'hébergement mutualisé multi-languages aussi, ainsi que les emails et les DNS (domaine de second niveau)
-- AWS : Américain, services très varié autour de machine virtuel, propose une offre de 2000$ pour les startups d'état
-- OVH : Français, services très varié de machine virtuel, bare-metal, base de donnée managé, emails et DNS (commence à faire de l'orchestration avec kubernetes, on pourra bientôt le classer en simple)
-- Scaleway : Français, services très varié de machine virtuel, bare-metal, base de donnée managé, emails et DNS (et bientôt kubernetes manager)
+- AWS : Américain, services très variés autour de machines virtuelles, propose une offre de 2000$ pour les startups d'état
+- OVH : Français, services très variés de machines virtuelles, bare-metal, base de donnée managé, emails et DNS (commence à faire de l'orchestration avec kubernetes, on pourra bientôt le classer en simple)
+- Scaleway / Online : Français, services très variés de machines virtuelles, bare-metal, base de données managées, emails et DNS (et bientôt kubernetes manager)
 
 > Choisissez l'hébergement en fonction des critères pour la start-up : 
 > - Est-ce que je garde les données en France ? (en général, c'est recommandé pour votre prod mais pour votre environnement de demo, c'est moins sensible)
