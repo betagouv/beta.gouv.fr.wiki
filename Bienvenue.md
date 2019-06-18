@@ -66,7 +66,7 @@ _Avez-vous bien suivi les étapes pour créé la fiche sur beta.gouv.fr en passa
 
 Tu veux travailler dans les bureaux de Ségur ? Demande ton badge !
 
-- Imprimer le [formulaire de demande de badge modifiable sur slack](https://startups-detat.slack.com/files/U04MM5D22/FKATMR059/formulaire_unique_arrive__e-de__part_vf.pdf) ou [sur le wiki DINSIC (en accès limité)](https://dinsic.xwiki.com/xwiki/bin/login/XWiki/XWikiLogin;jsessionid=57DD606561AB79E7FDB6310EC18AC324?srid=VdLCm0oG&xredirect=%2Fxwiki%2Fbin%2Fview%2FDINSIC%2FFonctions_transverses%2FPole_des_affaires_generales%2FBadges%2F%3Fsrid%3DVdLCm0oG#Attachments) si tu as un compte sur le Wiki de la Dinsic
+- Imprimer le [formulaire de demande de badge modifiable sur slack](https://startups-detat.slack.com/files/U04MM5D22/FKATMR059/formulaire_unique_arrive__e-de__part_vf.pdf) ou [sur le wiki DINSIC (en accès limité)](https://dinsic.xwiki.com/xwiki/bin/login/XWiki/XWikiLogin;jsessionid=57DD606561AB79E7FDB6310EC18AC324?srid=VdLCm0oG&xredirect=%2Fxwiki%2Fbin%2Fview%2FDINSIC%2FFonctions_transverses%2FPole_des_affaires_generales%2FBadges%2F%3Fsrid%3DVdLCm0oG#Attachments)
 - Le remplir avec :
   - Demandeur
      - Hela Ghariani
