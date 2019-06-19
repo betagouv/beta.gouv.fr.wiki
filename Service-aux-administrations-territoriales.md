@@ -1,6 +1,6 @@
 ## Démarrer, amplifier une démarche de transition numérique au sein d'une administration territoriale
 
-Vous êtes responsable d’administration territoriale, résoudre les problèmes les plus courants rencontrés par vos usagers ? Nous vous proposons une démarche progressive, réversible, mais ambitieuse.
+Vous êtes responsable d’administration territoriale, résoudre les problèmes les plus courants rencontrés par vos usagers ? Nous vous proposons une démarche progressive, expérimentale, mais ambitieuse.
 
 ## En quelques jours : utiliser les outils numériques plébiscités ailleurs.
 
@@ -37,4 +37,4 @@ Vous souhaitez accélérer votre transition numérique en mobilisant vos agents 
 
 Nous pouvons vous aider à organiser cet évènement interne, sélectionner les innovateurs à haut potentiel, et les accompagner dans leur réussite. Ils pourront rejoindre le [programme de pré-incubation](https://beta.gouv.fr/preincubation). D’une durée de trois mois, ce programme vise à faire émerger des projets d'amélioration du service public, à préciser l’ampleur du problème visé et à présenter des premiers éléments de solution pour le résoudre. L'administration territoriale apporte des projets d’innovation, des agents pour les porter et un financement pour l’accompagnement (moins de 50 000 euros).
 
-Régulièrement, nous organisons régulièrement des appels à innovateurs pour co-financer des initiatives de ce type : plus d'informations sur le [Fonds d'accélération des Startups d'État](https://blog.beta.gouv.fr/dinsic/2019/04/19/fonds-dacceleration-des-startups-detat-faq/).
+Régulièrement, nous organisons des appels à innovateurs pour co-financer des initiatives de ce type : plus d'informations sur le [Fonds d'accélération des Startups d'État](https://blog.beta.gouv.fr/dinsic/2019/04/19/fonds-dacceleration-des-startups-detat-faq/).
