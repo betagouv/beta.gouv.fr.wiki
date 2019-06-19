@@ -1,4 +1,4 @@
-# Démarrer, amplifier une démarche de transition numérique au sein d'une collectivité territoriale
+## Démarrer, amplifier une démarche de transition numérique au sein d'une administration territoriale
 
 Vous êtes responsable d’administration territoriale, résoudre les problèmes les plus courants rencontrés par vos usagers ? Nous vous proposons une démarche progressive, réversible, mais ambitieuse.
 
