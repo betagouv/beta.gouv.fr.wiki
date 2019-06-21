@@ -149,4 +149,7 @@ Voici des recommandations d'hébergeur permettant de louer machine virtuel ou se
 > - Quel est la confidentialité de mes données ? (quand on se lance, au début on n'a pas ou peu de données)
 > - Quel est le coût ? (tu as un coût, une journée dev peut équivaloir à 1 an d'hébergement sur certains de ces services: **si ça te fais gagner du temps, tu peux payer l'hébergement plus cher**)
 
+## Recommandation d'hébergement DNS et Emails pour un sous-domaine beta.gouv.fr
 
+- AlwaysData : Français, permet d'héberger DNS et emails sur domaine de second niveau, compris dans l'offre gratuite de base
+- AWS : Américain, permet d'héberger DNS sur domaine de second niveau (emails à vérifier pour la réception)
