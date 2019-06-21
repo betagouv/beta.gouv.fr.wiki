@@ -1,6 +1,6 @@
-## Qu'est-ce qu'un pitch day ?
+## Qu'est-ce qu'une journée de sélection d'innovateurs ?
 
-Le pitch day, c'est une journée pour préparer et sélectionner des intrapreneurs pour une nouvelle Startup d'Etat dans une administration.
+La journée de sélection d'innovateurs sert à préparer et sélectionner des innovateurs et innovatrices pour une nouvelle Startup d'Etat dans une administration.
 
 Les candidats sont préparés toute la journée par les coachs Startup de l'incubateur et par des intrapreneurs expérimentés.
 
@@ -9,7 +9,7 @@ En fin de journée, ils présentent leur pitch de nouveau service numérique dev
 Un ou deux lauréats sont nommés. Ils sont libérés de leur mission actuelle sous un mois pour se dédier à leur Startup.
 
 
-## Avant le jour J : préparer le pitch day
+## Avant le jour J : préparer la journée de sélection
 
 On suppose à ce stade qu'on a un sponsor de type DG qui vérifie [les conditions d'engagements qui le concernent](Conditions-d’engagement).
 
