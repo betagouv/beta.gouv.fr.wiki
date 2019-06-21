@@ -32,8 +32,9 @@ Pour la gestion des sous-domaines (ajouts d'enregistrement , passer par le proto
 
 Ont les accès:
 - @hussardnum
-- @hela
+- @florian
 - @julien
+- @guillett
 
 ## Mailjet
 
