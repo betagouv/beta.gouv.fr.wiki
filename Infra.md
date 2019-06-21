@@ -152,5 +152,7 @@ Voici des recommandations d'hébergeur permettant de louer machine virtuel ou se
 
 ## Recommandation d'hébergement DNS et Emails pour un sous-domaine beta.gouv.fr
 
+> Le domaine principal beta.gouv.fr est géré sur OVH, il n'y a pas de garantie pour la modification DNS par un des admins volontaires. C'est pour ça que nous vous incitons à gérer vous mêmes vos DNS et EMAIL sur votre sous-domaine. Nous avons identifié peu de fournisseurs à recommander permettant de faire ça sur un domaine de second niveau.
+
 - AlwaysData : Français, permet d'héberger DNS et emails sur domaine de second niveau, compris dans l'offre gratuite de base
 - AWS : Américain, permet d'héberger DNS sur domaine de second niveau (emails à vérifier pour la réception)
