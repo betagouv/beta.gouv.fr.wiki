@@ -75,7 +75,8 @@ Bonne route !☕🚘🏞
 Une petite équipe arrive sur les lieux du Grand Séminaire avant le reste de la troupe. Sa mission est de s'assurer que tout soit prêt pour que le Grand Séminaire se déroule au mieux.
 
 La veille du Grand Séminaire, l'avant garde arrive sur les lieux et : 
-* apporte les courses (dont la liste a été définie par les _food masters*_ et les achats réalisés par le _food supplier*_) 
+* apporte de quoi faire du café / thé pour le premier petit-déjeuner (avant l'arrivée des courses) en se coordonnant avec le food master du 1er petit-déjeuner
+* apporte les courses (dont la liste a été définie par les _food masters*_ et les achats réalisés par le _food supplier*_) si les _food masters*_ ne s'en chargent pas : attention au volume disponible dans le coffre de la voiture
 * apporte le matériel (prévu par le _post-it hipster*_)
 * fait le tour du lieu avec l'hôte et vérifie les espaces disponibles pour les ateliers 
 * compte les couchages disponibles et leur emplacement (information à communiquer au _Lady Marmalade*_)
