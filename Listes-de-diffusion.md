@@ -16,17 +16,9 @@ Les mailing-lists suivantes sont disponibles. Toutes les adresses sont à postfi
 
 **Attention : commande à utiliser dans le channel [🔒`#incubateur-secretaria`](https://startups-detat.slack.com/messages/incubateur-secretaria)**
 
-### Comment créer une nouvelle liste de diffusion
-Chaque Startup dispose de sa propre adresse de contact, généralement sous la forme `contact@<identifiant_startup>.beta.gouv.fr`. Chaque adresse peut être trouvée sur la [fiche de la Startup](https://beta.gouv.fr/startups).
+### Comment créer une nouvelle liste de diffusion pour la communauté
 
-Pour créer une nouvelle adresse de contact, il faut le rajouter dans la configuration de la commande `/emails` en faisant une pull request sur le repo github `betagouv/slack-ovh` : https://github.com/betagouv/slack-ovh/blob/master/config.js (Il faut respecter l'ordre alphabétique de la liste).
-
-```
-{
-      id: "handle_de_la_mailing_list",
-      description: "Description de l'usage fait de la mailing list",
-},
-```
+Pour créer une nouvelle adresse de contact, il faut demander un admin OVH sur [🔒`#incubateur-secretaria`](https://startups-detat.slack.com/messages/incubateur-secretaria)** de créer la mailinglist. Elle pourra être géré sur slack.
 
 ### Détails de la commande
 
@@ -40,3 +32,9 @@ _Commande implémentée par [`slack-ovh`](https://github.com/sgmap/slack-ovh) et
 **Fonctionnements contre-intuitif** :
 - La commande `/emails` échoue souvent la première fois qu'elle est lancée : il faut le temps que la dyno Heroku se réveille.
 - La commande `/emails leave` affiche un message d'erreur même quand la désinscription a bien eu lieu. Ce problème vient du retour que fait ovh.
+
+
+## Comment créer une nouvelle liste de diffusion pour sa startup
+Chaque Startup dispose de sa propre adresse de contact, généralement sous la forme `contact@<identifiant_startup>.beta.gouv.fr`. Chaque adresse peut être trouvée sur la [fiche de la Startup](https://beta.gouv.fr/startups).
+
+Pour créer une nouvelle adresse de contact, utilisez un hébergeur de mailing-list (comme AlwaysData si vous l'utilisez pour les DNS sinon un outil de gestion d'emails devrait le faire).
