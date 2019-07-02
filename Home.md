@@ -24,7 +24,6 @@ Il s'agit d'un recueil de consensus, en perpétuelle évolution au gré des appr
   - [[Comment parler de l'Incubateur | comment présenter beta.gouv.fr]] ?
   - [[identité visuelle | Identite-visuelle---Logo---Image]]
   - Kifs [:speech_balloon:`#incubateur-kifs`](https://startups-detat.slack.com/messages/incubateur-kifs)
-  - [[Stand-up]] - Revu des projets tous les mercredis de 12 h à 12 h 30 à Ségur
 - Compta ([:speech_balloon:`#incubateur-compta`](https://startups-detat.slack.com/messages/incubateur-compta) / :speech_balloon:`@hela` / :speech_balloon:`@guillett` )
   - [[Etablir une convention de partenariat]]
   - [[Gérer son budget]]
@@ -34,6 +33,10 @@ Il s'agit d'un recueil de consensus, en perpétuelle évolution au gré des appr
    - [[ Boite emails | Administration#boîtes-mail ]]
    - [[ Créé une liste de diffusion pour sa startup | Listes-de-diffusion#comment-créer-une-nouvelle-liste-de-diffusion]] (Par exemple contact@startup.beta.gouv.fr)
    - [[Listes de diffusion]]
+- Evénements
+  - [[Organiser une rencontre]] - Rencontre dev (2ème mercredi du mois), coaching (1er mercredi du mois), intras, ... 
+  - [[Séminaire]] - Un mercredi sur deux de 15 h à 16 h 30 à Ségur - discussion stratégie et prise de décision en commun sur l'incubateur ([:speech_balloon:`#incubateur-stratégie`](https://startups-detat.slack.com/messages/incubateur-stratégie))
+  - [[Stand-up]] - Revu des projets tous les mercredis de 12 h à 12 h 30 à Ségur
 - Formation
    - [Alpha](https://beta.gouv.fr/alpha/) ([:speech_balloon:`#incubateur-alpha`](https://startups-detat.slack.com/messages/incubateur-alpha/) / :speech_balloon:`@Jihane`)
 - Indépendant
@@ -54,8 +57,6 @@ Il s'agit d'un recueil de consensus, en perpétuelle évolution au gré des appr
 - Site ([:speech_balloon:`#incubateur-site`](https://startups-detat.slack.com/messages/incubateur-site))
    - https://beta.gouv.fr/ (Github https://github.com/betagouv/beta.gouv.fr)
    - [Comment publier du code, du contenu beta.gouv, du blog](https://github.com/sgmap/beta.gouv.fr/blob/master/CONTRIBUTING.md) ?
-- Stratégie ([:speech_balloon:`#incubateur-stratégie`](https://startups-detat.slack.com/messages/incubateur-stratégie))
-   - [[Séminaire]] - Un mercredi sur deux de 15 h à 16 h 30 à Ségur 
 
 # Domaine de compétence
 - AI ([:speech_balloon:`#domaine-ai`](https://startups-detat.slack.com/messages/domaine-ai))
