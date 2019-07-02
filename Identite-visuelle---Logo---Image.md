@@ -11,6 +11,11 @@ Nous avons réunis des éléments de charte graphique communs, particulièrement
 
 ### Logo « éprouvette » de l'Incubateur
 
+Version A3 du nouveau logo 
+
+![logo betagouv A3](https://user-images.githubusercontent.com/1177762/60520093-4d932700-9cd4-11e9-96b4-99009ffb902b.png)
+
+
 Ces images ne sont pas soumises à la licence CC0 appliquée à ce texte.
 
 Sans titre :
