@@ -18,7 +18,8 @@ Idéalement, évitons de prévoir le prochain club intrapreneur en même temps q
 5. Dès que tu as la réponse, informe les participants du numéro de la salle réservée sur Slack.
 
 ## Quelques outils à partager entre intrapreneur 
-[Modèle de fiche poste "Intrapreneur de startup d'Etat"](https://github.com/betagouv/beta.gouv.fr/files/3069081/Fiche.poste.Intrapreneur.startup.d.Etat.VBETA.docx)
+- [Modèle de fiche poste "Intrapreneur de startup d'Etat"](https://github.com/betagouv/beta.gouv.fr/files/3069081/Fiche.poste.Intrapreneur.startup.d.Etat.VBETA.docx)
+- 
 [
 Formaliser son action auprès de l’administration](https://pad.etalab.studio/KNi9u_mnS4KC39_jL_-xzQ#)
 
