@@ -65,6 +65,7 @@ Une instance Piwik est disponible [ici](http://stats.data.gouv.fr/). Vous pouvez
 
 Ont les accès:
 - @hussardnum
+- @Florian
 - @julien
 
 ## Sendgrid
