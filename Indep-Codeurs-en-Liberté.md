@@ -6,6 +6,8 @@ Codeurs en Liberté fait parti du regroupement _la zone_. Cependant chaque membr
 
 * :warning: Il ne faut jamais commencer à travailler sans qu’un bon de commande n'ait été émis. Autrement vous n’avez strictement aucune garantie d’être payé ;
 * De même si le bon de commande est épuisé, vous devez arrêter de travailler jusqu’à l’émission du bon de commande suivant ;
+
+## Facturation
 * Déposez votre facture à la fin de chaque mois sur http://suivi.la.zone ;
 * Vous serez payé à 30 jours ;
 * Rien d’autre à faire.
