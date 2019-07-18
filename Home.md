@@ -41,7 +41,7 @@ Il s'agit d'un recueil de consensus, en perpétuelle évolution au gré des appr
    - [Alpha](https://beta.gouv.fr/alpha/) ([:speech_balloon:`#incubateur-alpha`](https://startups-detat.slack.com/messages/incubateur-alpha/) / :speech_balloon:`@Jihane`)
 - Indépendant
   - Indép Octo ([:speech_balloon:`#incubateur-indep-octo`](https://startups-detat.slack.com/messages/incubateur-indep-octo))
-  - Indép La Zone ([:speech_balloon:`#incubateur-indep-zone`](https://startups-detat.slack.com/messages/incubateur-indep-zone))
+  - [Indép La Zone](Indep-Codeurs-en-Liberté) ([:speech_balloon:`#incubateur-indep-zone`](https://startups-detat.slack.com/messages/incubateur-indep-zone))
 - Méthodes
   - Comment [organiser un hackathon](https://github.com/sgmap/beta.gouv.fr/wiki/files/Charte-Hackathon.pdf) ?
   - Comment [[piloter par l'impact]] ?
