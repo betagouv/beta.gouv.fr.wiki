@@ -15,6 +15,7 @@ Concrètement, vous commencez à travailler le 1er janvier, vous déposez votre 
 ## Reporting
 
 * Codeurs en Liberté fait confiance à votre facturation et ne demandera pas de compte,
+* Les taux journaliers et la charge de travail sont à discuter au sein de votre StartUp,
 * Un rapport décrivant les livrables sera demandé pour faire le procès verbal de livraison. Il y en a entre un et deux par bon de commande. Ce document est à faire par la StartUp et non pas par prestataire,
 * Vous pouvez demander l’accès à l’outil de suivi des dépenses interne, n’hésitez pas !
 
