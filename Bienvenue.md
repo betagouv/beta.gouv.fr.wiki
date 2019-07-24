@@ -14,7 +14,7 @@ N'hésite pas à poser tes questions sur la mailing-liste [onboarding](mailto:on
     - [ ] Lire la charte [[Charte]]
 - [ ] Te présenter sur slack (#general) et annoncer ton pot d'arrivé. On se retrouve déja le mercredi soir, tu peux proposer ton pot à ce moment la. 
 - [ ] Te présenter à ta voisine ou ton voisin dans l'openspace
-- [ ] Trouver un marrain [[Marrainage]]
+- [ ] Trouver un marrain [[Marrainage]] (Demande sur [:speech_balloon:`#general`](https://startups-detat.slack.com/messages/general/) avec `@here` )
 - [ ] Participer au Standup de l'incubateur le mercredi à 12h dans les bureaux de Segur
 - [ ] Lire l'article [[Comment présenter beta.gouv.fr]]
 
