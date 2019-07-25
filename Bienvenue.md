@@ -36,6 +36,7 @@ N'hésite pas à poser tes questions sur la mailing-liste [onboarding](mailto:on
 - [ ] Animer le [[Stand-up]] (seul prérequis : avoir déjà vu au moins 1 standup)
 - [ ] Participer au prochain [[Grand Séminaire]] (tous les 6 mois, 2 jours à la campagne)
 - [ ] Animer le [[Séminaire]] (seul prérequis : avoir déjà vu au moins 1 petit séminaire)
+- [ ] Commenter et valider une pull request sur github : https://github.com/betagouv/beta.gouv.fr/pulls
 
 > Attention à ne pas tout faire en simultanée, il y a risque d'overdose :smile: 
 <!--- END_CHECKLIST : Ne pas supprimer, c'est pour un script --->
