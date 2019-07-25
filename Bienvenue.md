@@ -4,6 +4,7 @@ N'hésite pas à poser tes questions sur la mailing-liste [onboarding](mailto:on
 
 [[illustrations/betagouv_interieur.jpg]]
 
+<!--- START_CHECKLIST : Ne pas supprimer, c'est pour un script --->
 # Les choses à faire (ou pas) pour comprendre beta.gouv.fr
 
 ## La première semaine
@@ -37,7 +38,7 @@ N'hésite pas à poser tes questions sur la mailing-liste [onboarding](mailto:on
 - [ ] Animer le [[Séminaire]] (seul prérequis : avoir déjà vu au moins 1 petit séminaire)
 
 > Attention à ne pas tout faire en simultanée, il y a risque d'overdose :smile: 
-
+<!--- END_CHECKLIST : Ne pas supprimer, c'est pour un script --->
 
 ***
 
