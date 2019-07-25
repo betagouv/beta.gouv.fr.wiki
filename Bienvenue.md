@@ -20,19 +20,19 @@ N'hésite pas à poser tes questions sur la mailing-liste [onboarding](mailto:on
 
 ## Le premier mois
 - [ ] Pour bientôt : participer à un événement d'onboarding en septembre
-- [ ] Participer à un petit séminaire (1 mercredi sur 1 à 15h)
+- [ ] Participer à un petit séminaire (1 mercredi sur 2 à 15h)
 - [ ] Proposer de l'aide à quelqu'un en galère dans l'openspace
 - [ ] Venir à un point de rencontre régulier :
     - [ ] Rencontre dev (partage sur les pratiques de développement informatiques : 2ème mercredi du mois de 10h30 à 12h)
    - [ ] Rencontre coach (comment accompagner une startup d'état : 1ème mercredi du mois de 10h30 à 12h)
    - [ ] Rencontre bizdev (comment déployer les startups)
-   - [ ] Rencontre intra (comment les agents publiques créés leurs startups)
+   - [ ] Rencontre intra (comment les agents publiques créent leurs startups)
    - [ ] Organiser ta propre rencontre sur un sujet qui te botte !
 
 ## Au cours des 6 premiers mois
 
 - [ ] S'abonner à la mailinglist `contact@beta.gouv.fr` [[Listes de diffusion]]
-- [ ] Animer le [[Stand-up]] (seul préroquis : avoir déjà vu au moins 1 standup)
+- [ ] Animer le [[Stand-up]] (seul prérquis : avoir déjà vu au moins 1 standup)
 - [ ] Participer au prochain Grand Séminaire (tous les 6 mois, 2 jours à la campagne)
 
 > Attention à ne pas tout faire en simultanée, il y a risque d'overdose :smile: 
