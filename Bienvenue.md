@@ -10,8 +10,8 @@ N'hésite pas à poser tes questions sur la mailing-liste [onboarding](mailto:on
 - [ ] Découvrir la page [[Bienvenue]] (tu es déjà dessus ^^) sur le wiki qui m'explique tout un tas de choses indispensables comme :
     - [ ] Créer mes comptes Github, e-mail et Slack [[Bienvenue#github]]
     - [ ] Demander mon badge d'accès à Ségur [[Bienvenue#badge]]
-    - [ ] M'inscrire à l'agenda public : [[https://calendar.google.com/calendar/embed?src=0ieonqap1r5jeal5ugeuhoovlg%40group.calendar.google.com&ctz=Europe/Paris]]
-    - [ ] Lire la charte [[Charte]]
+    - [ ] M'inscrire à l'agenda public :[[Bienvenue#google-calendar]]
+    - [ ] Lire la charte [[Bienvenue#charte]]
 - [ ] Te présenter sur slack (#general) et annoncer ton pot d'arrivé. On se retrouve déja le mercredi soir, tu peux proposer ton pot à ce moment la. 
 - [ ] Te présenter à ta voisine ou ton voisin dans l'openspace
 - [ ] Trouver un marrain [[Marrainage]] (Demande sur [:speech_balloon:`#general`](https://startups-detat.slack.com/messages/general/) avec `@here` )
@@ -20,7 +20,7 @@ N'hésite pas à poser tes questions sur la mailing-liste [onboarding](mailto:on
 
 ## Le premier mois
 - [ ] Pour bientôt : participer à un événement d'onboarding en septembre
-- [ ] Participer à un petit séminaire (1 mercredi sur 2 à 15h)
+- [ ] Participer à un petit séminaire (1 mercredi sur 2 à 15h) [[Séminaire]]
 - [ ] Proposer de l'aide à quelqu'un en galère dans l'openspace
 - [ ] Venir à un point de rencontre régulier :
     - [ ] Rencontre dev (partage sur les pratiques de développement informatiques : 2ème mercredi du mois de 10h30 à 12h)
@@ -32,15 +32,24 @@ N'hésite pas à poser tes questions sur la mailing-liste [onboarding](mailto:on
 ## Au cours des 6 premiers mois
 
 - [ ] S'abonner à la mailinglist `contact@beta.gouv.fr` [[Listes de diffusion]]
-- [ ] Animer le [[Stand-up]] (seul prérquis : avoir déjà vu au moins 1 standup)
-- [ ] Participer au prochain Grand Séminaire (tous les 6 mois, 2 jours à la campagne)
+- [ ] Animer le [[Stand-up]] (seul prérequis : avoir déjà vu au moins 1 standup)
+- [ ] Participer au prochain [[Grand Séminaire]] (tous les 6 mois, 2 jours à la campagne)
+- [ ] Animer le [[Séminaire]] (seul prérequis : avoir déjà vu au moins 1 petit séminaire)
 
 > Attention à ne pas tout faire en simultanée, il y a risque d'overdose :smile: 
-## 
 
-# Marrainage
 
-## Je rejoins la communauté beta.gouv.fr 👋
+***
+
+# Voici des éléments pour t'aider dans ta quête
+
+> L'ordre des éléments n'est pas anodin dans certains cas. Par exemple, il te faut une fiche sur beta.gouv.fr qui est créé sur Github pour ensuite autoriser la création de ton adresse email. Ton adresse email te permet de rejoindre Slack. 
+> Et une marraine ou un marrain pourra t'aider quand ça bloque ;)
+> Tous ces termes te font peur, pas de problème, c'est détaillé dans la suite. On sinon n'hésites pas à demander.
+
+## Marrainage
+
+### Je rejoins la communauté beta.gouv.fr 👋
 
 L'équipe que tu rejoins est chargée de te trouver un·e marrain·e.
 
@@ -50,11 +59,11 @@ L·e·a marrain·e est un membre de l'Incubateur depuis plus de 6 mois qui trava
 
 N'hésite pas à lui poser toutes les questions qui te viennent en tête, c'est son rôle 😁
 
-## Je suis recruteur ou marrain·e
+### Je suis recruteur ou marrain·e
 
 Consulte la page dédié aux marrainages [ici](Marrainage).
 
-# GitHub
+## GitHub
 
 - Se créer un compte GitHub
 
@@ -70,7 +79,7 @@ Consulte la page dédié aux marrainages [ici](Marrainage).
 
 > Tu seras automatiquement ajouté à l'organisation Github. Si ce n'est pas le cas, demande à ton·ta marrain·e une invitation pour rejoindre l'organisation [betagouv](https://github.com/orgs/betagouv/teams) et sur la team [beta.gouv.fr](https://github.com/orgs/betagouv/teams/beta-gouv-fr).
 
-# Compte email
+## Compte email
 
 _Avez-vous bien suivi les étapes pour créé la fiche sur beta.gouv.fr en passant par Github ? Si ce n'est pas le cas, vous ne pourrez pas créer l'adresse email._
 
@@ -78,7 +87,7 @@ _Avez-vous bien suivi les étapes pour créé la fiche sur beta.gouv.fr en passa
 
 > Ton·ta marrain·e se connectera en premier. Il recevra un courriel avec un lien de connexion périssable. En cliquant sur le lien, il pourra choisir entre te créer une redirection ou un compte @beta.gouv.fr.
 
-# Slack
+## Slack
 
 - Se [créer un compte](https://startups-detat.slack.com/signup) sur notre Slack.
 
@@ -92,11 +101,11 @@ _Avez-vous bien suivi les étapes pour créé la fiche sur beta.gouv.fr en passa
 
 > Il existe une commande [/email](https://github.com/betagouv/beta.gouv.fr/wiki/Slack#emails) qui te permet de lister et de t'inscrire toi-même aux listes qui t'intéressent. N'hésite pas !
 
-# Google Calendar
+## Google Calendar
 
 - Obtenir les droits d'édition de [l'agenda public de l'incubateur](https://calendar.google.com/calendar/embed?src=0ieonqap1r5jeal5ugeuhoovlg%40group.calendar.google.com&ctz=Europe/Paris) : fais ta demande sur [🔒`#incubateur-secretaria`](https://startups-detat.slack.com/messages/secretaria).
 
-# Badge
+## Badge
 
 Tu veux travailler dans les bureaux de Ségur ? Demande ton badge !
 
@@ -126,11 +135,11 @@ Tu veux travailler dans les bureaux de Ségur ? Demande ton badge !
 2. Envoyer simultanément le formulaire et une photo carré couleur de face à l'email à affairesgenerales.dinsic@modernisation.gouv.fr en mettant Hela en cc avec son email en @beta.gouv.fr
 3. Ou l'imprimer et le donner à Angela dans le bureau après celui du directeur si vous êtes sur place.
 
-# Charte
+## Charte
 
 - Lire la [charte](https://github.com/betagouv/beta.gouv.fr/wiki/Charte) de l'Incubateur.
 
-# Je dis bonjour
+## Je dis bonjour
 
 - Présente-toi sur Slack dans [🔒`#general`](https://startups-detat.slack.com/messages/general) ! :wave:
 
@@ -141,9 +150,9 @@ Tu veux travailler dans les bureaux de Ségur ? Demande ton badge !
 > **ProTip** Tu vas souvent rencontrer des acronymes administratifs étranges. Pour t'aider, la commande `/trad` est disponible sur Slack ! N'hésite pas à enrichir ce glossaire partagé au fur et à mesure de tes découvertes  :wink:
 
 
-# Wouhou, je commence à bosser !
+## Wouhou, je commence à bosser !
 
-## Nouvelle Startup
+### Nouvelle Startup
 
 - [Ecrire la fiche produit pour référencer la Startup](https://github.com/betagouv/beta.gouv.fr/blob/master/CONTRIBUTING.md#ajouter-une-startup) sur `beta.gouv.fr`.
 
@@ -151,12 +160,12 @@ Tu veux travailler dans les bureaux de Ségur ? Demande ton badge !
 
 - Communiquer sur cette nouvelle Startup dans un article de blog qui reprend les éléments de la fiche produit + Tweet et post LinkedIn… dans les premières semaines de la Startup.
 
-## Startup existante
+### Startup existante
 
 - S'imprégner de la description qui en est faite sur [`beta.gouv.fr`](https://beta.gouv.fr/startups)
 - Rejoindre le ou les canaux de ta Startup dans Slack, identifiables par leur format : `startup-<nom de ta startup>[-<suffixe-optionnel>]`.
 
-## Onboarding en groupe
+### Onboarding en groupe
 
 _(Proposition : première session test le 2 mai 2019)_
 
