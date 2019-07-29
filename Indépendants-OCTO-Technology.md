@@ -10,7 +10,7 @@
     
 ## Facturation et paiement
 
-- Envoyez de préférence à chaque fin de mois votre facture sans oublier la référence du bon de Commande (ou “Purchase Order”) qui sera indiquée sur ce dernier à `sous-traitance@octo.com`. La facture doit comprendre : 
+- Envoyez de préférence à chaque fin de mois votre facture sans oublier la référence du bon de Commande (ou “Purchase Order”) qui sera indiquée sur ce dernier à `soustraitance@octo.com`. La facture doit comprendre : 
   * l'adresse de facturation en entête : **OCTO Technology, 34 avenue de l'Opéra, 75002 Paris, N° de Commande (ou “Purchase Order”): SIRET 418 166 096 000 69, N° TVA: FR16 418 166 096**
   * votre RIB (à la première facture et lors de tout changement)
   * **le libellé du projet et le nombre de jours effectués** (précision à la demi-journée). 
