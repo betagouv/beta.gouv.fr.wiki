@@ -3,7 +3,7 @@ L'incubateur utilise [Slack](http://startups-detat.slack.com/) comme service de 
 ## S'inscrire
 
 - **Avec une adresse email en `@beta.gouv.fr` :** aller sur http://startups-detat.slack.com/ et se créer un compte.
-- **Avec n'importe quel autre email :** demander à @MattiSG, par exemple.
+- **Avec n'importe quel autre email :** demander à @ishan, par exemple.
 
 ## Inviter d'autres personnes
 
