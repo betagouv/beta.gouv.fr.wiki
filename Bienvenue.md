@@ -1,9 +1,5 @@
 Tu nous rejoins ? Bienvenue à bord ! C'est l'heure de découvrir beta.gouv.fr de l'intérieur !
 
-N'hésite pas à poser tes questions sur la mailing-liste [onboarding](mailto:onboarding@beta.gouv.fr).
-
-[[illustrations/betagouv_interieur.jpg]]
-
 <!--- START_CHECKLIST : Ne pas supprimer, c'est pour un script --->
 # Les choses à faire (sans obligation, hein) pour comprendre beta.gouv.fr
 
@@ -45,8 +41,13 @@ On se retrouve déjà le mercredi soir, tu peux proposer ton pot à ce moment-l�
 - [ ] Commenter et valider une pull request sur github : https://github.com/betagouv/beta.gouv.fr/pulls
 
 > Attention à ne pas tout faire en simultanée, il y a risque d'overdose :smile: 
-Et si tu as la moindre question, utilise [🔒`#incubateur-help`](https://startups-detat.slack.com/messages/incubateur-help), demande à t·on·a [[marrain·ne|Marrainage]] :wink: ou par mail `contact@beta.gouv.fr`
+
+Si tu as la moindre question, utilise [🔒`#incubateur-help`](https://startups-detat.slack.com/messages/incubateur-help), demande à ton marrain ou ta parraine, envoie un mail à `contact@beta.gouv.fr` ou sur la mailing-liste [onboarding](mailto:onboarding@beta.gouv.fr).
+
+
 <!--- END_CHECKLIST : Ne pas supprimer, c'est pour un script --->
+
+[[illustrations/betagouv_interieur.jpg]]
 
 ***
 
