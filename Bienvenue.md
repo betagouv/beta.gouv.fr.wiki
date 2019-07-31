@@ -11,25 +11,29 @@ N'hésite pas à poser tes questions sur la mailing-liste [onboarding](mailto:on
 - [ ] Découvrir la page [[Bienvenue]] (tu es déjà dessus ^^) sur le wiki qui m'explique tout un tas de choses indispensables comme :
     - [ ] :email: Créer mes comptes Github, e-mail et Slack [[Bienvenue#github]]
     - [ ] Demander mon badge d'accès à Ségur [[Bienvenue#badge]]
-    - [ ] M'inscrire à l'agenda public :[[Bienvenue#google-calendar]]
-- [ ] Lire la [charte](https://github.com/betagouv/beta.gouv.fr/wiki/Charte) de l'Incubateur.
+    - [ ] Avoir un marrain ou une parraine [[Bienvenue#marrainage]]
+- [ ] M'inscrire à [l'agenda public de l'incubateur](https://calendar.google.com/calendar/embed?src=0ieonqap1r5jeal5ugeuhoovlg%40group.calendar.google.com&ctz=Europe/Paris) : fais ta demande sur [🔒`#incubateur-secretaria`](https://startups-detat.slack.com/messages/secretaria).
 - [ ] Te présenter sur Slack dans [🔒`#general`](https://startups-detat.slack.com/messages/general) ! :wave:
 - [ ] Propose une date pour un pot d'arrivée dans [🔒`#general`](https://startups-detat.slack.com/messages/general) ou à `incubateur@beta.gouv.fr` ! :beer: 
 On se retrouve déjà le mercredi soir, tu peux proposer ton pot à ce moment-là. 
 - [ ] Te présenter à ta voisine ou ton voisin dans l'openspace
-- [ ] Avoir un marrain ou une parraine > [[Marrainage]] 
+- [ ] Lire la [charte](https://github.com/betagouv/beta.gouv.fr/wiki/Charte) de l'Incubateur.
 - [ ] Participer au Standup de l'incubateur le mercredi à 12h dans les bureaux de Ségur
 - [ ] Lire l'article [[Comment présenter beta.gouv.fr]]
 
 ## Le premier mois
-- [ ] Pour bientôt : participer à un événement d'onboarding en septembre
-- [ ] Participer à un petit séminaire (1 mercredi sur 2 à 15h) [[Séminaire]]
+- [ ] Participer à un événement d'onboarding en septembre (plus de détails à venir)
+- [ ] Participer à un petit [[Séminaire]] - 1 mercredi sur 2 à 15h
 - [ ] Proposer de l'aide à quelqu'un en galère dans l'openspace
 - [ ] Venir à un point de rencontre régulier :
-    - [ ] Rencontre dev (partage sur les pratiques de développement informatiques : 2ème mercredi du mois de 10h30 à 12h)
-   - [ ] Rencontre coach (comment accompagner une startup d'état : 1ème mercredi du mois de 10h30 à 12h)
-   - [ ] Rencontre bizdev (comment déployer les startups)
-   - [ ] Rencontre intra (comment les agents publiques créent leurs startups)
+    - [ ] Rencontre dev : partage sur les pratiques de développement informatiques 
+[🔒`#domaine-devl`](https://startups-detat.slack.com/messages/domaine-dev) - 2ème mercredi du mois de 10h30 à 12h
+   - [ ] Rencontre coach : comment accompagner une startup d'état 
+[🔒`#incubateur-coaching`](https://startups-detat.slack.com/messages/incubateur-coaching) - 1ème mercredi du mois de 10h30 à 12h)
+   - [ ] Rencontre bizdev : comment déployer les startups 
+[🔒`#incubateur-bizdev`](https://startups-detat.slack.com/messages/incubateur-bizdev)
+   - [ ] Rencontre intra : comment les agents publiques créent leurs startups 
+[🔒`#domaine-intrapreneurs`](https://startups-detat.slack.com/messages/domaine-intrapreneurs)
    - [ ] Organiser ta propre rencontre sur un sujet qui te botte !
 
 ## Au cours des 6 premiers mois
@@ -108,9 +112,6 @@ _Avez-vous bien suivi les étapes pour créé la fiche sur beta.gouv.fr en passa
 
 > Il existe une commande [/email](https://github.com/betagouv/beta.gouv.fr/wiki/Slack#emails) qui te permet de lister et de t'inscrire toi-même aux listes qui t'intéressent. N'hésite pas !
 
-## Google Calendar
-
-- Obtenir les droits d'édition de [l'agenda public de l'incubateur](https://calendar.google.com/calendar/embed?src=0ieonqap1r5jeal5ugeuhoovlg%40group.calendar.google.com&ctz=Europe/Paris) : fais ta demande sur [🔒`#incubateur-secretaria`](https://startups-detat.slack.com/messages/secretaria).
 
 ## Badge
 
