@@ -4,8 +4,6 @@ Tu nous rejoins ? Bienvenue à bord ! C'est l'heure de découvrir beta.gouv.fr
 # To do d'arrivée
 Pour comprendre Beta.gouv, rien d'obligé bien sûr !
 > L'ordre des éléments n'est pas anodin dans certains cas. Par exemple, il te faut une fiche sur beta.gouv.fr qui est créé sur Github pour ensuite autoriser la création de ton adresse email. Ton adresse email te permet de rejoindre Slack. 
-> Et une marraine ou un marrain pourra t'aider quand ça bloque ;)
-> Tous ces termes te font peur, pas de problème, c'est détaillé dans la suite. On sinon n'hésites pas à demander.
 
 
 ## La première semaine
