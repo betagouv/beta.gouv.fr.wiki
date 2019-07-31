@@ -9,7 +9,7 @@ N'hésite pas à poser tes questions sur la mailing-liste [onboarding](mailto:on
 
 ## La première semaine
 - [ ] Découvrir la page [[Bienvenue]] (tu es déjà dessus ^^) sur le wiki qui m'explique tout un tas de choses indispensables comme :
-    - [ ] Créer mes comptes Github, e-mail et Slack [[Bienvenue#github]]
+    - [ ] :email: Créer mes comptes Github, e-mail et Slack [[Bienvenue#github]]
     - [ ] Demander mon badge d'accès à Ségur [[Bienvenue#badge]]
     - [ ] M'inscrire à l'agenda public :[[Bienvenue#google-calendar]]
     - [ ] Lire la charte [[Bienvenue#charte]]
