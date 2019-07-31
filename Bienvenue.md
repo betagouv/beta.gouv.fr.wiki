@@ -12,11 +12,13 @@ N'hésite pas à poser tes questions sur la mailing-liste [onboarding](mailto:on
     - [ ] :email: Créer mes comptes Github, e-mail et Slack [[Bienvenue#github]]
     - [ ] Demander mon badge d'accès à Ségur [[Bienvenue#badge]]
     - [ ] M'inscrire à l'agenda public :[[Bienvenue#google-calendar]]
-    - [ ] Lire la charte [[Bienvenue#charte]]
-- [ ] Te présenter sur slack (#general) et annoncer ton pot d'arrivé. On se retrouve déja le mercredi soir, tu peux proposer ton pot à ce moment la. 
+- [ ] Lire la [charte](https://github.com/betagouv/beta.gouv.fr/wiki/Charte) de l'Incubateur.
+- [ ] Te présenter sur Slack dans [🔒`#general`](https://startups-detat.slack.com/messages/general) ! :wave:
+- [ ] Propose une date pour un pot d'arrivée dans [🔒`#general`](https://startups-detat.slack.com/messages/general) ou à `incubateur@beta.gouv.fr` ! :beer: 
+On se retrouve déjà le mercredi soir, tu peux proposer ton pot à ce moment-là. 
 - [ ] Te présenter à ta voisine ou ton voisin dans l'openspace
-- [ ] Trouver un marrain [[Marrainage]] (Demande sur [:speech_balloon:`#general`](https://startups-detat.slack.com/messages/general/) avec `@here` )
-- [ ] Participer au Standup de l'incubateur le mercredi à 12h dans les bureaux de Segur
+- [ ] Avoir un marrain ou une parraine > [[Marrainage]] 
+- [ ] Participer au Standup de l'incubateur le mercredi à 12h dans les bureaux de Ségur
 - [ ] Lire l'article [[Comment présenter beta.gouv.fr]]
 
 ## Le premier mois
@@ -39,6 +41,7 @@ N'hésite pas à poser tes questions sur la mailing-liste [onboarding](mailto:on
 - [ ] Commenter et valider une pull request sur github : https://github.com/betagouv/beta.gouv.fr/pulls
 
 > Attention à ne pas tout faire en simultanée, il y a risque d'overdose :smile: 
+Et si tu as la moindre question, utilise [🔒`#incubateur-help`](https://startups-detat.slack.com/messages/incubateur-help), demande à t·on·a [[marrain·ne|Marrainage]] :wink: ou par mail `contact@beta.gouv.fr`
 <!--- END_CHECKLIST : Ne pas supprimer, c'est pour un script --->
 
 ***
@@ -51,19 +54,21 @@ N'hésite pas à poser tes questions sur la mailing-liste [onboarding](mailto:on
 
 ## Marrainage
 
-### Je rejoins la communauté beta.gouv.fr 👋
+Le marrain ou la parraine est un membre de l'Incubateur depuis plus de 6 mois qui travaille sur une autre Startup d’État que la tienne.
+Il ou elle fera avec toi le tour de l'Incubateur, te présentera son portefeuille, ses membres, son histoire et son mode de fonctionnement.
 
-L'équipe que tu rejoins est chargée de te trouver un·e marrain·e.
+Comment avoir un marrain ou une parraine ?
 
-T·on·a marrain·e et toi ferez le tour de l'Incubateur, son portefeuille, ses membres, son histoire et son mode de fonctionnement.
+### Super, j'ai un marrain ou une parraine en arrivant 👋
 
-L·e·a marrain·e est un membre de l'Incubateur depuis plus de 6 mois qui travaille sur une autre Startup d’État que la tienne.
-
+L'équipe que tu rejoins ou la personne qui t'a recruté est chargée de te trouver un marrain ou une parraine.
+Prends RDV avec lui ou elle pour un café.
 N'hésite pas à lui poser toutes les questions qui te viennent en tête, c'est son rôle 😁
 
-### Je suis recruteur ou marrain·e
+### Oups, je n'ai pas de marrain ou parraine à mon arrivée
 
-Consulte la page dédié aux marrainages [ici](Marrainage).
+Demande à ton équipe de te trouver un marrain ou une parraine; ou fait une demande sur Slack sur [🔒`#general`](https://startups-detat.slack.com/messages/general) avec un @here qui permet de notifier toute la chaîne.
+
 
 ## GitHub
 
@@ -137,17 +142,6 @@ Tu veux travailler dans les bureaux de Ségur ? Demande ton badge !
 2. Envoyer simultanément le formulaire et une photo carré couleur de face à l'email à affairesgenerales.dinsic@modernisation.gouv.fr en mettant Hela en cc avec son email en @beta.gouv.fr
 3. Ou l'imprimer et le donner à Angela dans le bureau après celui du directeur si vous êtes sur place.
 
-## Charte
-
-- Lire la [charte](https://github.com/betagouv/beta.gouv.fr/wiki/Charte) de l'Incubateur.
-
-## Je dis bonjour
-
-- Présente-toi sur Slack dans [🔒`#general`](https://startups-detat.slack.com/messages/general) ! :wave:
-
-- Propose une date pour un pot d'arrivée dans [🔒`#general`](https://startups-detat.slack.com/messages/general) ou à `incubateur@beta.gouv.fr` ! :beer:
-
-- Et si tu as la moindre question, utilise [🔒`#incubateur-help`](https://startups-detat.slack.com/messages/incubateur-help), demande à t·on·a [[marrain·ne|Marrainage]] :wink: ou par mail `contact@beta.gouv.fr`
 
 > **ProTip** Tu vas souvent rencontrer des acronymes administratifs étranges. Pour t'aider, la commande `/trad` est disponible sur Slack ! N'hésite pas à enrichir ce glossaire partagé au fur et à mesure de tes découvertes  :wink:
 
