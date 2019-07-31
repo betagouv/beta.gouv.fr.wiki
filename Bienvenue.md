@@ -1,13 +1,18 @@
 Tu nous rejoins ? Bienvenue à bord ! C'est l'heure de découvrir beta.gouv.fr de l'intérieur !
 
 <!--- START_CHECKLIST : Ne pas supprimer, c'est pour un script --->
-# Les choses à faire (sans obligation, hein) pour comprendre beta.gouv.fr
+# To do d'arrivée
+Pour comprendre Beta.gouv, rien d'obligé bien sûr !
+> L'ordre des éléments n'est pas anodin dans certains cas. Par exemple, il te faut une fiche sur beta.gouv.fr qui est créé sur Github pour ensuite autoriser la création de ton adresse email. Ton adresse email te permet de rejoindre Slack. 
+> Et une marraine ou un marrain pourra t'aider quand ça bloque ;)
+> Tous ces termes te font peur, pas de problème, c'est détaillé dans la suite. On sinon n'hésites pas à demander.
+
 
 ## La première semaine
 - [ ] Découvrir la page [[Bienvenue]] (tu es déjà dessus ^^) sur le wiki qui m'explique tout un tas de choses indispensables comme :
-    - [ ] :email: Créer mes comptes Github, e-mail et Slack [[Bienvenue#github]]
-    - [ ] Demander mon badge d'accès à Ségur [[Bienvenue#badge]]
-    - [ ] Avoir un marrain ou une parraine [[Bienvenue#marrainage]]
+   - [ ] :email: Créer mes comptes Github, e-mail et Slack [[Bienvenue#github]]
+   - [ ] Demander mon badge d'accès à Ségur [[Bienvenue#badge]]
+   - [ ] Avoir un marrain ou une parraine [[Bienvenue#marrainage]]
 - [ ] M'inscrire à [l'agenda public de l'incubateur](https://calendar.google.com/calendar/embed?src=0ieonqap1r5jeal5ugeuhoovlg%40group.calendar.google.com&ctz=Europe/Paris) : fais ta demande sur [🔒`#incubateur-secretaria`](https://startups-detat.slack.com/messages/secretaria).
 - [ ] Te présenter sur Slack dans [🔒`#general`](https://startups-detat.slack.com/messages/general) ! :wave:
 - [ ] Propose une date pour un pot d'arrivée dans [🔒`#general`](https://startups-detat.slack.com/messages/general) ou à `incubateur@beta.gouv.fr` ! :beer: 
@@ -16,6 +21,8 @@ On se retrouve déjà le mercredi soir, tu peux proposer ton pot à ce moment-l�
 - [ ] Lire la [charte](https://github.com/betagouv/beta.gouv.fr/wiki/Charte) de l'Incubateur.
 - [ ] Participer au Standup de l'incubateur le mercredi à 12h dans les bureaux de Ségur
 - [ ] Lire l'article [[Comment présenter beta.gouv.fr]]
+- [ ] Si tu intègres une nouvelle Startup, [écrire la fiche produit](https://github.com/betagouv/beta.gouv.fr/blob/master/CONTRIBUTING.md#ajouter-une-startup) sur `beta.gouv.fr` ou si tu rejoins une équipe existante, s'imprégner de la description faite sur [`beta.gouv.fr`](https://beta.gouv.fr/startups)
+- [ ] Créer un canal dans le Slack beta.gouv pour la Startup, sur le format `startup-<nom de ta startup>` ou rejoindre le ou les canaux de ta Startup, identifiables par leur format : `startup-<nom de ta startup>[-<suffixe-optionnel>]`.
 
 ## Le premier mois
 - [ ] Participer à un événement d'onboarding en septembre (plus de détails à venir)
@@ -31,6 +38,7 @@ On se retrouve déjà le mercredi soir, tu peux proposer ton pot à ce moment-l�
    - [ ] Rencontre intra : comment les agents publiques créent leurs startups 
 [🔒`#domaine-intrapreneurs`](https://startups-detat.slack.com/messages/domaine-intrapreneurs)
    - [ ] Organiser ta propre rencontre sur un sujet qui te botte !
+- [ ] Si tu es dans une nouvelle Startup, communiquer les éléments de la fiche produit dans un article de blog, tweet, post LinkedIn…
 
 ## Au cours des 6 premiers mois
 
@@ -50,12 +58,6 @@ Si tu as la moindre question, utilise [🔒`#incubateur-help`](https://startups-
 [[illustrations/betagouv_interieur.jpg]]
 
 ***
-
-# Voici des éléments pour t'aider dans ta quête
-
-> L'ordre des éléments n'est pas anodin dans certains cas. Par exemple, il te faut une fiche sur beta.gouv.fr qui est créé sur Github pour ensuite autoriser la création de ton adresse email. Ton adresse email te permet de rejoindre Slack. 
-> Et une marraine ou un marrain pourra t'aider quand ça bloque ;)
-> Tous ces termes te font peur, pas de problème, c'est détaillé dans la suite. On sinon n'hésites pas à demander.
 
 ## Marrainage
 
@@ -146,41 +148,6 @@ Tu veux travailler dans les bureaux de Ségur ? Demande ton badge !
 
 
 > **ProTip** Tu vas souvent rencontrer des acronymes administratifs étranges. Pour t'aider, la commande `/trad` est disponible sur Slack ! N'hésite pas à enrichir ce glossaire partagé au fur et à mesure de tes découvertes  :wink:
-
-
-## Wouhou, je commence à bosser !
-
-### Nouvelle Startup
-
-- [Ecrire la fiche produit pour référencer la Startup](https://github.com/betagouv/beta.gouv.fr/blob/master/CONTRIBUTING.md#ajouter-une-startup) sur `beta.gouv.fr`.
-
-- Créer un canal dans le Slack beta.gouv pour la Startup, sur le format `startup-<nom de ta startup>`.
-
-- Communiquer sur cette nouvelle Startup dans un article de blog qui reprend les éléments de la fiche produit + Tweet et post LinkedIn… dans les premières semaines de la Startup.
-
-### Startup existante
-
-- S'imprégner de la description qui en est faite sur [`beta.gouv.fr`](https://beta.gouv.fr/startups)
-- Rejoindre le ou les canaux de ta Startup dans Slack, identifiables par leur format : `startup-<nom de ta startup>[-<suffixe-optionnel>]`.
-
-### Onboarding en groupe
-
-_(Proposition : première session test le 2 mai 2019)_
-
-On pense au batch suite à des loupés en 1 on 1.
-
-Fréquence régulière : 1 fois par mois, 10 participants maximum et 2 mentors minimum
-
-* 11h45 : Arrivée
-* 12h : Standup
-* 13h : Déj
-* 14h :
-  - Une partie "Choose your own adventure": 
-    - C'est quoi l’incubateur **aujourd'hui** (ça peut changer et les nouveaux arrivants sont encouragés à changer les choses qu'ils souhaitent changer)
-    - Les rituels : Slack, stand-up, grand séminaire
-    - Niveaux d'engagement
-* 15h Séminaire
-* 17h "Install party" (CMS, Github, adresse mail…)
 
 # Pour aller plus loin
 
