@@ -60,6 +60,8 @@ Si tu as la moindre question, utilise [🔒`#incubateur-help`](https://startups-
 ***
 # Plus de détails 
 
+> Quelques items de la To do d'arrivée sont développés ici. Pour voir toute la liste, aller sur [[Bienvenue#to-do-darrivée]] 
+
 ## Marrainage
 
 Le marrain ou la parraine est un membre de l'Incubateur depuis plus de 6 mois qui travaille sur une autre Startup d’État que la tienne.
