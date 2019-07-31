@@ -5,7 +5,7 @@ N'hésite pas à poser tes questions sur la mailing-liste [onboarding](mailto:on
 [[illustrations/betagouv_interieur.jpg]]
 
 <!--- START_CHECKLIST : Ne pas supprimer, c'est pour un script --->
-# Les choses à faire (ou pas) pour comprendre beta.gouv.fr
+# Les choses à faire (sans obligation, hein) pour comprendre beta.gouv.fr
 
 ## La première semaine
 - [ ] Découvrir la page [[Bienvenue]] (tu es déjà dessus ^^) sur le wiki qui m'explique tout un tas de choses indispensables comme :
