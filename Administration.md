@@ -1,28 +1,3 @@
-Tableau de bord
----------------
-
-Nous utilisons un [tableau de bord partagé](https://trello.com/b/LQONIILQ/infra) pour garder un trace de toute modification sur les outils que nous utilisons (Slack, OVH, etc…).
-
-Pense à y ajouter une brève description si tu:
- - crée un nouveau compte email
- - ajoute un nouveau domaine beta.gouv.fr
- - fait quelque chose de non standard pour régler un problème de production en urgence
- - etc…
-
-Listes de diffusion
--------------------
-
-Nous disposons d'un MX plan chez OVH pour le domaine `beta.gouv.fr`. Pour les modifier, il faut donc passer par l'[interface web d'OVH](https://www.ovh.com/fr/g1596.mail_mutualise_guide_dutilisation_mailing-list). Si vous n'avez pas les droits d'accès, demandez-les sur Slack, dans [🔒`#incubateur-secretaria`](https://startups-detat.slack.com/messages/incubateur-secretaria/).
-
-Plusieurs [[listes de diffusion]] sont disponibles, dont certaines, optionnelles, modifient votre niveau d'implication dans l'incubateur. Si vous souhaitez participer (ou simplement être au courant) des aspects stratégiques de la structure, par exemple, inscrivez-vous à `contact@beta.gouv.fr`.
-
-
-Agenda
-------
-
-Les évènements communs à tout l'incubateur sont référencés sur un [agenda public](https://calendar.google.com/calendar/embed?src=0ieonqap1r5jeal5ugeuhoovlg%40group.calendar.google.com&ctz=Europe/Paris). Il est visible par tous - y compris hors de l'incubateur -, et peut être ajouté à un gestionnaire d'agenda via son adresse [iCal](https://calendar.google.com/calendar/ical/0ieonqap1r5jeal5ugeuhoovlg%40group.calendar.google.com/public/basic.ics) ou [email](mailto:0ieonqap1r5jeal5ugeuhoovlg@group.calendar.google.com).
-
-
 Boîtes mail
 -----------
 
@@ -46,6 +21,29 @@ Le bot glossaire de Slack (`/trad`) est une instance de [`glossary-bot`](https:/
 
 _Plus d'informations sur [[notre usage de Slack|Slack]]._
 
+Agenda
+------
+
+Les évènements communs à tout l'incubateur sont référencés sur un [agenda public](https://calendar.google.com/calendar/embed?src=0ieonqap1r5jeal5ugeuhoovlg%40group.calendar.google.com&ctz=Europe/Paris). Il est visible par tous - y compris hors de l'incubateur -, et peut être ajouté à un gestionnaire d'agenda via son adresse [iCal](https://calendar.google.com/calendar/ical/0ieonqap1r5jeal5ugeuhoovlg%40group.calendar.google.com/public/basic.ics) ou [email](mailto:0ieonqap1r5jeal5ugeuhoovlg@group.calendar.google.com).
+
+Listes de diffusion
+-------------------
+
+Nous disposons d'un MX plan chez OVH pour le domaine `beta.gouv.fr`. Pour les modifier, il faut donc passer par l'[interface web d'OVH](https://www.ovh.com/fr/g1596.mail_mutualise_guide_dutilisation_mailing-list). Si vous n'avez pas les droits d'accès, demandez-les sur Slack, dans [🔒`#incubateur-secretaria`](https://startups-detat.slack.com/messages/incubateur-secretaria/).
+
+Plusieurs [[listes de diffusion]] sont disponibles, dont certaines, optionnelles, modifient votre niveau d'implication dans l'incubateur. Si vous souhaitez participer (ou simplement être au courant) des aspects stratégiques de la structure, par exemple, inscrivez-vous à `contact@beta.gouv.fr`.
+
+Tableau de bord
+---------------
+
+Nous utilisons un [tableau de bord partagé](https://trello.com/b/LQONIILQ/infra) pour garder un trace de toute modification sur les outils que nous utilisons (Slack, OVH, etc…).
+
+Pense à y ajouter une brève description si tu:
+ - crée un nouveau compte email
+ - ajoute un nouveau domaine beta.gouv.fr
+ - fait quelque chose de non standard pour régler un problème de production en urgence
+ - etc…
+
 Mots de passe
 -------------
 
@@ -62,4 +60,3 @@ Une base de données contenant tous les mots de passe nécessaires est donc acce
 La réponse ne sera pas nécessairement positive: l'intention sous-jacente est de diminuer le risque de perte de maîtrise sur des composants protégés par mot de passe en cas d'absence ou de départ d'un dépositaire de ces secrets, mais *pas* de constituer un accès standard aux secrets pour l'ensemble des membres de l'Incubateur.
 
 Il est bien évidemment hors de question de transmettre la clé et le mot de passe par le même canal. Le mot de passe ne doit **jamais** être transmis par écrit, uniquement à l'oral (en direct ou par téléphone), et la clé devrait être transmise uniquement par transfert physique (clé USB…). Si vous n'avez pas le choix et devez la transmettre par un moyen électronique, chiffrez-la avant de la transmettre.
-
