@@ -3,8 +3,14 @@ Boîtes mail
 
 Les membres des Startups peuvent obtenir une boîte mail de type `prenom.nom@beta.gouv.fr`. Pour l'obtenir, renseignez-vous sur la page [Marrainage](https://github.com/betagouv/beta.gouv.fr/wiki/Marrainage).
 
+### ✨ Recommandé ✨ Configurez votre client mail local (mail, spark ...)  
+- Sur [Mail de Mac OS](https://docs.ovh.com/fr/emails/guide-configuration-mail-de-mac-el-capitan/)
+- Sur [Thunderbird](https://docs.ovh.com/fr/emails/configuration-email-configuration-pour-thunderbird/)
 
-#### <a name="configuration-gmail"></a>Envoi de mails `@beta.gouv.fr` depuis gmail
+### Webmail OVH
+[https://www.ovh.com/fr/mail/](https://www.ovh.com/fr/mail/)
+
+### <a name="configuration-gmail"></a>Envoi de mails `@beta.gouv.fr` depuis gmail
 
 Vous pouvez configurer gmail pour pouvoir envoyer des emails depuis l'adresse `@beta.gouv.fr`.
 
