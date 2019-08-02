@@ -104,23 +104,17 @@ _Avez-vous bien suivi les étapes pour créé la fiche sur beta.gouv.fr en passa
 
 ### Signatures du compte email
 
-Pour la signature de ton compte email, l'adresse en @beta.gouv.fr montre le caractère officiel de ta participation à la communauté, la signature doit expliciter la relation qui te lie avec la communauté.
+Pour la signature de ton compte email, l'adresse en @beta.gouv.fr montre le caractère officiel de ta participation à la communauté. Il ne faut pas faire figurer dans ta signature un rattachement professionnel à la DINSIC pouvant porter à confusion. Pour cela, il ne faut pas mentionner "Incubateur de Services Numériques – DINSIC" ni "20, Avenue de Ségur, 75007 Paris"
 
-Pour les salariés d'un des titulaires des marchés dev ou coach:
- - Consultant <<Titulaire du marché>> auprès de beta.gouv.fr
- - Développeur <<Titulaire du marché>> auprès de beta.gouv.fr
- - Coach <<Titulaire du marché>> auprès de beta.gouv.fr
+Un exemple valide de signature : 
+> Jean BON
+>
+> Chargé de Développement
+>
+> Équipe Lambda - beta.gouv.fr
+>
+> jean.bon@beta.gouv.fr – +33.(0)6.XX.XX.XX.XX
 
-Pour les indépendants portés par un titulaire des marchés dev ou coach:
- - Consultant indépendant auprès de beta.gouv.fr
- - Développeur indépendant auprès de beta.gouv.fr
- - Coach indépendant auprès de beta.gouv.fr
-
-Pour les membres de l’équipe DINSIC:
- - Consultant beta.gouv.fr
- - Développeur beta.gouv.fr
- - Coach beta.gouv.fr
- 
 ## Slack
 
 - Se [créer un compte](https://startups-detat.slack.com/signup) sur notre Slack.
