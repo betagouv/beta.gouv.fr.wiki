@@ -104,8 +104,7 @@ _Avez-vous bien suivi les étapes pour créé la fiche sur beta.gouv.fr en passa
 
 ### Signatures du compte email
 
-Pour la signature de ton compte email, l'adresse en @beta.gouv.fr montre le caractère officiel de ta participation à la communauté. Il ne faut pas faire figurer dans ta signature un rattachement professionnel à la DINSIC pouvant porter à confusion. 
-Si tu souhaite quand même utiliser une signature, il ne faut pas mentionner "Incubateur de Services Numériques – DINSIC" ni "20, Avenue de Ségur, 75007 Paris"
+Il ne faut pas faire figurer dans ta signature un rattachement professionnel à la DINSIC pouvant porter à confusion. Pour cela, il ​te suffit de ne pas mentionner "Incubateur de Services Numériques – DINSIC​ ​20, Avenue de Ségur, 75007 Paris"​ mais uniquement ton appartenance à une équipe de beta.gouv.fr​
 
 Un exemple valide de signature : 
 > Jean BON
