@@ -104,16 +104,16 @@ _Avez-vous bien suivi les étapes pour créé la fiche sur beta.gouv.fr en passa
 
 ### Signatures du compte email
 
-Il ne faut pas faire figurer dans ta signature un rattachement professionnel à la DINSIC pouvant porter à confusion. Pour cela, il ​te suffit de ne pas mentionner "Incubateur de Services Numériques – DINSIC​ ​20, Avenue de Ségur, 75007 Paris"​ mais uniquement ton appartenance à une équipe de beta.gouv.fr​
+Nous distribuons des adresses à tout membre de la communauté, il ne faut toutefois pas faire figurer dans ta signature un rattachement professionnel à la DINSIC pouvant porter à confusion. Pour cela, il ​te suffit de ne pas mentionner "Incubateur de Services Numériques – DINSIC​ ​20, Avenue de Ségur, 75007 Paris"​ mais uniquement ton appartenance à une équipe de beta.gouv.fr​
 
 Un exemple valide de signature : 
-> Jean BON
+> Jean LOUIS
 >
 > Chargé de Développement
 >
 > Équipe Lambda - beta.gouv.fr
 >
-> jean.bon@beta.gouv.fr – +33.(0)6.XX.XX.XX.XX
+> jean.louis@beta.gouv.fr – +33.(0)6.XX.XX.XX.XX
 
 ## Slack
 
