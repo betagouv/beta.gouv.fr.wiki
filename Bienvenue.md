@@ -102,6 +102,25 @@ _Avez-vous bien suivi les étapes pour créé la fiche sur beta.gouv.fr en passa
 
 > Ton·ta marrain·e se connectera en premier. Il recevra un courriel avec un lien de connexion périssable. En cliquant sur le lien, il pourra choisir entre te créer une redirection ou un compte @beta.gouv.fr.
 
+### Signatures du compte email
+
+Pour la signature de ton compte email, l'adresse en @beta.gouv.fr montre le caractère officiel de ta participation à la communauté, la signature doit expliciter la relation qui te lie avec la communauté.
+
+Pour les salariés d'un des titulaires des marchés dev ou coach:
+ - Consultant <<Titulaire du marché>> auprès de beta.gouv.fr
+ - Développeur <<Titulaire du marché>> auprès de beta.gouv.fr
+ - Coach <<Titulaire du marché>> auprès de beta.gouv.fr
+
+Pour les indépendants portés par un titulaire des marchés dev ou coach:
+ - Consultant indépendant auprès de beta.gouv.fr
+ - Développeur indépendant auprès de beta.gouv.fr
+ - Coach indépendant auprès de beta.gouv.fr
+
+Pour les membres de l’équipe DINSIC:
+ - Consultant beta.gouv.fr
+ - Développeur beta.gouv.fr
+ - Coach beta.gouv.fr
+ 
 ## Slack
 
 - Se [créer un compte](https://startups-detat.slack.com/signup) sur notre Slack.
