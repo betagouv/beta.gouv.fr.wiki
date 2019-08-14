@@ -60,5 +60,13 @@ De façon générale, mettre l'adresse `compta` en copie de tous les mails conte
 
 ## Lorsque c'est trop compliqué : la carte bleue
 
-Coming soon ...
-Contactez :[:speech_balloon:`#incubateur-compta`](https://startups-detat.slack.com/messages/incubateur-compta/)
+La carte bleu permet d'acheté des services innovants pour un montant maximum de 2000 TTC par transaction et 25 000 € HT.
+Vous ne pouvez pas acheter d'abonnement, vous devez sélectionner les offres pré-payé. 
+Vous devez justifier que le service acheté n'est pas en concurrence avec un marché publique de la DINSIC.
+
+Pour plus de détails, contactez :[:speech_balloon:`#incubateur-compta`](https://startups-detat.slack.com/messages/incubateur-compta/)
+
+## Livraison de colis
+
+Si vous voulez faire livrer à Ségur: DINSIC - Beta.gouv.fr - Bureau 5.515 / 5 avenue de saxe / 75007 - Paris (vous pouvez adapter le numéro du bureau). 
+Sinon il suffit de passer au service Colis (au RDC, au lieu de prendre l'ascenseur A: continuer dans le couloir jusqu'au niveau de la porte extérieur, il y a des petits escaliers juste avant, c'est le dernier bureau sur la droite)
