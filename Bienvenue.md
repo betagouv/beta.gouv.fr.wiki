@@ -137,13 +137,13 @@ Tu veux travailler dans les bureaux de Ségur ? Demande ton badge !
 1. Télécharger le [formulaire de demande de badge modifiable sur slack](https://startups-detat.slack.com/files/U04MM5D22/FKATMR059/formulaire_unique_arrive__e-de__part_vf.pdf) ou [sur le wiki DINSIC (en accès limité)](https://dinsic.xwiki.com/xwiki/bin/login/XWiki/XWikiLogin;jsessionid=57DD606561AB79E7FDB6310EC18AC324?srid=VdLCm0oG&xredirect=%2Fxwiki%2Fbin%2Fview%2FDINSIC%2FFonctions_transverses%2FPole_des_affaires_generales%2FBadges%2F%3Fsrid%3DVdLCm0oG#Attachments)
 - Le remplir (possible directement depuis son PC avec un logiciel compatible, sinon en papier) avec :
   - Demandeur
-     - Hela Ghariani
+     - Florian Delezenne
      - Service : Incubateur de service numérique
   - Résident bénéficiaire 
      - Bien indiquer une date de prise de fonction et une date de fin de fonction (même approximative).
   - Responsable Hiérarchique
-     - Hela Ghariani
-     - Fonction : Directrice
+     - Florian Delezenne
+     - Fonction : Directeur
      - Délégation de signature donnée au résident bénéficiaire : Non
   - Service d'affectation
      - Service : Incubateur de service numérique
@@ -157,7 +157,7 @@ Tu veux travailler dans les bureaux de Ségur ? Demande ton badge !
      - Accès au restaurant adminsitratif : Ségur-Fontenoy
      - Gestion du temps : Agent ne bénéficiant pas du badgeage horaire
   - Ne pas compléter la deuxième page (sauf la date)
-2. Envoyer simultanément le formulaire et une photo carré couleur de face à l'email à affairesgenerales.dinsic@modernisation.gouv.fr en mettant Hela en cc avec son email en @beta.gouv.fr
+2. Envoyer simultanément le formulaire et une photo carré couleur de face à l'email à affairesgenerales.dinsic@modernisation.gouv.fr en mettant Florian en cc avec son email en @beta.gouv.fr
 3. Ou l'imprimer et le donner à Angela dans le bureau après celui du directeur si vous êtes sur place.
 
 
