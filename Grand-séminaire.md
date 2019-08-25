@@ -4,9 +4,6 @@
 **Le prochain Grand Séminaire (V) aura lieu les 28 et 29 mai 2019 à la Ferme de la Montagne et vous êtes tou·te·s invité·e·s à y participer !**
 Afin que nous puissions nous organiser dans les semaines à venir, merci de bien vouloir vous inscrire si vous souhaitez participer et/ou contribuer !
 
-https://docs.google.com/spreadsheets/d/1E00VFIZee20S5Ceq241aSUgu42IqKHKh_AxNt1ZBJPc/edit#gid=564537097
-
-
 ***
 
 Tous les 6 mois, la communauté beta.gouv.fr propose à l’ensemble des personnes intervenants sur des Startups d’État ou dans des incubateurs de se réunir pendant 2 jours à l’air frais.
