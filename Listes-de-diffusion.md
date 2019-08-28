@@ -28,8 +28,8 @@ Pour créer une nouvelle adresse de contact, il faut demander un admin OVH sur [
 - `/emails leave <nom_de_la_liste> <prenom.nom@beta.gouv.fr>` : retirer prenom.nom@beta.gouv.fr de la liste nom_de_la_liste
 
 Exemples : 
-/emails join contact@covoiturage.beta.gouv.fr jean.louis@beta.gouv.fr : ajouter jean.louis@beta.gouv.fr à la liste contact@covoiturage.beta.gouv.fr
-/emails join contact jean.louis@beta.gouv.fr : ajouter jean.louis@beta.gouv.fr à la liste contact@beta.gouv.fr
+- /emails join contact@covoiturage.beta.gouv.fr jean.louis@beta.gouv.fr : ajouter jean.louis@beta.gouv.fr à la liste contact@covoiturage.beta.gouv.fr
+- /emails join contact jean.louis@beta.gouv.fr : ajouter jean.louis@beta.gouv.fr à la liste contact@beta.gouv.fr
 
 _Commande implémentée par [`slack-ovh`](https://github.com/sgmap/slack-ovh) et hébergée sur le Heroku de l'Incubateur._
 
