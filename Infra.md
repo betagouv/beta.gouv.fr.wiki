@@ -105,7 +105,7 @@ Aller [Gitlab](https://gitlab.incubateur.net)
 S'enregistrer avec une email @beta.gouv.fr, puis créer ou rejoindre les projets.
 
 Support:
-- @jpic (24/7) sur [🔒`#incubateur-ops`](https://startups-detat.slack.com/messages/incubateur-ops/)
+- [🔒`#incubateur-ops`](https://startups-detat.slack.com/messages/incubateur-ops/)
 
 # Services pratiques pour lancer un site Web
 
