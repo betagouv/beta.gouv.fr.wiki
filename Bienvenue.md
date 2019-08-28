@@ -28,7 +28,7 @@ On se retrouve déjà le mercredi soir, tu peux proposer ton pot à ce moment-l�
 - [ ] Proposer de l'aide à quelqu'un en galère dans l'openspace
 - [ ] Venir à un point de rencontre régulier :
     - [ ] Rencontre dev : partage sur les pratiques de développement informatiques 
-[🔒`#domaine-devl`](https://startups-detat.slack.com/messages/domaine-dev) - 2ème mercredi du mois de 10h30 à 12h
+[🔒`#domaine-dev`](https://startups-detat.slack.com/messages/domaine-dev) - 2ème mercredi du mois de 10h30 à 12h
    - [ ] Rencontre coach : comment accompagner une startup d'état 
 [🔒`#incubateur-coaching`](https://startups-detat.slack.com/messages/incubateur-coaching) - 1ème mercredi du mois de 10h30 à 12h)
    - [ ] Rencontre bizdev : comment déployer les startups 
