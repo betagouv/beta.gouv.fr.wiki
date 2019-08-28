@@ -9,6 +9,7 @@ Les mailing-lists suivantes sont disponibles. Toutes les adresses sont à postfi
 | `dinsic`       | Rares éléments administratifs nécessitant un lien contractuel (fiches de paie, gestion des ordres de mission…). | Membres agents de la DINSIC.                                | Secrétariat. Hiérarchie DINSIC.        |
 | `alumni`      | Nouvelles de l'incubateur, possibilités de retrouvailles.                                                       | Ancien·ne·s membres n'ayant plus de relation contractuelle. | Membres.                               |
 | `coachs`     | Discussions, tips, infos sur le coaching de Startups d'Etat                                                                           | Membres volontaires.                                    | Les membres de la NL. |
+| `onboarding` | Embarquement des nouvelles et des nouveaux                                                                           | Membres volontaires.                                    | Marrains. Parraines. |
 
 
 
