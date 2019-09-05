@@ -72,4 +72,4 @@ Prolonger la durée d'activation d'un membre pour éviter les bugs (problèmes d
 1. Connectez-vous sur la [page Gith référençant tous les membres de bêta](https://github.com/betagouv/beta.gouv.fr/tree/master/content/_authors)
 2. Recherchez votre nom ou celui de la personne dont la date d'activation a expiré ou va expirer
 3. Après avoir ouvert cette fiche du type "prénom.nom.md", modifiez la date "end" par celle nécessaire.
-4. Note pour relecture : Faut-il commit dans master ou créer une nouvelle branche ?
+4. Enfin, choisissez : "créer une nouvelle branche".
