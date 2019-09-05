@@ -66,3 +66,10 @@ Une base de données contenant tous les mots de passe nécessaires est donc acce
 La réponse ne sera pas nécessairement positive: l'intention sous-jacente est de diminuer le risque de perte de maîtrise sur des composants protégés par mot de passe en cas d'absence ou de départ d'un dépositaire de ces secrets, mais *pas* de constituer un accès standard aux secrets pour l'ensemble des membres de l'Incubateur.
 
 Il est bien évidemment hors de question de transmettre la clé et le mot de passe par le même canal. Le mot de passe ne doit **jamais** être transmis par écrit, uniquement à l'oral (en direct ou par téléphone), et la clé devrait être transmise uniquement par transfert physique (clé USB…). Si vous n'avez pas le choix et devez la transmettre par un moyen électronique, chiffrez-la avant de la transmettre.
+
+Prolonger la durée d'activation d'un membre pour éviter les bugs (problèmes de badges, désabonnement des mailings list, accès au repot…)
+-------------
+1. Connectez-vous sur la [page Gith référençant tous les membres de bêta](https://github.com/betagouv/beta.gouv.fr/tree/master/content/_authors)
+2. Recherchez votre nom ou celui de la personne dont la date d'activation a expiré ou va expirer
+3. Après avoir ouvert cette fiche du type "prénom.nom.md", modifiez la date "end" par celle nécessaire.
+4. Note pour relecture : Faut-il commit dans master ou créer une nouvelle branche ?
