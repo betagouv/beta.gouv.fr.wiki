@@ -5,6 +5,8 @@ L'incubateur utilise [Slack](http://startups-detat.slack.com/) comme service de 
 - **Avec une adresse email en `@beta.gouv.fr` :** aller sur http://startups-detat.slack.com/ et se créer un compte.
 - **Avec n'importe quel autre email :** demander à @ishan, par exemple.
 
+Nous t'incitons fortement à compléter ton profil Slack, avec ton mail, ton numéro de téléphone et ton rôle dans la communauté beta.gouv.fr et chez Etalab, afin que celles et ceux qui ne te connaissent pas puissent facilement t'identifier. Sans que cela soit obligatoire, nous t'encourageons également à rajouter une photo où tu es reconnaissable. 
+
 ## Inviter d'autres personnes
 
 Tu peux inviter des personnes avec qui ça a du sens de discuter sur notre Slack. Pour éviter de créer le sentiment qu'on se parle dans un lieu rempli d'étrangers, tu as la responsabilité de veiller à ce que ces personnes se présentent (sur [🔒`#incubateur-nouveaux`](https://startups-detat.slack.com/messages/incubateur-nouveaux/)) au reste de la communauté.
