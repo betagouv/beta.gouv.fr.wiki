@@ -1,7 +1,7 @@
 
 ***
 
-**Le prochain Grand Séminaire (V) aura lieu les 28 et 29 mai 2019 à la Ferme de la Montagne et vous êtes tou·te·s invité·e·s à y participer !**
+**Le prochain Grand Séminaire (VI) est en cours d'organisation**
 Afin que nous puissions nous organiser dans les semaines à venir, merci de bien vouloir vous inscrire si vous souhaitez participer et/ou contribuer !
 
 ***
