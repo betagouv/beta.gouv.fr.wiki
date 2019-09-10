@@ -155,3 +155,11 @@ https://doodle.com/poll/bprbisqzqfaere
 
 Merci à tous par avance,
 ``` 
+
+## Dates des précédents séminaires campagne 
+
+- 28 et 29 mai 2019
+- 24 et 25 octobre 2018
+- 16 et 17 mai 2018
+- 16 et 17 octobre 2017
+- printemps 2017
