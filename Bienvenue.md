@@ -138,7 +138,7 @@ Tu veux travailler dans les bureaux de Ségur ? Demande ton badge !
 - Le remplir (possible directement depuis son PC avec un logiciel compatible, sinon en papier) avec :
   - Demandeur
      - Florian Delezenne
-     - Service : Incubateur de service numérique
+     - Service : Incubateur de services numériques
   - Résident bénéficiaire 
      - Bien indiquer une date de prise de fonction et une date de fin de fonction (même approximative).
   - Responsable Hiérarchique
