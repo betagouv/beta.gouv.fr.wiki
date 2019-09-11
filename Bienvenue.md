@@ -151,7 +151,7 @@ Tu veux travailler dans les bureaux de Ségur ? Demande ton badge !
      - Bureau : 5.515
   - Site d'affectation
      - Ségur
-  - Site d'accès aux sites
+  - Droit d'accès aux sites
      - Ségur
   - Droits ressources Humaines
      - Accès au restaurant adminsitratif : Ségur-Fontenoy
