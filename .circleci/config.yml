@@ -1,0 +1,19 @@
+jobs:
+  clone:
+    docker:
+      - image: circleci/node
+    steps:
+      - run: git clone https://github.com/betagouv/beta.gouv.fr.wiki.git
+      - run: cd beta.gouv.fr.wiki; git push master $CIRCLE_REPOSITORY_URL 
+workflows:
+  version: 2
+  nightly:
+    triggers:
+      - schedule:
+          cron: "0 0 * * *"
+          filters:
+            branches:
+              only:
+                - master
+  clone:
+    - clone
