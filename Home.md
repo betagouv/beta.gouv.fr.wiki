@@ -7,7 +7,7 @@ Il s'agit d'un recueil de consensus, en perpétuelle évolution au gré des appr
 
 # Tu viens de nous rejoindre ? 
 
-### Rends toi sur la page :hatching_chick:[[Bienvenue]]:hatching_chick: pour créer tes accès à nos services ! 
+### Rends toi sur la page :hatching_chick:[Bienvenue](Bienvenue):hatching_chick: pour créer tes accès à nos services ! 
 
 - Si tu as des questions, n'hésite pas à demander aux personnes qui sont avec toi dans le bureau ;
 - tu peux aussi demander à ton marrain,
