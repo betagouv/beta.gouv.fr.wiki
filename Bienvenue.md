@@ -98,7 +98,7 @@ Demande à ton équipe de te trouver un marrain ou une parraine; ou fait une dem
 
 _Avez-vous bien suivi les étapes pour créé la fiche sur beta.gouv.fr en passant par Github ? Si ce n'est pas le cas, vous ne pourrez pas créer l'adresse email._
 
-- Ton·ta marrain·e pourra [te créer une adresse mail @beta.gouv.fr](https://secretariat-beta.herokuapp.com), il faudra lui communiquer une adresse email pour pouvoir recevoir tes identifiants.
+- Ton·ta marrain·e pourra [te créer une adresse mail @beta.gouv.fr (Attention l'outil n'est a utilisé que par ton·ta marrain·e)](https://secretariat.beta.gouv.fr), il faudra lui communiquer une adresse email pour pouvoir recevoir tes identifiants.
 
 > Ton·ta marrain·e se connectera en premier. Il recevra un courriel avec un lien de connexion périssable. En cliquant sur le lien, il pourra choisir entre te créer une redirection ou un compte @beta.gouv.fr.
 
