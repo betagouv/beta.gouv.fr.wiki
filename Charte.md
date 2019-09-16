@@ -38,6 +38,9 @@ Ici, on a le droit…
 
 > D'après [Gov.UK](https://twitter.com/gilest/status/735131901900521472), traduction par [BetaGouv](https://twitter.com/hussardnum/status/735438348215541762).
 
-Après avoir adopté cette charte en bloc, on a aussi décidé:
-- on a le droit de saluer et d'être salué·e comme on le souhaite: avec ou [sans contact](http://romy.tetue.net/mille-milliards-de-mille-bises)
-- on a le droit de dire "ce que tu viens de dire est déplacé" quand on est témoin ou victime d'une remarque sexiste, raciste ou plus généralement déplacée (il est conseillé de ne pas en ajouter et notamment de ne pas sermonner ; on parle aussi de "call-out" pour décrire ce protocole)
+Après avoir adopté cette charte en bloc, on a aussi décidé :
+
+Ici, on a le droit…
+
+- de saluer et d'être salué·e comme on le souhaite: avec ou [sans contact](http://romy.tetue.net/mille-milliards-de-mille-bises)
+- de dire "ce que tu viens de dire est déplacé" quand on est témoin ou victime d'une remarque sexiste, raciste ou plus généralement déplacée (il est conseillé de ne pas en ajouter et notamment de ne pas sermonner ; on parle aussi de "call-out" pour décrire ce protocole)
