@@ -14,7 +14,7 @@ Il s'agit d'un recueil de consensus, en perpétuelle évolution au gré des appr
 - si tu as déjà tes accès Slack, tu peux demander de l'aide sur [:speech_balloon:`#incubateur-help`](https://startups-detat.slack.com/messages/incubateur-help/) ;
 - et par mail à `contact@beta.gouv.fr`.
 
-# Besoins d'une information précise ?
+# Besoin d'une information précise ?
 - Aide
   - Slack [:speech_balloon:`#incubateur-help`](https://startups-detat.slack.com/messages/incubateur-help/)
   - Mail `contact@beta.gouv.fr` 
