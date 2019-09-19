@@ -82,7 +82,9 @@ Concernant l'HTTPS, il faut également:
 
 ## Suivi de l'audience d'un site
 
-Une instance de [Matomo](https://matomo.org/) (anciennement appelé Piwik) est [disponible](http://stats.data.gouv.fr). Demande la création d'un compte pour ton projet sur le canal #incubateur-ops du [Slack](https://github.com/betagouv/beta.gouv.fr/wiki/Slack) de beta.gouv. Tu pourras ensuite intégrer le code de suivi fourni par Matomo dans le code de ton application.
+Une instance de [Matomo](https://matomo.org/) (anciennement appelé Piwik) est [disponible](http://stats.data.gouv.fr). Elle est gracieusement mis à disposition par Etalab et n'a pas de SLA.
+Demande la création d'un compte pour ton projet sur le canal #etalab-ops du [Slack](https://github.com/betagouv/beta.gouv.fr/wiki/Slack) de beta.gouv. 
+Tu pourras ensuite intégrer le code de suivi fourni par Matomo dans le code de ton application.
 
 ## Design Systeme
 
