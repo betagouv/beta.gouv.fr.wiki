@@ -29,7 +29,7 @@ Il s'agit d'un recueil de consensus, en perpétuelle évolution au gré des appr
   - [[Comment parler de l'Incubateur | comment présenter beta.gouv.fr]] ?
   - [[identité visuelle | Identite-visuelle---Logo---Image]]
   - Kifs [:speech_balloon:`#incubateur-kifs`](https://startups-detat.slack.com/messages/incubateur-kifs)
-- Compta ([:speech_balloon:`#incubateur-compta`](https://startups-detat.slack.com/messages/incubateur-compta) / :speech_balloon:`@hela` / :speech_balloon:`@guillett` )
+- Compta ([:speech_balloon:`#incubateur-compta`](https://startups-detat.slack.com/messages/incubateur-compta) / :speech_balloon:`@florian` / :speech_balloon:`@guillett` / :speech_balloon:`@julien` )
   - [[Etablir une convention de partenariat]]
   - [[Gérer son budget]]
 - Embauche ([:speech_balloon:`#incubateur-embauche`](https://startups-detat.slack.com/messages/incubateur-embauche) / :speech_balloon:`@Jihane`)
