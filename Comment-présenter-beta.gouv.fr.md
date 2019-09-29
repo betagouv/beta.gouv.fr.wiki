@@ -2,17 +2,17 @@ Cette page a été réalisée sur la base de nos retours d'expériences pour aid
 
 ## "Startup d'État" ?
 
-=> En résumé : Startup d'État est à considérer comme une marque ou une approche.
+_En résumé : Startup d'État est à considérer comme une marque ou une approche._
 
-L'expression Startup d'État a été employée pour la première fois en 2013, avec pour objectif d'intriguer, de susciter la conversation par cette oxymore. Elle prête toutefois à confusion : qu'est-ce qu'une Startup d'État ? Est-ce une entreprise privée financée par des fonds publics ? (réponse : non.) Quel est son statut juridique ?
+L'expression Startup d'État a été employée pour la première fois en 2013, avec pour objectif d'intriguer, de susciter la conversation par cet oxymore. Elle prête toutefois à confusion : qu'est-ce qu'une Startup d'État ? est-ce une entreprise privée financée par des fonds publics ? quel est son statut juridique ?
 
-Le plus souvent, la Startup d'État n'a pas de personnalité juridique. Il s'agit simplement d'une équipe en charge de résoudre un problème, hébergée au sein de l'État, qui utilise un certain nombre d'éléments de méthodes, d'outils, de pratiques développées par les entreprises du numérique. L'objectif est toujours d'apporter le maximum de valeur aux usagers, en résolvant des problèmes concrets. 
+Le plus souvent, la Startup d'État n'a pas de personnalité juridique. Il s'agit simplement d'une équipe en charge de résoudre un problème, hébergée au sein de l'État, qui utilise un certain nombre d'éléments de méthodes, d'outils, de pratiques développées dans les entreprises du numérique dès le début des années 2000. L'objectif est toujours d'apporter le maximum de valeur aux usagers, en résolvant des problèmes concrets. 
 
-Pour faciliter la compréhension de son public, il est préférable d'éviter de parler de "Startup d'État" pour désigner les services développés et de privilégier l'expression "approche Startup d'État". (Avec la majuscule à Startup d’État qui signifie qu’on introduit un concept entier, par opposition à startup d’État, qui laisse entendre que c’est une startup de l’État, avec toutes les questions de statut moral ; c’est comme les guillemets, mais sans l’aspect dépréciatif). Chez beta.gouv.fr, donc, **nous construisons des services publics numériques, selon l'approche Startup d'État**. 
+Il est préférable d'éviter de parler de "Startup d'État" pour désigner les services développés et privilégier l'expression "services conçus selon l'approche Startup d'État". (Avec la majuscule à Startup d’État qui signifie qu’on introduit un concept entier, par opposition à startup d’État, qui laisse entendre que c’est une startup de l’État, avec toutes les questions de statut moral ; c’est comme les guillemets, mais sans l’aspect dépréciatif). Chez beta.gouv.fr, donc, **nous construisons des services publics numériques, selon l'approche Startup d'État**. 
 
-## Parler de nos réalisations plutôt que de notre méthode
+## Impact
 
-Si la méthode est importante (parce qu'elle diffère de ce qui est usuellement pratiqué au sein du secteur public), il convient de ne pas se focaliser dessus. En effet, ce qui importe surtout, ce sont les réalisations du réseau beta.gouv.fr, et leur impact dans la vie réelle. Il est ainsi beaucoup plus parlant de parler d'un service qui "permet à des millions de personnes de savoir à quelles aides elles ont droit" ([mes-aides.gouv.fr](https://mes-aides.gouv.fr/)) plutôt que d'évoquer une plateforme construite selon des "méthodes agiles".
+Afin de présenter l'impact du réseau beta.gouv.fr, rien de tel que des exemples concrets : par exemple, ([mes-aides.gouv.fr](https://mes-aides.gouv.fr/)) est un service qui permet à des millions de personnes de savoir à quelles aides elles ont droit.
 
 Ainsi, nous construisons des services publics numériques qui peuvent : 
 - Simplifier la vie des usagers (parents d'élèves et intendants grâce à [Dossiersco](https://beta.gouv.fr/startups/dossiersco.html), entreprises grâce à Mon-entreprise.fr, agents publics grâce à [Zam](https://beta.gouv.fr/startups/zam.html)) ;
@@ -21,9 +21,9 @@ Ainsi, nous construisons des services publics numériques qui peuvent :
 
 L'impact réel de ces services numériques est en général mis à jour sur une page *url_startup/stats*. Exemple : pix.fr/stats.
 
-## Parler de ce qui nous différencie
+## Approche
 
-Si vous souhaitez décrire l'approche Startup d'État et illustrer ses spécificités par rapport aux méthodes habituelles employées dans les administrations publiques, nul besoin d'employer un langage jargonneux ("agile", "scrum", etc) : il est tout à fait envisageable d'expliquer nos partis-pris de manière concise. Les grandes différences dans nos manières de faire sont illustrées au sein [du manifeste de beta.gouv.fr](https://beta.gouv.fr/incubateurs/) et peuvent être reformulées ainsi :  
+L'approche Startup d'État diffère de ce qui est usuellement pratiqué au sein du secteur public dans la conception de services numériques. Il est souvent contre-productif d'employer un langage jargonneux ("agile", "scrum", etc) pour décrire comment nous travaillons. Les grandes différences dans nos manières de faire sont résumées au sein [du manifeste de beta.gouv.fr](https://beta.gouv.fr/incubateurs/) et peuvent être reformulées ainsi :  
 
 1. **Nous cherchons constamment l'impact** : les décisions et priorités des équipes sont guidées par les retours des utilisateurs et non par un cahier des charges défini une fois pour toute par l'administration. Tandis que ce dernier impose une fois pour toute un calendrier et une spécification du produit attendu, l'écoute des besoins usagers conduit à faire évoluer le service au fil de l'eau. 
 2. **Nous constituons des équipes autonomes**, responsables de leur budget et de leurs outils, et constituées d'experts du numérique travaillant au sein de l'État. En particulier, nos équipes bénéficient d'un espace de liberté pour innover, sans avoir par exemple à passer par les règles inhérentes à la structure ou par les circuits de validation habituels.
@@ -45,9 +45,9 @@ Cette phrase (citation d'Hela Ghariani) peut également permettre d'expliquer si
 
 ## Éviter le jargon
 
-beta.gouv.fr est un réseau au carrefour du monde du numérique (startups, communauté du libre, etc) et de celui de l'administration bureaucratique, deux univers culturels portant en eux une série de valeurs, de principes et surtout, d'expressions linguistiques jargonneuses, souvent impénétrables par ceux qui n'en sont pas.
+beta.gouv.fr est un réseau au carrefour du monde du numérique (startups, communauté du libre, etc) et de celui de l'administration bureaucratique, deux univers culturels portant en eux une série de valeurs, de principes et surtout, d'expressions linguistiques jargonneuses, souvent impénétrables par celles et ceux qui n'en sont pas.
 
-Il est souvent tentant d'adopter le langage de ces mondes (multiplier les acronymes administratifs obscurs, discuter "open innovation", "méthodes agiles", "hackathon", "disruption") parce qu'ils sont à la mode ou qu'ils sont confortables dans une logique d'entresoi. 
+Il est souvent tentant d'adopter le langage de ces mondes (multiplier les acronymes administratifs obscurs, discuter "open innovation", "méthodes agiles", "hackathon", "disruption") parce qu'ils sont à la mode ou qu'ils sont confortables dans une logique d'entre-soi. 
 
 Ces habitudes de langage nuisent cependant à l'objectif que nous poursuivons (améliorer le service public de l'intérieur grâce au levier du numérique) principalement à deux titres : 
 - elles complexifient la compréhension de ce que nous faisons par notre public (les administrations que nous accompagnons, le grand public que nous essayons d'aider, etc) et, en conséquence, ralentit la diffusion des savoirs et des bonnes pratiques ;
