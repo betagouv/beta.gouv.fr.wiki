@@ -45,7 +45,7 @@ Pour toute demande sur les conditions de ton intervention, tu peux contacter din
 	* Diariata Diaw - Assistante projet Secteur Public - ddiaw@octo.com - 06 84 67 75 43
 	* Eric Lenglemetz - Partner Secteur Public - elenglemetz@octo.com - 06 07 40 23 84
 	* Elise Martin - Business Manager - emartin@octo.com - 06 32 16 25 52
-        * Geoffroy Leduc - gleduc@octo.com - 06 42 39 54 39
+	* Geoffroy Leduc - gleduc@octo.com - 06 42 39 54 39
 - Administratif et financier :
 	* Envoi de facture : soustraitance@octo.com (y compris Fati et Diariata)
 	* Questions relatives au statut d’une facture : ap.france.support@accenture.com ou par téléphone au 0800-919-690 (ligne gratuite en France)
