@@ -9,7 +9,9 @@ Attention : avec ou sans redirection, une adresse existante est demandée.
 
 > Nous utilisons OVH pour le service de courrier électronique.
 
-Ton adresse peut être une redirection ou un compte à part entière. La différence tient à la façon de _recevoir_ des mails à cette adresse; dans les deux cas tu pourras _envoyer_ des mails à partir de cette adresse et la façon de le faire sera la même.
+Ton adresse peut être une redirection ou un compte à part entière. La différence tient à la façon de _recevoir_ des mails à cette adresse. De plus, dans le deuxième cas, tu pourras _envoyer_ des mails à partir de cette adresse.
+
+(Plus précisément - dans les deux cas tu _devrais pouvoir_ envoyer des mails à partir de l'adresse `beta.gouv`, mais si tu optes pour une redirection simple, tu ne recevras pas les informations qui te permettraient de configurer ton accès au serveur d'expédition beta.gouv.)
 
 
 ## Comment recevoir des mails ?
