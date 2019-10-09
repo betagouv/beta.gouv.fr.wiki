@@ -157,8 +157,9 @@ Tu veux travailler dans les bureaux de Ségur ? Demande ton badge !
      - Accès au restaurant adminsitratif : Ségur-Fontenoy
      - Gestion du temps : Agent ne bénéficiant pas du badgeage horaire
   - Ne pas compléter la deuxième page (sauf la date)
-2. Envoyer simultanément le formulaire et une photo carré couleur de face à l'email à affairesgenerales.dinsic@modernisation.gouv.fr en mettant Florian en cc avec son email en @beta.gouv.fr
-3. Ou l'imprimer et le donner à Angela dans le bureau après celui du directeur si vous êtes sur place.
+2. Envoyer simultanément le formulaire et une photo carré couleur de face à l'email à affairesgenerales.dinsic@modernisation.gouv.fr en:
+ - mettant Florian en cc avec son email en @beta.gouv.fr
+ - et en indiquant la fréquence de tes visites à Ségur (1x par semaine / 3x par semaine)
 
 
 > **ProTip** Tu vas souvent rencontrer des acronymes administratifs étranges. Pour t'aider, la commande `/trad` est disponible sur Slack ! N'hésite pas à enrichir ce glossaire partagé au fur et à mesure de tes découvertes  :wink:
