@@ -59,9 +59,9 @@ Si vous voulez utiliser votre propre sous-domaine, suivez les instruction de Mai
 
 Cela permet de s’assurer que le mail arrive à destination et ne soit pas considéré comme du SPAM.
 
-## Piwik
+## Matomo (ex Piwik)
 
-Une instance Piwik est disponible [ici](http://stats.data.gouv.fr/). Vous pouvez demander sur [🔒`#incubateur-ops`](https://startups-detat.slack.com/messages/incubateur-ops/) un compte pour votre Startup.
+Une instance Matomo est disponible [ici](http://stats.data.gouv.fr/). Vous pouvez demander sur [🔒`#incubateur-ops`](https://startups-detat.slack.com/messages/incubateur-ops/) un compte pour votre Startup.
 
 Ont les accès:
 - @hussardnum
