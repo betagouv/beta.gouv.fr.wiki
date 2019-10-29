@@ -29,7 +29,7 @@ L'incubateur est un service de la DINSIC, qui achète les prestations de dévelo
      * 1 contrat-cadre
      * des bons de Commande (ou “Purchase Order”) venant préciser les conditions de chaque intervention 
 - La société Provigis te contactera directement pour te demander de mettre à jour les différents documents légaux sur leur plateforme. (Attestation Urssaf, Kbis, etc….) Tu recevras des notifications tous les 6 mois pour les mises à jour réglementaires nécessaires.
-- Envoie de préférence à chaque fin de mois ta facture sans oublier la référence du bon de Commande (ou “Purchase Order”) qui sera indiquée sur ce dernier à `soustraitance@octo.com`. La facture doit comprendre : 
+- Envoi de préférence à chaque fin de mois ta facture, sans oublier la référence du bon de Commande (ou “Purchase Order”) qui sera indiquée sur ce dernier, à `acn.france.inv@accenture.com` avec en copie `contact_freelances@octo.com`. La facture doit comprendre : 
   * l'adresse de facturation en entête : **OCTO Technology, 34 avenue de l'Opéra, 75002 Paris, N° de Commande (ou “Purchase Order”): SIRET 418 166 096 000 69, N° TVA: FR16 418 166 096**
   * ton RIB (à la première facture et lors de tout changement)
   * **le libellé du projet et le nombre de jours effectués** (précision à la demi-journée). 
@@ -47,7 +47,7 @@ Pour toute demande sur les conditions de ton intervention, tu peux contacter din
 	* Elise Martin - Business Manager - emartin@octo.com - 06 32 16 25 52
 	* Geoffroy Leduc - gleduc@octo.com - 06 42 39 54 39
 - Administratif et financier :
-	* Envoi de facture : soustraitance@octo.com (y compris Fati et Diariata)
+	* Envoi de facture : acn.france.inv@accenture.com avec en copie contact_freelances@octo.com (y compris Fati et Diariata)
 	* Questions relatives au statut d’une facture : ap.france.support@accenture.com ou par téléphone au 0800-919-690 (ligne gratuite en France)
 	* Suivi de règlement de facture : https://eme.mysupplierportal.com/ACC/Pages/UI/Login.aspx
 
