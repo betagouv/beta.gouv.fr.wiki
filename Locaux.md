@@ -23,7 +23,7 @@ Le local de l'incubateur est au 5<sup>e</sup> étage, salles 5.511 et 5.515, acc
 
 Il est préférable que vous ayez le numéro de téléphone de votre contact pour le ou la joindre directement en cas de difficulté.
 
-> Votre visiteur peut acheté un ticket cantine pour 13€ à la cafétéria.
+> Votre visiteur peut acheter un ticket cantine pour 13€ à la cafétéria.
 
 ### Réserver une salle de réunion à Ségur 
 
