@@ -8,7 +8,7 @@ Pour comprendre Beta.gouv, rien d'obligé bien sûr !
 
 ## La première semaine
 - [ ] Découvrir la page [[Bienvenue]] (tu es déjà dessus ^^) sur le wiki qui m'explique tout un tas de choses indispensables comme :
-   - [ ] :email: Créer mes comptes Github, e-mail et Slack [[Bienvenue#github]]
+   - [ ] :email: Créer mes comptes Github, email et Slack [[Bienvenue#github]]
    - [ ] Demander mon badge d'accès à Ségur [[Bienvenue#badge]]
    - [ ] Avoir un marrain ou une parraine [[Bienvenue#marrainage]]
 - [ ] M'inscrire à [l'agenda public de l'incubateur](https://calendar.google.com/calendar/embed?src=0ieonqap1r5jeal5ugeuhoovlg%40group.calendar.google.com&ctz=Europe/Paris) : fais ta demande sur [🔒`#incubateur-secretaria`](https://startups-detat.slack.com/messages/secretaria).
@@ -98,7 +98,7 @@ Demande à ton équipe de te trouver un marrain ou une parraine; ou fait une dem
 
 _Avez-vous bien suivi les étapes pour créé la fiche sur beta.gouv.fr en passant par Github ? Si ce n'est pas le cas, vous ne pourrez pas créer l'adresse email._
 
-Ton·ta marrain·e pourra te créer une adresse email @beta.gouv.fr . Il faudra lui communiquer ton adresse email actuelle pour que tu y reçoives tes identifiants.
+Ton·ta marrain·e pourra te créer une adresse email `@beta.gouv.fr`. Il faudra lui communiquer ton adresse email actuelle pour que tu y reçoives tes identifiants.
 
 ### Signatures du compte email
 
