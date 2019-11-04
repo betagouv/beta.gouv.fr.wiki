@@ -75,6 +75,15 @@ Pour les réponses négatives, prendre un peu plus de distance permet de marquer
 >
 > Nous ne pourrons donc pas donner suite dans l'immédiat et nous le regrettons. Si vous le souhaitez, nous pouvons vous ajouter à notre liste de candidat·e·s et vous recontacter lors de prochaines ouvertures de poste. Dans ce cas, indiquez-nous à partir de quand vous pensez être disponible. Nous vous invitons aussi à suivre notre page Recrutement : https://beta.gouv.fr/recrutement, où nous mentionnerons explicitement les postes susceptibles d'accueillir des candidats pour une première expérience dans notre domaine.
 
+
+Autre suggestion plus courte:
+> Bonjour _[prénom]_,
+>
+> L'offre étant donc pourvue, nous te souhaitons bonne chance dans tes recherches.
+>
+> Nous gardons ta candidature au cas où, n'hésite pas à repostuler si tu vois des offres te correspondant."
+
+
 Plus généralement le schéma à suivre est le suivant:
 - remercier la personne de sa candidature
 - mettre en avant des éléments favorables (compétences, motivation)
