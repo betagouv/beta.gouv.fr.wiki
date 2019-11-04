@@ -81,7 +81,7 @@ Autre suggestion plus courte:
 >
 > L'offre étant donc pourvue, nous te souhaitons bonne chance dans tes recherches.
 >
-> Nous gardons ta candidature au cas où, n'hésite pas à repostuler si tu vois des offres te correspondant."
+> Nous gardons ta candidature au cas où, n'hésite pas à repostuler si tu vois des offres te correspondant.
 
 
 Plus généralement le schéma à suivre est le suivant:
