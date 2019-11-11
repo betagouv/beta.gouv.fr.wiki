@@ -1,5 +1,30 @@
 Cette page a été réalisée sur la base de nos retours d'expériences pour aider celles et ceux qui souhaitent présenter beta.gouv.fr en public (conférence, radio, interview, etc). 
 
+## Qu'est-ce que beta.gouv.fr ?
+
+La présentation ci-dessous est la dernière version en date de la présentation de beta.gouv.fr. Elle est susceptible d'évoluer en fonction des retours de nos interlocuteurs. 
+
+> Le programme beta.gouv.fr vise à aider les administrations et établissements publics à construire des services simples et faciles à utiliser, en axant leurs efforts sur les besoins des utilisateurs. Il a pour objectif de remettre les gens au coeur de l’action publique, dans le but d’apporter des solutions concrètes à leurs problèmes et d’obtenir le meilleur impact (environnemental, social, économique).
+
+> L’approche que nous proposons aux administrations, parfois surnommée “approche Startups d'État” car on y retrouve certaines des pratiques et des modes d’organisation utilisées par les entreprises du numériques, s’applique dès le stade de l’identification du problème à résoudre (problème de politique publique ou irritant au sein de l’administration). L’utilisation de cette approche dès le début d’un projet permet de réduire les risques de déployer une solution inutile, puisqu’elle consiste à prendre des décisions en fonction de données probantes, d’enseignements tirés d’expérimentations en conditions réelles sur le terrain et de la réalité vécue par les utilisateurs : tous les six mois, un comité d’investissement regroupant les partenaires détermine en fonction de l’impact mesuré du service si le service doit continuer. Cette approche se décline en général sous 4 phases : 
+> - une phase d’investigation (6 à 9 semaines) qui permet de mieux cerner le problème à résoudre, de comprendre les besoins des personnes concernées et de déterminer les hypothèses de solutions susceptibles d’avoir le meilleur impact ;
+> - une phase de construction (6 à 12 mois) qui permet de tester en conditions réelles une ou plusieurs hypothèses de solutions en conditions réelles mais sur un périmètre réduit, pour se confronter le plus rapidement possible aux utilisateurs et recueillir des retours ; 
+> - une phase d’accélération (12 à 36 mois) qui consiste à améliorer et déployer le service si son utilité est avérée, avec l’objectif de maximiser son impact ;
+> - une phase de consolidation qui vise à déterminer la meilleure manière de pérenniser le service, en conservant de préférence une approche centrée sur les utilisateurs dans la durée.
+> Aujourd’hui, plus de 250 personnes (agents publics, développeurs, designers, entrepreneurs, chargés de déploiement, animateurs de communauté, juristes, etc) travaillent au sein de la communauté beta.gouv.fr élargie, dans un réseau de 7 incubateurs.
+
+## Nos réalisations
+
+Nous construisons des services publics numériques qui peuvent : 
+- Simplifier la vie des usagers (exemples : parents d'élèves et intendants grâce à [Dossiersco](https://beta.gouv.fr/startups/dossiersco.html), entreprises grâce à Mon-entreprise.fr, agents publics grâce à [Zam](https://beta.gouv.fr/startups/zam.html)) ;
+- Rendre des politiques publiques plus efficaces grâce au levier du numérique (exemples : la lutte contre le non-recours grâce à [mes-aides.gouv.fr](https://mes-aides.gouv.fr/), l'aide aux entreprises en difficulté grâce à Signaux Faibles) ;
+- Construire des politiques publiques nouvelles dans des champs que la puissance publique n'avait pas investi jusqu'à présent (exemples : le développement du covoiturage avec le [registre de preuve de covoiturage](http://covoiturage.beta.gouv.fr/), l'amélioration des compétences numériques grâce à Pix.fr)
+
+## Notre impact
+
+L'impact réel de chaque service est en général mis à jour sur une page *url_startup/stats*. Exemple : pix.fr/stats.
+
+
 ## "Startup d'État" ?
 
 L'expression Startup d'État a été employée pour la première fois en 2013, avec pour objectif d'intriguer, de susciter la conversation par cet oxymore. 
@@ -7,17 +32,6 @@ L'expression Startup d'État a été employée pour la première fois en 2013, a
 Elle prête toutefois à confusion et génère souvent des malentendus : l'expression induit en erreur, puisqu'elle laisse entendre que l'État incube des startups privées, ou que les services que nous construisons ont chacune une personnalité juridique propre, ce qui n'est pas le cas.
 
 Il est préférable d'éviter de parler de "Startup d'État" pour désigner les services développés et privilégier l'expression "services conçus selon l'approche Startup d'État". (Avec la majuscule à Startup d’État qui signifie qu’on introduit un concept entier, par opposition à startup d’État, qui laisse entendre que c’est une startup de l’État, avec toutes les questions de statut moral ; c’est comme les guillemets, mais sans l’aspect dépréciatif). Chez beta.gouv.fr, donc, **nous construisons des services publics numériques, selon l'approche Startup d'État**. 
-
-## Impact
-
-Afin de présenter l'impact du réseau beta.gouv.fr, rien de tel que des exemples concrets : par exemple, ([mes-aides.gouv.fr](https://mes-aides.gouv.fr/)) est un service qui permet à des millions de personnes de savoir à quelles aides elles ont droit.
-
-Ainsi, nous construisons des services publics numériques qui peuvent : 
-- Simplifier la vie des usagers (parents d'élèves et intendants grâce à [Dossiersco](https://beta.gouv.fr/startups/dossiersco.html), entreprises grâce à Mon-entreprise.fr, agents publics grâce à [Zam](https://beta.gouv.fr/startups/zam.html)) ;
-- Rendre des politiques publiques plus efficaces grâce au levier du numérique (la lutte contre le non-recours grâce à [mes-aides.gouv.fr](https://mes-aides.gouv.fr/), l'aide aux entreprises en difficulté grâce à Signaux Faibles) ;
-- Construire des politiques publiques nouvelles dans des champs que la puissance publique n'avait pas investi jusqu'à présent (le développement du covoiturage avec le [registre de preuve de covoiturage](http://covoiturage.beta.gouv.fr/), l'amélioration des compétences numériques grâce à Pix.fr)
-
-L'impact réel de ces services numériques est en général mis à jour sur une page *url_startup/stats*. Exemple : pix.fr/stats.
 
 ## Approche
 
