@@ -1,12 +1,10 @@
-Cette page a été réalisée sur la base de nos retours d'expériences pour aider celles et ceux qui souhaitent présenter beta.gouv.fr à l'extérieur de la communauté (conférence, radio, interview, etc). 
+Cette page a été réalisée sur la base de nos retours d'expériences pour aider celles et ceux qui souhaitent présenter beta.gouv.fr en public (conférence, radio, interview, etc). 
 
 ## "Startup d'État" ?
 
-_En résumé : Startup d'État est à considérer comme une marque ou une approche._
+L'expression Startup d'État a été employée pour la première fois en 2013, avec pour objectif d'intriguer, de susciter la conversation par cet oxymore. 
 
-L'expression Startup d'État a été employée pour la première fois en 2013, avec pour objectif d'intriguer, de susciter la conversation par cet oxymore. Elle prête toutefois à confusion : qu'est-ce qu'une Startup d'État ? est-ce une entreprise privée financée par des fonds publics ? quel est son statut juridique ?
-
-Le plus souvent, la Startup d'État n'a pas de personnalité juridique. Il s'agit simplement d'une équipe en charge de résoudre un problème, hébergée au sein de l'État, qui utilise un certain nombre d'éléments de méthodes, d'outils, de pratiques développées dans les entreprises du numérique dès le début des années 2000. L'objectif est toujours d'apporter le maximum de valeur aux usagers, en résolvant des problèmes concrets. 
+Elle prête toutefois à confusion et génère souvent des malentendus : l'expression induit en erreur, puisqu'elle laisse entendre que l'État incube des startups privées, ou que les services que nous construisons ont chacune une personnalité juridique propre, ce qui n'est pas le cas.
 
 Il est préférable d'éviter de parler de "Startup d'État" pour désigner les services développés et privilégier l'expression "services conçus selon l'approche Startup d'État". (Avec la majuscule à Startup d’État qui signifie qu’on introduit un concept entier, par opposition à startup d’État, qui laisse entendre que c’est une startup de l’État, avec toutes les questions de statut moral ; c’est comme les guillemets, mais sans l’aspect dépréciatif). Chez beta.gouv.fr, donc, **nous construisons des services publics numériques, selon l'approche Startup d'État**. 
 
