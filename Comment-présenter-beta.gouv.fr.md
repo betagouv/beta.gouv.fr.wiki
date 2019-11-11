@@ -2,7 +2,7 @@ Cette page a été réalisée sur la base de nos retours d'expériences pour aid
 
 ## Qu'est-ce que beta.gouv.fr ?
 
-La présentation ci-dessous est la dernière version en date de la présentation de beta.gouv.fr. Elle est susceptible d'évoluer en fonction des retours de nos interlocuteurs. 
+La présentation ci-dessous est la dernière version en date de la présentation de beta.gouv.fr. Elle est susceptible d'évoluer en fonction des retours. 
 
 > Le programme beta.gouv.fr vise à aider les administrations et établissements publics à construire des services simples et faciles à utiliser, en axant leurs efforts sur les besoins des utilisateurs. Il a pour objectif de remettre les gens au coeur de l’action publique, dans le but d’apporter des solutions concrètes à leurs problèmes et d’obtenir le meilleur impact (environnemental, social, économique).
 
