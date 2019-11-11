@@ -10,6 +10,7 @@ La présentation ci-dessous est la dernière version en date de la présentation
 > - une **phase de construction** (6 à 12 mois) qui permet de tester en conditions réelles une ou plusieurs hypothèses de solutions en conditions réelles mais sur un périmètre réduit, pour se confronter le plus rapidement possible aux utilisateurs et recueillir des retours ; 
 > - une **phase d’accélération** (12 à 36 mois) qui consiste à améliorer et déployer le service si son utilité est avérée, avec l’objectif de maximiser son impact ;
 > - une **phase de consolidation** qui vise à déterminer la meilleure manière de pérenniser le service, en conservant de préférence une approche centrée sur les utilisateurs dans la durée.
+
 > Aujourd’hui, plus de 250 personnes (agents publics, développeurs, designers, entrepreneurs, chargés de déploiement, animateurs de communauté, juristes, etc) travaillent au sein de la communauté beta.gouv.fr élargie, dans un réseau de 7 incubateurs.
 
 ## Nos réalisations
