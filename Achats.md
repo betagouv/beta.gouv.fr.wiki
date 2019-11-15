@@ -1,6 +1,24 @@
-## Montants inférieurs à 300 €
+Vous souhaitez effectuer une demande d'achat ? Voici quelques points clefs.
 
-### Demande d'achat
+## Est-ce couvert par un marché public ?
+
+Pour le savoir, il faut :
+* D'abord définir le service attendu en quelques phrases.  
+* Demander ensuite s'il existe un marché public pour ce service sur le channel [:speech_balloon:`#incubateur-compta`](https://startups-detat.slack.com/messages/incubateur-compta/).  
+
+Si c'est le cas, seules les sociétés attributaires du marché pourront réaliser la prestation et cela quelqu'en soit le montant.
+
+Puis, il s'agit d'obtenir des devis : 
+* Confirmer la faisabilité et recueillir les contacts des sociétés auprès du `Pôle de la commande publique et des affaires financières` (Pôle Gestion) de la DINUM. À chaque marché public ses règles spécifiques d'attribution.
+* Transmettre le descriptif du service attendu et demander des devis dans le respect des règles d'attribution.
+
+Enfin, la sélection de la société est validée en collaboration avec le Pôle Gestion et la DSAF.
+
+## Que faire si le service attendu n'est pas couvert par un marché public ?
+
+### Montants inférieurs à 300 €
+
+#### Demande d'achat
 
 Envoyer les éléments suivants à la mission soutien :
 
@@ -9,7 +27,7 @@ Envoyer les éléments suivants à la mission soutien :
 
 Il est recommandé de faire des factures couvrant la totalité du besoin (à défaut, annuelles), car il faudra recommencer cette procédure à chaque nouvel achat.
 
-#### Exemple de note de non mise en concurrence
+##### Exemple de note de non mise en concurrence
 
 > Objet : demande de non mise en concurrence de RealArtists dans le cadre d’une prestation pour la mission Incubateur de services numériques autour de la gestion de produit open-source
 >
@@ -19,7 +37,7 @@ Il est recommandé de faire des factures couvrant la totalité du besoin (à dé
 > Au vu de la croissance actuelle, et de celle attendue, sur des produits logiciels phares comme Mes-Aides.gouv.fr ou, plus encore, OpenFisca avec son rayonnement international, il me semble nécessaire  d’outiller les agents pour qu’ils puissent traiter efficacement les sollicitations entrantes.
 > Dans ce contexte, les fonctionnalités de traitement hors-ligne, de traitement en masse, d’indexation, de filtrage et de suivi statistique offertes par Ship de RealArtists constituent aujourd’hui la seule offre disponible répondant à ces besoins sans nécessiter de migrer l’intégralité des forges logicielles. Passer par une mise en concurrence obligerait à agrandir l’étendue fonctionnelle visée et à considérer une remise en question de l’écosystème technique dans son intégralité.
 
-### Note de frais
+#### Note de frais
 
 Exceptionnellement, si l'achat doit être fait en urgence, pour un besoin de continuité de service, par exemple (pic de charge, attaque, expiration d'un domaine public…).
 
@@ -28,7 +46,7 @@ Envoyer les éléments suivants au secrétariat :
 - Certificat de dépense (i.e. facture / ticket).
 - Note justifiant le besoin.
 
-#### Exemple de note justifiant le besoin
+##### Exemple de note justifiant le besoin
 
 > Bonjour,
 >
@@ -39,11 +57,11 @@ Envoyer les éléments suivants au secrétariat :
 >
 > Bonne journée,
 
-## Montants supérieurs à 100 K€
+### Montants supérieurs à 100 K€
 
 Pour les montants supérieurs à 100 K€ (achats de prestation en général), présenter une fiche d'engagement au comité d'engagement de la DINSIC, préalablement au début des travaux.
 
-### Achat de prestations
+#### Achat de prestations
 
 De façon générale, mettre l'adresse `compta` en copie de tous les mails contenant des documents relatifs aux achats de prestations (devis, livrables), et demander au prestataire de faire de même.
 
@@ -64,7 +82,7 @@ La carte bleu permet d'acheté des services innovants pour un montant maximum de
 Vous ne pouvez pas acheter d'abonnement, vous devez sélectionner les offres pré-payé. 
 Vous devez justifier que le service acheté n'est pas en concurrence avec un marché publique de la DINSIC.
 
-Pour plus de détails, contactez :[:speech_balloon:`#incubateur-compta`](https://startups-detat.slack.com/messages/incubateur-compta/)
+Pour plus de détails, contactez : [:speech_balloon:`#incubateur-compta`](https://startups-detat.slack.com/messages/incubateur-compta/)
 
 ## Livraison de colis
 
