@@ -94,7 +94,7 @@ Demande à ton équipe de te trouver un marrain ou une parraine; ou fait une dem
 
 > Tu seras automatiquement ajouté à l'organisation Github dans les 24h (*). Si ce n'est pas le cas, demande à ton·ta marrain·e une invitation pour rejoindre l'organisation [betagouv](https://github.com/orgs/betagouv/teams) et sur la team [beta.gouv.fr](https://github.com/orgs/betagouv/teams/beta-gouv-fr).
 
-(*) Notre secrétariat robotisé tourne tous les jours à 15h. Si tu as créé ta fiche après 15h, il faut patienter jusqu'au lendemain !
+(*) Notre secrétariat robotisé tourne tous les jours à 13h. Si tu as publié ta fiche dans la matinée, tu recevras ton invitation pour l'après-midi. Sinon, il faudra patienter jusqu'au lendemain!
 
 ## Compte email
 
