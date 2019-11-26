@@ -24,8 +24,8 @@ Pour l'instant, nous n'avons pas testé la visio, mais nous pouvons améliorer c
 | 3/12  | 16h30 |        |       |
 | 3/12  | 17h   |        |       |
 | 10/12 | 16h30 | transport.data.gouv.fr : base des points de rencontre de covoiturage |       |
-| 10/12 | 17h   | Aides Territoires   |       |
-| 17/12 | 16h30 |        |       |
+| 10/12 | 17h   |    |       |
+| 17/12 | 16h30 | Aides Territoires    |       |
 | 17/12     | 17h      |         |          |
 
 
