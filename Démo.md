@@ -1,1 +1,0 @@
-Une démonstration, ou démo, est un événement recurrent où une équipe montre de façon ouverte, à toutes et tous ceux qui veulent y participer, les avancées d'un produit. Ceci a comme objectif de renforcer les capacités de delivery et de focalisation d'une équipe, ainsi que l'ouverture et la transparence de celle-ci envers sa communauté.
