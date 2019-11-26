@@ -12,7 +12,7 @@ Une démonstration, ou démo, est un événement recurrent où une équipe montr
 ## Déroulé
 Le mardi à 16h30 au 20 Avenue de Ségur, dans une salle communiquée chaque semaine.
 Chaque semaine donne la parole à deux équipes, qui ont chacune : 
-- 10 minutes pour présenter, avec un support ou non (venez avec votre ordinateur portable et un adaptateur HDMI/VGA si vous en avez, sinon il y en a dans les bureaux de la DINUM), à votre guise ;
+- 10 minutes pour présenter, avec un support ou non (venez avec votre ordinateur portable et un adaptateur HDMI/VGA si vous en avez, sinon il y en a dans les bureaux de la DINUM), à votre guise. Si vous présentez avec un objectif précis, n'hésitez pas à le préciser clairement au début de votre présentation ;
 - 20 minutes d'échanges.
 
 Pour l'instant, nous n'avons pas testé la visio, mais nous pouvons améliorer ce point pour les prochaines fois. 
