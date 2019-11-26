@@ -33,6 +33,7 @@ Pour l'instant, nous n'avons pas testé la visio, mais nous pouvons améliorer c
 
 - trouver une salle
 - mettre à jour le panneau dans le bureau 5.511 (incubateur de la DINUM)
-- désigner un scribe à chaque démo dans #incubateur-live
+- le jour de la démo, rappeler sur #bureaux-segur les démos du jour
+- demander si un volontaire souhaite jouer le rôle de scribe dans #incubateur-live sur Slack
 
 
