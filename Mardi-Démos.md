@@ -5,6 +5,10 @@ beta.gouv.fr propose un créneau de démonstration hebdomadaire qui permet à ch
 - répéter avant un comité de refinancement ou une démonstration en public ; 
 - poser une question spécifique ou une demande d'aide (pour du financement, pour un appui stratégique, pour un recrutement, etc)...
 
+## Qu'est-ce qu'une démo
+
+Une démonstration, ou démo, est un événement recurrent où une équipe montre de façon ouverte, à toutes et tous ceux qui veulent y participer, les avancées d'un produit. Ceci a notamment comme objectif de renforcer les capacités de livraison et de focalisation d'une équipe, ainsi que l'ouverture et la transparence de celle-ci envers la communauté.
+
 ## Déroulé
 Le mardi à 16h30 au 20 Avenue de Ségur, dans une salle communiquée chaque semaine.
 Chaque semaine donne la parole à deux équipes, qui ont chacune : 
