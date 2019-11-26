@@ -1,0 +1,34 @@
+beta.gouv.fr propose un créneau de démonstration hebdomadaire qui permet à chaque équipe de venir présenter son service ou une partie de son service devant des membres de la communauté. Cette séance peut avoir plusieurs objectifs : 
+- présenter un service mal ou peu connu de la communauté ; 
+- recueillir des avis ou conseils bienveillants ; 
+- organiser vos séances de démos internes à vos équipes, mais en les ouvrant à la communauté ; 
+- répéter avant un comité de refinancement ou une démonstration en public ; 
+- poser une question spécifique ou une demande d'aide (pour du financement, pour un appui stratégique, pour un recrutement, etc)...
+
+## Déroulé
+Le mardi à 16h30 au 20 Avenue de Ségur, dans une salle communiquée chaque semaine.
+Chaque semaine donne la parole à deux équipes, qui ont chacune : 
+- 10 minutes pour présenter, avec un support ou non (venez avec votre ordinateur portable et un adaptateur HDMI/VGA si vous en avez, sinon il y en a dans les bureaux de la DINUM), à votre guise ;
+- 20 minutes d'échanges.
+
+Pour l'instant, nous n'avons pas testé la visio, mais nous pouvons améliorer ce point pour les prochaines fois. 
+
+## Agenda
+
+| Date  | Heure | Equipe | Salle |
+| ----- | ----- | ------ | ----- |
+| 3/12  | 16h30 |        |       |
+| 3/12  | 17h   |        |       |
+| 10/12 | 16h30 | transport.data.gouv.fr : base des points de rencontre de covoiturage |       |
+| 10/12 | 17h   | Aides Territoires   |       |
+| 17/12 | 16h30 |        |       |
+| 17/12     | 17h      |         |          |
+
+
+## Organisation 
+
+- trouver une salle
+- mettre à jour le panneau dans le bureau 5.511 (incubateur de la DINUM)
+- désigner un scribe à chaque démo dans #incubateur-live
+
+
