@@ -43,3 +43,17 @@ _Commande implémentée par [`slack-ovh`](https://github.com/sgmap/slack-ovh) et
 Chaque Startup dispose de sa propre adresse de contact, généralement sous la forme `contact@<identifiant_startup>.beta.gouv.fr`. Chaque adresse peut être trouvée sur la [fiche de la Startup](https://beta.gouv.fr/startups).
 
 Pour créer une nouvelle adresse de contact, utilisez un hébergeur de mailing-list (comme AlwaysData si vous l'utilisez pour les DNS sinon un outil de gestion d'emails devrait le faire).
+
+
+## Explication des différents solutions techniques de gestion d'email
+
+> Contexte : la réception des emails de @beta.gouv.fr sont géré par OVH (incluant les listes des diffusions). Les emails des équipes peuvent être géré par OVH mais pas forcement. Le tableau suivant indique les différents solutions techniques avec leurs avantages et inconvénients.
+
+
+|                   | Mailinglist sur OVH | Redirections sur OVH | Gestion d'email par l'équipe | 
+| ---               | ---                 | ---                  | --- |
+| Domaines possible | *@beta.gouv.fr uniquement, impossible pour les sous domaines | *@beta.gouv.fr ou *@startup.beta.gouv.fr si la startup n'a pas pris en main ces DNS | *@startup.beta.gouv.fr si l'équipe à pris en en main ces DNS |
+| Avantages         | Quelqu'un qui vous écris dessus ne reçoivent pas d'erreurs bizarres | Ça marche avec  | Vous êtes autonome, les limitations sont celle des outils ou fournisseurs que vous utilisez | 
+| Désavantages      | Vous ne pouvez pas faire un redirection vers une Mailinglist | Les gens qui écrivent reçoivent les erreurs (si une adresse destinatrice est invalide) ou si une des personnes derrière est en vacance. <br>Erreurs si quelqu'un vous écrives.<br>S'il y a une délégation de DNS, vous ne pouvez pas le  faire | Les limitations sont celle des outils ou fournisseurs que vous utilisez |
+| Gestion par `/emails` dans Slack | Automatique | Si c'est configurer dans le bot | Non |
+| Création          | Par un Admin sur OVH (Florian,Julien,Laurent,Thomas) | Par une PR sur le bot | Par vous après la délégation DNS |
