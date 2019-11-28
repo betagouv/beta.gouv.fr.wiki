@@ -53,7 +53,8 @@ Pour créer une nouvelle adresse de contact, utilisez un hébergeur de mailing-l
 |                   | Mailinglist sur OVH | Redirections sur OVH | Gestion d'email par la startup | 
 | ---               | ---                 | ---                  | --- |
 | Domaines possible | *@beta.gouv.fr uniquement, impossible pour les sous domaines | *@beta.gouv.fr ou *@startup.beta.gouv.fr si la startup n'a pas pris en main ces DNS | *@startup.beta.gouv.fr si l'équipe à pris en en main ces DNS |
-| Avantages         | Quelqu'un qui vous écris dessus ne reçoivent pas d'erreurs bizarres | Ça marche avec  | Vous êtes autonome, les limitations sont celle des outils ou fournisseurs que vous utilisez | 
+| Avantages         | Quelqu'un qui vous écris dessus ne reçoivent pas d'erreurs bizarres | Ça marche avec les sous domaines <br>On peut faire du chaînage | Vous êtes autonome, les limitations sont celle des outils ou fournisseurs que vous utilisez | 
 | Désavantages      | Vous ne pouvez pas faire un redirection vers une Mailinglist | Les gens qui écrivent reçoivent les erreurs (si une adresse destinatrice est invalide) ou si une des personnes derrière est en vacance. <br>Erreurs si quelqu'un vous écrives.<br>S'il y a une délégation de DNS, vous ne pouvez pas le  faire | Les limitations sont celle des outils ou fournisseurs que vous utilisez |
 | Gestion par `/emails` dans Slack | Automatique | Si c'est configurer dans le bot [slack-ovh](https://github.com/betagouv/slack-ovh) | Non |
 | Création          | Par un Admin sur OVH (Florian,Julien,Laurent,Thomas) | Par une PR sur le bot [slack-ovh](https://github.com/betagouv/slack-ovh) | Par vous après la délégation DNS |
+| Plus d'infos | [Doc MailingList OVH](https://docs.ovh.com/fr/emails/guide-dutilisation-mailing-list/) [Doc redirection OVH](https://docs.ovh.com/fr/emails/guide-des-redirections-emails/) | L'article [Infra](Infra) qui par la délégation DNS |
