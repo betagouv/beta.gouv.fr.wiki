@@ -50,7 +50,7 @@ Pour créer une nouvelle adresse de contact, utilisez un hébergeur de mailing-l
 > Contexte : la réception des emails de @beta.gouv.fr sont géré par OVH (incluant les listes des diffusions). Les emails des équipes peuvent être géré par OVH mais pas forcement. Le tableau suivant indique les différents solutions techniques avec leurs avantages et inconvénients.
 
 
-|                   | Mailinglist sur OVH | Redirections sur OVH | Gestion d'email par l'équipe | 
+|                   | Mailinglist sur OVH | Redirections sur OVH | Gestion d'email par la startup | 
 | ---               | ---                 | ---                  | --- |
 | Domaines possible | *@beta.gouv.fr uniquement, impossible pour les sous domaines | *@beta.gouv.fr ou *@startup.beta.gouv.fr si la startup n'a pas pris en main ces DNS | *@startup.beta.gouv.fr si l'équipe à pris en en main ces DNS |
 | Avantages         | Quelqu'un qui vous écris dessus ne reçoivent pas d'erreurs bizarres | Ça marche avec  | Vous êtes autonome, les limitations sont celle des outils ou fournisseurs que vous utilisez | 
