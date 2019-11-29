@@ -36,8 +36,8 @@ Il s'agit d'un recueil de consensus, en perpétuelle évolution au gré des appr
   - [[Entretien d'embauche]]
 - Emails
    - [[ Boite emails | Administration#boîtes-mail ]]
-   - [[ Créé une liste de diffusion pour sa startup | Listes-de-diffusion#comment-créer-une-nouvelle-liste-de-diffusion]] (Par exemple contact@startup.beta.gouv.fr)
-   - [[Listes de diffusion]]
+   - [[ Créé une liste de diffusion pour sa startup | Listes-de-diffusion-et-adresses-de-contact#comment-créer-une-nouvelle-liste-de-diffusion]] (Par exemple contact@startup.beta.gouv.fr)
+   - [[Listes-de-diffusion-et-adresses-de-contact]]
 - Evénements
   - [[Organiser une rencontre]] - Rencontre dev (2ème mercredi du mois), coaching (1er mercredi du mois), intras, ... 
   - [[Séminaire]] - Un mercredi sur deux de 15 h à 16 h 30 à Ségur - discussion stratégie et prise de décision en commun sur l'incubateur ([:speech_balloon:`#incubateur-stratégie`](https://startups-detat.slack.com/messages/incubateur-stratégie))
