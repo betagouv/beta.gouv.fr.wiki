@@ -41,6 +41,7 @@ Il s'agit d'un recueil de consensus, en perpétuelle évolution au gré des appr
 - Evénements
   - [[Organiser une rencontre]] - Rencontre dev (2ème mercredi du mois), coaching (1er mercredi du mois), intras, ... 
   - [[Séminaire]] - Un mercredi sur deux de 15 h à 16 h 30 à Ségur - discussion stratégie et prise de décision en commun sur l'incubateur ([:speech_balloon:`#incubateur-stratégie`](https://startups-detat.slack.com/messages/incubateur-stratégie))
+  - [[Mardi Démos]]
   - [[Stand-up]] - Revu des projets tous les mercredis de 12 h à 12 h 30 à Ségur
 - Formation
    - [Alpha](https://beta.gouv.fr/alpha/) ([:speech_balloon:`#incubateur-alpha`](https://startups-detat.slack.com/messages/incubateur-alpha/) / :speech_balloon:`@Jihane`)
@@ -50,7 +51,6 @@ Il s'agit d'un recueil de consensus, en perpétuelle évolution au gré des appr
 - Méthodes
   - Comment [organiser un hackathon](https://github.com/sgmap/beta.gouv.fr/wiki/files/Charte-Hackathon.pdf) ?
   - Comment [[piloter par l'impact]] ?
-  - Faire une [[Démo]].
 - Ops ([:speech_balloon:`#incubateur-ops`](https://startups-detat.slack.com/messages/incubateur-ops) / :speech_balloon:`@hussardnum` / :speech_balloon:`@julien`)
   - [[Développement logiciel]]
   - [[Infra]]
