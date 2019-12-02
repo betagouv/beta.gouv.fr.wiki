@@ -4,7 +4,7 @@ L’homologation de sécurité est un acte formel par lequel l’autorité respo
 
 Elle est obligatoire pour tous les systèmes d'information publics dès le début de leur exploitation.
 
-Comme certaines autres obligations (par exemple l'accessibilité) il n'y a en pratique pas de sanctions en cas de carence. Mais ce n'est pas une bonne raison de ne pas le faire!
+Comme certaines autres obligations (par exemple l'accessibilité) il n'y a en pratique pas de sanctions en cas de carence. Mais ce n'est pas une bonne raison de ne pas le faire !
 
 Les bénéfices de l'homologation incluent:
 - une meilleure maîtrise des risques par l'équipe
