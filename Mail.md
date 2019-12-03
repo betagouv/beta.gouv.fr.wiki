@@ -1,9 +1,4 @@
-Pour créer une adresse mail :
-- aller sur slack dans le canal `#incubateur-secretaria`
-- taper la commande `/compte`
-- la syntaxe s'affiche pendant qu'on saisis `/compte`, en auto-complétion (attendre un peu, ne pas taper trop vite)
-
-Attention : avec ou sans redirection, une adresse existante est demandée.
+Pour créer une adresse mail suivez la procédure de bienvenue (https://github.com/betagouv/beta.gouv.fr/wiki/Bienvenue#compte-email)
 
 # Comment fonctionnent les adresses mail @beta.gouv.fr ?
 
