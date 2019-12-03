@@ -105,7 +105,7 @@ Ton·ta marrain·e pourra te créer une adresse email `@beta.gouv.fr`. Il faudra
 
 ### Signatures du compte email
 
-Nous distribuons des adresses à tout membre de la communauté, il ne faut toutefois pas faire figurer dans ta signature un rattachement professionnel à la DINSIC pouvant porter à confusion. Pour cela, il ​te suffit de ne pas mentionner "Incubateur de Services Numériques – DINSIC​ ​20, Avenue de Ségur, 75007 Paris"​ mais uniquement ton appartenance à une équipe de beta.gouv.fr​
+Nous distribuons des adresses à tout membre de la communauté, il ne faut toutefois pas faire figurer dans ta signature un rattachement professionnel à la DINUM pouvant porter à confusion. Pour cela, il ​te suffit de ne pas mentionner "Incubateur de Services Numériques – DINUM​ ​20, Avenue de Ségur, 75007 Paris"​ mais uniquement ton appartenance à une équipe de beta.gouv.fr​
 
 Un exemple valide de signature : 
 > Jean LOUIS
@@ -148,7 +148,7 @@ Tu veux travailler dans les bureaux de Ségur ? Demande ton badge !
      - Délégation de signature donnée au résident bénéficiaire : Non
   - Service d'affectation
      - Service : Incubateur de service numérique
-     - Direction : DINSIC
+     - Direction : DINUM
      - Bureau : 5.515
   - Site d'affectation
      - Ségur
@@ -162,13 +162,13 @@ Tu veux travailler dans les bureaux de Ségur ? Demande ton badge !
  - mettant Florian en cc avec son email en @beta.gouv.fr
  - et en indiquant la fréquence de tes visites à Ségur (1x par semaine / 3x par semaine)
 3. Une fois la demande de badge effectuée, il faudra attendre quelques jours, voir quelques semaines avant l'émission du badge. En attendant, n'hésite pas à demander à un membre de la communauté de transmettre un mail à l'accueil de Ségur afin que l'on te laisse monter tous les matins sans avoir à appeler quelqu'un. Exemple de mail :
-> Bonjour, Pourriez-vous s'il vous plaît laisser monter xxxxxx tous les matins des prochains jours en salle 5.515 ? Il s'agit d'une nouvelle personne collaborant avec l'incubateur de services numériques de la DINSIC. Nous avons effectué sa demande de badge il y a quelques jours, mais ce-dernier n'est pas encore arrivé. Merci beaucoup !
+> Bonjour, Pourriez-vous s'il vous plaît laisser monter xxxxxx tous les matins des prochains jours en salle 5.515 ? Il s'agit d'une nouvelle personne collaborant avec l'incubateur de services numériques de la DINUM. Nous avons effectué sa demande de badge il y a quelques jours, mais ce-dernier n'est pas encore arrivé. Merci beaucoup !
 
 > **ProTip** Tu vas souvent rencontrer des acronymes administratifs étranges. Pour t'aider, la commande `/trad` est disponible sur Slack ! N'hésite pas à enrichir ce glossaire partagé au fur et à mesure de tes découvertes  :wink:
 
 # Pour aller plus loin
 
-- Tu as un contrat directement avec la DINSIC (ou pour les plus anciens le SGMAP) ? Voici quelques conseils pour les [[contractuels DINSIC]].
+- Tu as un contrat directement avec la DINUM (ou pour les plus anciens le SGMAP) ? Voici quelques conseils pour les [[contractuels DINUM]].
 - Tu es indépendant ? Va voir [[la page qui t'est dédiée | Indépendants]].
 - Tu es développeur·se ? Quelques infos sur les [[contraintes de développement | Développement-logiciel]].
 - Tu es stagiaire ? [Cette page](https://github.com/sgmap/beta.gouv.fr/wiki/Stagiaires) est pour toi.
