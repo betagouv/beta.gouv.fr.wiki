@@ -78,10 +78,11 @@ N'hésite pas à lui poser toutes les questions qui te viennent en tête, c'est 
 Demande à ton équipe de te trouver un marrain ou une parraine; ou fait une demande sur Slack sur [🔒`#general`](https://startups-detat.slack.com/messages/general) avec un @here qui permet de notifier toute la chaîne.
 
 
-## GitHub
+## Github
 
-- Se créer un compte GitHub
+- Se créer un compte Github ou demander à ton·ta marrain·e de faire ta fiche pour toi
 
+Si tu créé ton compte Github (tu seras plus autonome)
 - [Activer l'authentification double facteur](https://github.com/settings/security) sur GitHub.
 
 > Notre organisation gagne en visibilité, plusieurs de nos dépôts sont déployés automatiquement… Bref, notre aspect DevOps combiné au fait de travailler au sein de l'État nécessite un durcissement des accès pour éviter une publication malicieuse sur un service en production.
@@ -130,7 +131,7 @@ Un exemple valide de signature :
 > Il existe une commande [/email](https://github.com/betagouv/beta.gouv.fr/wiki/Slack#emails) qui te permet de lister et de t'inscrire toi-même aux listes qui t'intéressent. N'hésite pas !
 
 
-## Badge
+## Badge pour travailler à Ségur
 
 Tu veux travailler dans les bureaux de Ségur ? Demande ton badge !
 
