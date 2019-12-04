@@ -24,7 +24,7 @@ Pour l'instant, nous n'avons pas testé la visio, mais nous pouvons améliorer c
 | 3/12  | 16h30 |        |    5.107   |
 | 3/12  | 17h   |        |  5.107     |
 | 10/12 | 16h30 | transport.data.gouv.fr : base des points de rencontre de covoiturage | 3.112       |
-| 10/12 | 17h   |    | 3.112      |
+| 10/12 | 17h   |  Zen  | 3.112      |
 | 17/12 | 16h30 | Aides Territoires    |  5.107     |
 | 17/12     | 17h      |         |  5.107        |
 
