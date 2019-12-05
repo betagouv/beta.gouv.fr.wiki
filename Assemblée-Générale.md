@@ -6,9 +6,9 @@ L’AG c’est aussi un salon Slack `#incubateur-ag` pour initier/poursuivre les
 
 ## Pratiques
 
-On se retrouve sur un outil de visio-conférence (pour l’instant Zoom) pendant 40 minutes avec un programme des réjouissance rempli au cours des jours précédents.
+On se retrouve sur un outil de visio-conférence (pour l’instant Zoom) pendant 40 minutes avec un programme des réjouissances rempli au cours des jours précédents.
 
-Le programme des réjouissance est un pad ouvert à toutes et tous en édition sur lequel on prend des notes en séance et on complète ensuite si on a quelque chose de pertinent à ajouter.
+Le programme des réjouissances est un pad ouvert à toutes et tous en édition sur lequel on prend des notes en séance et on complète ensuite si on a quelque chose de pertinent à ajouter.
 
 L’animation est effectuée en séance par une personne motivée. La prise de note peut-être collective et/ou un·e scribe peut être assigné·e.
 
