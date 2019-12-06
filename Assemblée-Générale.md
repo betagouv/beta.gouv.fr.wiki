@@ -2,7 +2,7 @@
 
 L’Assemblée Générale, c’est un moment d’expression et d’écoute pour l’ensemble de la communauté Betagouv.
 
-L’AG c’est aussi un salon Slack `#incubateur-ag` pour initier/poursuivre les discussions et actions. N’hésitez pas à nous rejoindre 🤗
+L’AG c’est aussi un salon Slack [🔒`#incubateur-ag`](https://startups-detat.slack.com/messages/incubateur-ag/) pour initier/poursuivre les discussions et actions. N’hésitez pas à nous rejoindre 🤗
 
 ## Pratiques
 
