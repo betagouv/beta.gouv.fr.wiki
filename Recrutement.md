@@ -25,11 +25,11 @@ Je suis Florian, ton marrain de beta.gouv.fr, qui t'accompagnera
 pendant ta première journée. 
 
 Je te propose de se retrouver à 10h30, dans la tenue qui te convient,
-à la tour Mirabeau, 39-45 quai André Citroën. Envoie moi un texto quand tu
+au 20 avenue de Ségur. Envoie moi un texto quand tu
 es à l'accueil : 06 xx xx xx xx. Je descendrai te chercher. 
 
 En attendant, tu peux jeter un œil à notre wiki, notamment
-https://github.com/betagouv/beta.gouv.fr/wiki/Charte et
+https://github.com/betagouv/beta.gouv.fr/wiki/charte
 https://github.com/betagouv/beta.gouv.fr/wiki/Bienvenue
 
 Si quelque chose n'est pas clair, c'est que je l'ai mal expliqué.
