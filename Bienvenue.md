@@ -67,6 +67,8 @@ Il ou elle fera avec toi le tour de l'Incubateur, te présentera son portefeuill
 
 Comment avoir un marrain ou une parraine ?
 
+Comment devenir marrain ou parraine ? [[Marrainage]] 
+
 ### Super, j'ai un marrain ou une parraine en arrivant 👋
 
 L'équipe que tu rejoins ou la personne qui t'a recruté est chargée de te trouver un marrain ou une parraine.
