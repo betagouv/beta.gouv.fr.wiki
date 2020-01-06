@@ -15,6 +15,6 @@ Un produit de type startup (en "prod" très rapidement mais qui table sur une cr
 
 Il n'y a aucune corrélation nécessaire entre la "phase" de développement d'une Startup d'État (investigation, construction, accélération, etc.) et la démarche d'homologation à mener. Le critère d'appréciation est l'exposition aux risques inhérents aux produits numériques ("risques cyber").
 
-L'idéal pour les équipes des Startups d'État est de réaliser rapidement, dès leur démarrage, un atelier d'analyse des risques, en autonomie, tel que décrit [ici](https://www.ssi.gouv.fr/uploads/2018/11/guide-securite-numerique-agile-anssi-pa-v1.pdf), en vue d'obtenir une homologation provisoire.
+L'idéal pour les équipes des Startups d'État est de réaliser rapidement, dès leur démarrage, un atelier d'analyse des risques, en autonomie, tel que décrit [dans le guide de sécurité numérique agile (pdf)](https://www.ssi.gouv.fr/uploads/2018/11/guide-securite-numerique-agile-anssi-pa-v1.pdf), en vue d'obtenir une homologation provisoire.
 
 Pour une Startup d'État, une des questions à traiter est de déterminer qui sera l'autorité d'homologation (la personne qui signe). En principe, il devrait s'agir d'un responsable hiérarchique de l'intrapreneur·se, appartenant à l'administration porteuse. (Il est arrivé que le DINSIC remplisse ce rôle mais ce ne peut être qu'une situation exceptionnelle et transitoire.)
