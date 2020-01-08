@@ -116,6 +116,8 @@ Créer un compte mail pour les nouveaux et nouvelles. :information_source: Cette
 - `adresse@mail.com` est l'adresse à laquelle on notifiera la création du compte, et vers laquelle les mails seront redirigés (cette redirection est optionnelle et peut être inhibée en ajoutant une étoile devant l'adresse) ;
 - `password` est le mot de passe que la personne concernée vous aura soufflé à l'oreille. Ce mot de passe ne sera pas affiché sur le canal Slack.
 
+Le compte mail est maintenant créé. La personne peut [s'y connecter et configurer son logiciel de mail](https://github.com/betagouv/beta.gouv.fr/wiki/Email).
+
 _Commande implémentée par [`betaGouvBot`](https://github.com/sgmap/betaGouvBot) et hébergée sur le Heroku de l'Incubateur._
 
 ### `/emails`
