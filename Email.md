@@ -27,11 +27,12 @@ Tu peux aussi utiliser un client mail sur ta machine. voici comment configurer :
 
 Comme ci-dessous ! (Suggestion de présentation; photo non contractuelle.)
 
-> _Prénom Nom_ <br/>
-> Équipe _Nom de ta Startup_ <br/>
-> Incubateur de Services Numériques / beta.gouv.fr <br/>
-> Service du Premier Ministre <br/>
-> 20 avenue de Ségur, 75007 Paris
+> Jean LOUIS
+> Chargé de Développement
+> Équipe Lambda - beta.gouv.fr
+> jean.louis@beta.gouv.fr – +33.(0)6.XX.XX.XX.XX
+
+Nous distribuons des adresses à tout membre de la communauté, il ne faut toutefois pas faire figurer dans ta signature un rattachement professionnel à la DINUM pouvant porter à confusion. Pour cela, il ​te suffit de ne pas mentionner "Incubateur de Services Numériques – DINUM​ ​20, Avenue de Ségur, 75007 Paris"​ mais uniquement ton appartenance à une équipe de beta.gouv.fr​
 
 ## Que faire si t'as perdu ton mot de passe ?
 
