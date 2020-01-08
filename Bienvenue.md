@@ -103,20 +103,9 @@ Si tu créé ton compte Github (tu seras plus autonome)
 
 _Avez-vous bien suivi les étapes pour créé la fiche sur beta.gouv.fr en passant par Github ? Si ce n'est pas le cas, vous ne pourrez pas créer l'adresse email._
 
-Ton·ta marrain·e pourra te créer une adresse email `@beta.gouv.fr`. Il faudra lui communiquer ton adresse email actuelle pour que tu y reçoives tes identifiants.
+Ton·ta marrain·e pourra te créer une adresse email `@beta.gouv.fr` via [Slack](https://github.com/betagouv/beta.gouv.fr/wiki/Slack#compte).
 
-### Signatures du compte email
-
-Nous distribuons des adresses à tout membre de la communauté, il ne faut toutefois pas faire figurer dans ta signature un rattachement professionnel à la DINUM pouvant porter à confusion. Pour cela, il ​te suffit de ne pas mentionner "Incubateur de Services Numériques – DINUM​ ​20, Avenue de Ségur, 75007 Paris"​ mais uniquement ton appartenance à une équipe de beta.gouv.fr​
-
-Un exemple valide de signature : 
-> Jean LOUIS
->
-> Chargé de Développement
->
-> Équipe Lambda - beta.gouv.fr
->
-> jean.louis@beta.gouv.fr – +33.(0)6.XX.XX.XX.XX
+Puis, tu pourras [configurer ta boite mail](https://github.com/betagouv/beta.gouv.fr/wiki/Email).
 
 ## Slack
 
