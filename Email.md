@@ -17,7 +17,7 @@ Tu peux consulter tes mails sur [RoundCube](https://mail.ovh.net/roundcube/).
 Tu peux aussi utiliser un client mail sur ta machine. voici comment configurer : 
 - Sur [Mail de Mac OS](https://docs.ovh.com/fr/emails/guide-configuration-mail-de-mac-el-capitan/)
 - Sur [Thunderbird](https://docs.ovh.com/fr/emails/configuration-email-configuration-pour-thunderbird/)
-- sur [beaucoup d'autres](https://docs.ovh.com/fr/fr/web/emails/)
+- Sur [beaucoup d'autres](https://docs.ovh.com/fr/fr/web/emails/)
 
 ## Comment envoyer des mails en masse ?
 
