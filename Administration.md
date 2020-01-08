@@ -1,9 +1,9 @@
 Boîtes mail
 -----------
 
-Les membres des Startups peuvent obtenir une boîte mail de type `prenom.nom@beta.gouv.fr`. Pour l'obtenir, renseignez-vous sur la page [Marrainage](https://github.com/betagouv/beta.gouv.fr/wiki/Marrainage).
+Les membres des Startups peuvent obtenir une boîte mail de type `prenom.nom@beta.gouv.fr`. Pour l'obtenir, demande à votre marrain de faire la procédure `/compte` sur [slack](https://github.com/betagouv/beta.gouv.fr/wiki/Slack#compte).
 
-Configurez votre boites mail sur la page [Email](https://github.com/betagouv/beta.gouv.fr/wiki/Email).
+Une fois que tu as ton identifiant et ton mot de passe, configurez ta boite mail sur la page [Email](https://github.com/betagouv/beta.gouv.fr/wiki/Email).
 
 Slack
 -----
