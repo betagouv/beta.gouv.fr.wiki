@@ -10,7 +10,7 @@ Avant de commencer les procédure ci-dessous, assurez vous d'avoir :
 
 Nous utilisons OVH pour le service de courrier électronique.
 
-## Comment configurer ton email
+## Comment configurer ton email ?
 
 Tu peux consulter tes mails sur [RoundCube](https://mail.ovh.net/roundcube/). 
 
