@@ -39,5 +39,5 @@ Il faut passer par OVH. Demandes à quelqu'un qui y a accès de t'aider.
 
 # Voir aussi
 
-[[Comment gérer ses listes de diffusion | listes-de-diffusion ]]
+[Comment gérer ses listes de diffusion](https://github.com/betagouv/beta.gouv.fr/wiki/Administration#listes-de-diffusion)
 
