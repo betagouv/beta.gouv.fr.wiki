@@ -6,11 +6,11 @@ Avant de commencer les procédure ci-dessous, assurez vous d'avoir :
 - une adresse `prenom.nom@beta.gouv.fr`
 - un mot de passe
 
-# Comment fonctionnent les adresses mail @beta.gouv.fr ?
+## Comment fonctionnent les adresses mail @beta.gouv.fr ?
 
-> Nous utilisons OVH pour le service de courrier électronique.
+Nous utilisons OVH pour le service de courrier électronique.
 
-## Comment recevoir des mails ?
+## Comment configurer ton email
 
 Tu peux consulter tes mails sur [RoundCube](https://mail.ovh.net/roundcube/). 
 
@@ -19,7 +19,7 @@ Tu peux aussi utiliser un client mail sur ta machine. voici comment configurer :
 - Sur [Thunderbird](https://docs.ovh.com/fr/emails/configuration-email-configuration-pour-thunderbird/)
 - sur [beaucoup d'autres](https://docs.ovh.com/fr/fr/web/emails/)
 
-## Envois en masse
+## Comment envoyer des mails en masse ?
 
 **Evite d'utiliser ta boîte mail pour des envois en masse**, utilise plutôt un service dédié. L'envoi en masse depuis un compte individuel est susceptible de lever des alertes chez nos fournisseurs d'infrastructure : en gros si tu abuses, tu risques de bloquer l'envoi de mails pour tous les copains ! Plusieurs services sont utilisés (SendInBlue, Mailjet, etc.) - demande sur #incubateur-ops par exemple si tu ne sais pas par où commencer.
 
