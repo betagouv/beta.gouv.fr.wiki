@@ -1,26 +1,25 @@
-Pour créer une adresse mail suivez la procédure de bienvenue (https://github.com/betagouv/beta.gouv.fr/wiki/Bienvenue#compte-email)
+Pour créer une adresse mail, il vous faut :
+- une fiche sur GitHub (https://github.com/betagouv/beta.gouv.fr/wiki/Bienvenue#compte-email)
+- un marrain qui a des accès Slack (https://github.com/betagouv/beta.gouv.fr/wiki/Slack#compte)
+
+Avant de commencer les procédure ci-dessous, assurez vous d'avoir : 
+- une adresse `prenom.nom@beta.gouv.fr`
+- un mot de passe
 
 # Comment fonctionnent les adresses mail @beta.gouv.fr ?
 
 > Nous utilisons OVH pour le service de courrier électronique.
 
-Ton adresse peut être une redirection ou un compte à part entière. La différence tient à la façon de _recevoir_ des mails à cette adresse. De plus, dans le deuxième cas, tu pourras _envoyer_ des mails à partir de cette adresse.
-
-(Plus précisément - dans les deux cas tu _devrais pouvoir_ envoyer des mails à partir de l'adresse `beta.gouv`, mais si tu optes pour une redirection simple, tu ne recevras pas les informations qui te permettraient de configurer ton accès au serveur d'expédition beta.gouv.)
-
-
 ## Comment recevoir des mails ?
 
-Si tu as opté pour une redirection, tes mails sont retransmis à ton adresse principale.
+Tu peux consulter tes mails sur [RoundCube](https://mail.ovh.net/roundcube/). 
 
-Si tu as un compte à part entière, tu peux consulter tes mails sur [RoundCube](https://mail.ovh.net/roundcube/). Des informations complémentaires pour la [Configuration IMAP](https://docs.ovh.com/fr/fr/web/emails/mail-mutualise-guide-configuration-outlook-2013/#configuration-imap) sont disponibles sur le site d'OVH.
+Tu peux aussi utiliser un client mail sur ta machine. voici comment configurer : 
+- Sur [Mail de Mac OS](https://docs.ovh.com/fr/emails/guide-configuration-mail-de-mac-el-capitan/)
+- Sur [Thunderbird](https://docs.ovh.com/fr/emails/configuration-email-configuration-pour-thunderbird/)
+- sur [beaucoup d'autres](https://docs.ovh.com/fr/fr/web/emails/)
 
-
-## Comment envoyer des mails ?
-
-Configure un compte d'envoi sur ton client mail, en le reliant au serveur `ssl0.ovh.net` avec ton adresse mail comme identifiant et le mot de passe que tu as choisi à la création. Tu peux aussi utiliser RoundCube comme ci-dessus.
-
-Voir [le guide](https://docs.ovh.com/fr/fr/web/emails/) de configuration.
+## Envois en masse
 
 **Evite d'utiliser ta boîte mail pour des envois en masse**, utilise plutôt un service dédié. L'envoi en masse depuis un compte individuel est susceptible de lever des alertes chez nos fournisseurs d'infrastructure : en gros si tu abuses, tu risques de bloquer l'envoi de mails pour tous les copains ! Plusieurs services sont utilisés (SendInBlue, Mailjet, etc.) - demande sur #incubateur-ops par exemple si tu ne sais pas par où commencer.
 
