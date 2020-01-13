@@ -24,7 +24,7 @@ La solution la plus adaptée reste de configurer un client mail sur ta machine p
 - [Mailspring](https://getmailspring.com/) (OS X / Windows / Linux) : Un client gratuit et open-source, avec une interface moderne
 - [Microsoft Courier](https://www.microsoft.com/fr-fr/p/courrier-et-calendrier/9wzdncrfhvqm?activetab=pivot:overviewtab) : Le client mail par défaut de Windows
 - [GMail](https://play.google.com/store/apps/details?id=com.google.android.gm&hl=fr) : L'application mail par défaut sur Android
-- [AquaMail](https://www.aqua-mail.com/) (Android) : Application fluide qui respecte la vie privée
+- [AquaMail](https://www.aqua-mail.com/) (Android) : Une application mail fluide qui respecte la vie privée
 - [Beaucoup d'autres](https://duckduckgo.com/?q=meilleurs+clients+mails)
 
 
@@ -35,7 +35,7 @@ Page d'explication dédiée :
 - [Thunderbird](https://docs.ovh.com/fr/emails/configuration-email-configuration-pour-thunderbird/)
 - [Courier](https://docs.ovh.com/fr/emails/configuration-courrier-sur-windows-10/)
 
-La configuration des clients mail fonctionne à peu près de la même manière pour tous. 
+La configuration fonctionne à peu près de la même manière pour tous les clients mails. 
 1. Il faut d'abord **Ajouter un nouveau compte**
 2. Puis sélectionner l'option **IMAP / SMTP**
 3. Paramétrer le compte **IMAP** (courrier entrant) avec les informations suivantes : 
@@ -55,7 +55,7 @@ La configuration des clients mail fonctionne à peu près de la même manière p
     Mot de passe: <mot de passe beta.gouv.fr>
 
 #### 3. Consulter ses mails
-Tous les dossiers mails (brouillons, envoyés, reçu, archivés, etc.) seront maintenant automatiquement synchronisés entres les différents client. 
+Tous les dossiers mails (brouillons, envoyés, reçu, archivés, etc.) sont maintenant automatiquement synchronisés entre les différents client. 
 
 ## Comment envoyer des mails en masse ?
 
