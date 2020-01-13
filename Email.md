@@ -46,7 +46,7 @@ La configuration fonctionne à peu près de la même manière pour tous les clie
     Nom d'utilisateur: <adresse beta.gouv.fr>
     Mot de passe: <mot de passe beta.gouv.fr>
 
-4. Paramétrer le compte **IMAP** (courrier entrant) avec les informations suivantes : 
+4. Paramétrer le compte **IMAP** (courrier sortant) avec les informations suivantes : 
 > 
     Serveur: ssl0.ovh.net
     Port: 465
