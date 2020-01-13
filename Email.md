@@ -10,14 +10,52 @@ Avant de commencer les procédure ci-dessous, assurez vous d'avoir :
 
 Nous utilisons OVH pour le service de courrier électronique.
 
-## Comment configurer ton email ?
+## Comment consulter tes emails ?
 
-Tu peux consulter tes mails sur [RoundCube](https://mail.ovh.net/roundcube/). 
+### Via le client web
+Tu peux consulter tes mails directement sur [RoundCube](https://mail.ovh.net/roundcube/). L'interface n'est pas géniale, mais ça peut être une bonne solution pour dépanner, ou quand tu n'a pas accès à ton client web habituel.
 
-Tu peux aussi utiliser un client mail sur ta machine. voici comment configurer : 
-- Sur [Mail de Mac OS](https://docs.ovh.com/fr/emails/guide-configuration-mail-de-mac-el-capitan/)
-- Sur [Thunderbird](https://docs.ovh.com/fr/emails/configuration-email-configuration-pour-thunderbird/)
-- Sur [beaucoup d'autres](https://docs.ovh.com/fr/fr/web/emails/)
+### Via un client mail
+La solution la plus adaptée reste de configurer un client mail sur ta machine personnelle. C'est très rapide, et très simple d'utilisation. Voici comment procéder : 
+
+#### 1. Choisir un client mail
+- [Mail](https://support.apple.com/fr-fr/mail) (OS X / iOS) : Le client mail par défaut d'Apple
+- [Thunderbird](https://www.thunderbird.net/fr/) (OS X / Windows / Linux) : Le client libre de Mozilla qu'on ne présente plus
+- [Mailspring](https://getmailspring.com/) (OS X / Windows / Linux) : Un client gratuit et open-source, avec une interface moderne
+- [Microsoft Courier](https://www.microsoft.com/fr-fr/p/courrier-et-calendrier/9wzdncrfhvqm?activetab=pivot:overviewtab) : Le client mail par défaut de Windows
+- [GMail](https://play.google.com/store/apps/details?id=com.google.android.gm&hl=fr) : L'application mail par défaut sur Android
+- [AquaMail](https://www.aqua-mail.com/) (Android) : Application fluide qui respecte la vie privée
+- [Beaucoup d'autres](https://duckduckgo.com/?q=meilleurs+clients+mails)
+
+
+#### 2. Configurer le client
+Page d'explication dédiée :
+- Apple Mail ([OSX](https://docs.ovh.com/fr/emails/guide-configuration-mail-de-mac-el-capitan/) / [iOS](https://docs.ovh.com/fr/emails/mail-mutualise-guide-configuration-iphone-ios-91/))
+- [GMail](https://docs.ovh.com/fr/emails/configuration-android-6/)
+- [Thunderbird](https://docs.ovh.com/fr/emails/configuration-email-configuration-pour-thunderbird/)
+- [Courier](https://docs.ovh.com/fr/emails/configuration-courrier-sur-windows-10/)
+
+La configuration des clients mail fonctionne à peu près de la même manière pour tous. 
+1. Il faut d'abord **Ajouter un nouveau compte**
+2. Puis sélectionner l'option **IMAP / SMTP**
+3. Paramétrer le compte **IMAP** (courrier entrant) avec les informations suivantes : 
+> 
+    Serveur: ssl0.ovh.net
+    Port: 993
+    Méthode de chiffrement: SSL/TLS
+    Nom d'utilisateur: <adresse beta.gouv.fr>
+    Mot de passe: <mot de passe beta.gouv.fr>
+
+4. Paramétrer le compte **IMAP** (courrier entrant) avec les informations suivantes : 
+> 
+    Serveur: ssl0.ovh.net
+    Port: 465
+    Méthode de chiffrement: SSL/TLS
+    Nom d'utilisateur: <adresse beta.gouv.fr>
+    Mot de passe: <mot de passe beta.gouv.fr>
+
+#### 3. Consulter ses mails
+Tous les dossiers mails (brouillons, envoyés, reçu, archivés, etc.) seront maintenant automatiquement synchronisés entres les différents client. 
 
 ## Comment envoyer des mails en masse ?
 
