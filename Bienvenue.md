@@ -124,7 +124,7 @@ Puis, tu pourras [configurer ta boite mail](https://github.com/betagouv/beta.gou
 
 ## Badge pour travailler à Ségur
 
-> Si tu ne viens qu'une fois par semaine, ils peuvent te refuser le badge. N
+> Si tu ne viens qu'une fois par semaine, ils vont te refuser le badge. Indique dans ce cas que tu viens plus d'une fois par semaine si c'est le cas.
 
 Tu veux travailler dans les bureaux de Ségur ? Demande ton badge !
 
