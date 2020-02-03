@@ -9,7 +9,7 @@ Pour comprendre Beta.gouv, rien d'obligé bien sûr !
 ## La première semaine
 - [ ] Découvrir la page [[Bienvenue]] (tu es déjà dessus ^^) sur le wiki qui m'explique tout un tas de choses indispensables comme :
    - [ ] :email: Créer mes comptes Github, email et Slack [[Bienvenue#github]]
-   - [ ] Demander mon badge d'accès à Ségur [[Bienvenue#badge]]
+   - [ ] Demander mon badge d'accès à Ségur [[Bienvenue#Badge pour travailler à Ségur]]
    - [ ] Avoir un marrain ou une parraine [[Bienvenue#marrainage]]
 - [ ] M'inscrire à [l'agenda public de l'incubateur](https://calendar.google.com/calendar/embed?src=0ieonqap1r5jeal5ugeuhoovlg%40group.calendar.google.com&ctz=Europe/Paris) : fais ta demande sur [🔒`#incubateur-secretaria`](https://startups-detat.slack.com/messages/secretaria).
 - [ ] Te présenter sur Slack dans [🔒`#general`](https://startups-detat.slack.com/messages/general) ! :wave:
@@ -123,6 +123,8 @@ Puis, tu pourras [configurer ta boite mail](https://github.com/betagouv/beta.gou
 
 
 ## Badge pour travailler à Ségur
+
+> Si tu ne viens qu'une fois par semaine, ils peuvent te refuser le badge. N
 
 Tu veux travailler dans les bureaux de Ségur ? Demande ton badge !
 
