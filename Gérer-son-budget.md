@@ -2,6 +2,7 @@ Les Startup d'État sont des équipes autonomes et responsables. La gestion de l
 
 
 > Un fichier de suivi global est disponible via le canal Slack #incubateur-compta.
+
 > [Un modèle de fichier de suivi du budget d'une SE](https://docs.google.com/spreadsheets/d/1JSVnmruZq0iufjpxabnYKaHcR1XBygL0MXkYOm7nz3E/edit?usp=sharing)
 
 ## Quel est mon budget ?
