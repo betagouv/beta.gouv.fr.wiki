@@ -25,5 +25,6 @@ Idéalement, évitons de prévoir le prochain club intrapreneur en même temps q
 ## certification des intrapreneurs : 
 
 * [CR de la réunion du 06/05/2019](https://docs.google.com/document/d/1X740O-uKHQ5GGbC_RUR2B9qLT_5GK5fbIseONP0k85g/edit)
+* [Etude sur l'intrapreneuriat à la Sécurité sociale](https://en3s.fr/articles-regards/reac/2020/INTRAPRENEURIAT.pdf)
 
 ## Tu trouves qu'il manque des infos? Tu peux les mettre à jour directement! 
