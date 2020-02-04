@@ -22,6 +22,7 @@ Idéalement, évitons de prévoir le prochain club intrapreneur en même temps q
 - [
 Formaliser son action auprès de l’administration](https://pad.etalab.studio/KNi9u_mnS4KC39_jL_-xzQ#)
 - [Toutes les conventions et avenants des SE](https://www.data.gouv.fr/fr/datasets/conventions-de-partenariat/)
+- [Modèle de suivi du budget de la SE](https://docs.google.com/spreadsheets/d/1JSVnmruZq0iufjpxabnYKaHcR1XBygL0MXkYOm7nz3E/edit?usp=sharing)
 
 ## certification des intrapreneurs : 
 
