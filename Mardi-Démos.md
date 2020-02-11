@@ -27,12 +27,9 @@ Pour l'instant, nous n'avons pas testé la visio, mais nous pouvons améliorer c
 | 10/12 | 17h   |  Zen  | 3.112      |
 | 17/12 | 16h30 | Aides Territoires    |  5.107     |
 | 17/12     | 17h      |         |  5.107        |
-| 14/01 | 16h30 |     |      |
-| 14/01     | 17h      |         |        |
-| 21/01 | 16h30 |   |      |
-| 21/01     | 17h      |         |          |
-| 28/01 | 16h30 |     |   |
-| 28/01     | 17h      |         |         |
+| 11/02 | 17h |   Zen  | 3.101     | 
+| 18/02     | 16h30      |         |        |
+| 18/02     | 17h      |  SignalConso       |    ?    |
 
 
 ## Organisation 
