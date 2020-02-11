@@ -66,6 +66,8 @@ Il s'agit d'un recueil de consensus, en perpétuelle évolution au gré des appr
 # Domaine de compétence
 - AI ([:speech_balloon:`#domaine-ai`](https://startups-detat.slack.com/messages/domaine-ai))
 - Dev ([:speech_balloon:`#domaine-dev`](https://startups-detat.slack.com/messages/domaine-dev) : connecté entre-incubateur)
+  - Django ([:speech_balloon:`#domaine-django`](https://startups-detat.slack.com/messages/domaine-django))
+  - Auth ([:speech_balloon:`#domaine-auth`](https://startups-detat.slack.com/messages/domaine-auth))
 - Indeps ([:speech_balloon:`#domaine-indeps`](https://startups-detat.slack.com/messages/domaine-indeps))
 - Intrapreneurs ([:speech_balloon:`#domaine-intrapreneurs`](https://startups-detat.slack.com/messages/domaine-intrapreneurs) et [Club des intrapreneurs](https://github.com/betagouv/beta.gouv.fr/wiki/Club-des-intrapreneurs))
 - Juridique ([:speech_balloon:`#domaine-juridique`](https://startups-detat.slack.com/messages/domaine-juridique))
