@@ -1,10 +1,8 @@
-Pour créer une adresse mail, il vous faut :
-- une fiche sur GitHub (https://github.com/betagouv/beta.gouv.fr/wiki/Bienvenue#compte-email)
-- un marrain qui a des accès Slack (https://github.com/betagouv/beta.gouv.fr/wiki/Slack#compte)
-
 Avant de commencer les procédure ci-dessous, assurez vous d'avoir : 
 - une adresse `prenom.nom@beta.gouv.fr`
 - un mot de passe
+
+Vous n'avez pas encore d'adresse email `@beta.gouv.fr` ? Voir [Bienvenue#compte-email](https://github.com/betagouv/beta.gouv.fr/wiki/Bienvenue#compte-email)
 
 ## Comment fonctionnent les adresses mail @beta.gouv.fr ?
 
