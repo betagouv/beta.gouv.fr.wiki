@@ -21,6 +21,7 @@ Idéalement, évitons de prévoir le prochain club intrapreneur en même temps q
 - [Modèle de fiche poste "Intrapreneur de startup d'Etat"](https://github.com/betagouv/beta.gouv.fr/files/3069081/Fiche.poste.Intrapreneur.startup.d.Etat.VBETA.docx)
 - [Toutes les conventions et avenants des SE](https://www.data.gouv.fr/fr/datasets/conventions-de-partenariat/)
 - [Modèle de suivi du budget de la SE](https://docs.google.com/spreadsheets/d/1JSVnmruZq0iufjpxabnYKaHcR1XBygL0MXkYOm7nz3E/edit?usp=sharing)
+- [RGPD et sécurité : des conseils avant de démarrer](https://pad.incubateur.net/yaky5XqTQEebyvA838RQdw#)
 
 ## certification des intrapreneurs : 
 
