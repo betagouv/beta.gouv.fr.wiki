@@ -2,13 +2,13 @@
 
 ## Conditions d'engagement
 
-L'incubateur est un service de la DINSIC, qui achète les prestations de développement à plusieurs sociétés **attributaires** dans le cadre d'un marché public. Quand tu interviens en tant que freelance, tu as une relation contractuelle avec une de ces sociétés, qui a une relation contractuelle avec l'incubateur (donc avec l'Etat).
+L'incubateur est un service de la DINUM, qui achète les prestations de développement à plusieurs sociétés **attributaires** dans le cadre d'un marché public. Quand tu interviens en tant que freelance, tu as une relation contractuelle avec une de ces sociétés, qui a une relation contractuelle avec l'incubateur (donc avec l'Etat).
 
 - Avant de commencer une mission, assure-toi que tout le monde (l'incubateur et l'attributaire) est au courant de:
   - ton taux journalier
   - ta période d'intervention
   - et le nombre maximum de jours prévus sur cette période.
-- Avant de commencer à travailler, assure-toi que l'attributaire avec qui tu travailles a bien présenté un devis et que celui-ci a été signé par la DINSIC.
+- Avant de commencer à travailler, assure-toi que l'attributaire avec qui tu travailles a bien présenté un devis et que celui-ci a été signé par la DINUM.
 - Une fois que tu as commencé, et notamment au moment des renouvellements des devis qui vont avoir lieu tout au long de la startup, assure-toi de bien fournir les éléments (ton nombre de jours consommés notamment) pour s'assurer que tout reste dans les clous, et tiens-toi au courant des éléments budgétaires de ta startup.
     
 ## Facturation et paiement
@@ -39,15 +39,19 @@ L'incubateur est un service de la DINSIC, qui achète les prestations de dévelo
 
 ### Interlocuteurs
 
-Pour toute demande sur les conditions de ton intervention, tu peux contacter dinsic@octo.com, l'équipe OCTO en charge des interventions à la DINSIC. Tu peux aussi contacter:
+Pour toute demande sur les conditions de ton intervention, tu peux contacter dinum@octo.com, l'équipe OCTO en charge des interventions à la DINUM. Tu peux aussi contacter:
 
 - Opérationnel :
 	* Diariata Diaw - Assistante projet Secteur Public - ddiaw@octo.com - 06 84 67 75 43
 	* Eric Lenglemetz - Partner Secteur Public - elenglemetz@octo.com - 06 07 40 23 84
 	* Elise Martin - Business Manager - emartin@octo.com - 06 32 16 25 52
+
+- Contractualisation:contact_freelances@octo.com 
+	* Vanessa Leury – vleury@octo.com - 06 89 69 41 75
 	* Geoffroy Leduc - gleduc@octo.com - 06 42 39 54 39
+
 - Administratif et financier :
-	* Envoi de facture : acn.france.inv@accenture.com avec en copie contact_freelances@octo.com (y compris Fati et Diariata)
+	* Envoi de facture : acn.france.inv@accenture.com avec en copie contact_freelances@octo.com (Vanessa et Geoffroy)
 	* Questions relatives au statut d’une facture : ap.france.support@accenture.com ou par téléphone au 0800-919-690 (ligne gratuite en France)
 	* Suivi de règlement de facture : https://eme.mysupplierportal.com/ACC/Pages/UI/Login.aspx
 
