@@ -21,12 +21,20 @@ Agenda
 
 Les évènements communs à tout l'incubateur sont référencés sur un [agenda public](https://calendar.google.com/calendar/embed?src=0ieonqap1r5jeal5ugeuhoovlg%40group.calendar.google.com&ctz=Europe/Paris). Il est visible par tous - y compris hors de l'incubateur -, et peut être ajouté à un gestionnaire d'agenda via son adresse [iCal](https://calendar.google.com/calendar/ical/0ieonqap1r5jeal5ugeuhoovlg%40group.calendar.google.com/public/basic.ics) ou [email](mailto:0ieonqap1r5jeal5ugeuhoovlg@group.calendar.google.com).
 
-Listes de diffusion
+Listes de diffusion 
 -------------------
+voir aussi [Listes de diffusion et adresses de contact]
 
+### Gestion des DNS via OVH
 Nous disposons d'un MX plan chez OVH pour le domaine `beta.gouv.fr`. Pour les modifier, il faut donc passer par l'[interface web d'OVH](https://www.ovh.com/fr/g1596.mail_mutualise_guide_dutilisation_mailing-list). Si vous n'avez pas les droits d'accès, demandez-les sur Slack, dans [🔒`#incubateur-secretaria`](https://startups-detat.slack.com/messages/incubateur-secretaria/).
 
 Plusieurs [[listes de diffusion]] sont disponibles, dont certaines, optionnelles, modifient votre niveau d'implication dans l'incubateur. Si vous souhaitez participer (ou simplement être au courant) des aspects stratégiques de la structure, par exemple, inscrivez-vous à `contact@beta.gouv.fr`.
+
+### Gestion des DNS via AlwaysData
+Sur AlwaysData, il existe une fonctionnalité de création de mailing list et de gestion des modérateurs et admin de ces listes.
+L'ajout de récipiendaires et la modération se font sur mailman.alwaysdata.com
+
+Pour plus d'information sur la gestion des mailing list, voir [Listes de diffusion et adresses de contact]
 
 Tableau de bord
 ---------------
