@@ -23,7 +23,7 @@ Les évènements communs à tout l'incubateur sont référencés sur un [agenda 
 
 Listes de diffusion 
 -------------------
-voir aussi [Listes de diffusion et adresses de contact]
+voir aussi [[Listes de diffusion et adresses de contact]]
 
 ### Gestion des DNS via OVH
 Nous disposons d'un MX plan chez OVH pour le domaine `beta.gouv.fr`. Pour les modifier, il faut donc passer par l'[interface web d'OVH](https://www.ovh.com/fr/g1596.mail_mutualise_guide_dutilisation_mailing-list). Si vous n'avez pas les droits d'accès, demandez-les sur Slack, dans [🔒`#incubateur-secretaria`](https://startups-detat.slack.com/messages/incubateur-secretaria/).
@@ -34,7 +34,7 @@ Plusieurs [[listes de diffusion]] sont disponibles, dont certaines, optionnelles
 Sur AlwaysData, il existe une fonctionnalité de création de mailing list et de gestion des modérateurs et admin de ces listes.
 L'ajout de récipiendaires et la modération se font sur mailman.alwaysdata.com
 
-Pour plus d'information sur la gestion des mailing list, voir [Listes de diffusion et adresses de contact]
+Pour plus d'information sur la gestion des mailing list, voir [[Listes de diffusion et adresses de contact]]
 
 Tableau de bord
 ---------------
