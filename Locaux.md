@@ -29,7 +29,7 @@ Il est préférable que vous ayez le numéro de téléphone de votre contact pou
 
 Faire la demande au CAS (Centre d’Appel et de Suivi) : 
  - Par téléphone - Composer le 01.42.75.51.11 (ou le 11 en interne).
- - Par mail - dsaf.confirmation-reunion@pm.gouv.fr 
+ - Par mail - dsaf.resa@pm.gouv.fr
  
 Il convient de fournir à l’opérateur du CAS les indications suivantes :
  - Jour et heure de la réunion
