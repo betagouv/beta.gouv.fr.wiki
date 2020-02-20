@@ -14,7 +14,7 @@ Cette page documente les liens utiles pour les intrapreneurs et la manière dont
 Idéalement, évitons de prévoir le prochain club intrapreneur en même temps que le point DEV ou BIZDEV qui ont aussi lieu les mercredis matins.
 2. Mettre à jour le [dossier d'inscription](https://docs.google.com/spreadsheets/d/1smloxnYIu_Niu2bR_8ouC7qS8sKuZKT-07coK1nechY/edit?usp=drive_web&ouid=104149722551724744795);
 3. Poster un message sur le [:speech_balloon:#general](https://startups-detat.slack.com/messages/general/) et [:speech_balloon:#domaine-intrapreneurs](https://startups-detat.slack.com/messages/domaine-intrapreneurs/) pour informer les collègues;
-4. Le lundi précédent le club intrapreneur, envoyer un email à `dsaf.confirmation-reunion@pm.gouv.fr` pour réserver une salle en indiquant: le jour / l'horaire : 10h30-12h00 / le nombre de personnes attendues / si besoin d'un video pro ou d'un paperboard.
+4. Le lundi précédent le club intrapreneur, envoyer un email à `dsaf.resa@pm.gouv.fr` pour réserver une salle en indiquant: le jour / l'horaire : 10h30-12h00 / le nombre de personnes attendues / si besoin d'un video pro ou d'un paperboard.
 5. Dès que tu as la réponse, informe les participants du numéro de la salle réservée sur Slack.
 
 ## Quelques outils à partager entre intrapreneur 
