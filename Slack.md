@@ -86,40 +86,6 @@ Par exemple :
 >
 > → le serveur de l'API de la DRFTAPS est encore en rade, ÇA ME SAOULE _(edited)_
 
-## Commandes
-
-Plusieurs commandes « slash » sont disponibles pour nous faciliter la vie. Ces commandes sont activées en écrivant un message commençant par une barre oblique (`/`).
-
-### `/trad`
-
-Comprendre et documenter les acronymes administratifs étranges. N'hésite pas à enrichir ce glossaire partagé au fur et à mesure de tes découvertes :wink:
-
-Exemple :
-
-> - j'ai vu la DGA de la DGFIP au SIDSIC
-> - /trad SIDSIC
-> - _bot :_ SIDSIC : Service interministériel départemental et systèmes d’information et de communication
-
-_Commande implémentée par  [`glossary-bot`](https://github.com/codeforamerica/glossary-bot) et hébergée sur Heroku (id : `glossaire-betagouvfr`) sur le compte de @MattiSG._
-
-### `/compte`
-
-Créer un compte mail pour les nouveaux et nouvelles. :information_source: Cette personne doit avoir sa fiche membre sur ce dépôt.
-
-À utiliser de préférence dans le canal [🔒`#incubateur-secretaria`](https://startups-detat.slack.com/messages/incubateur-secretaria/). Syntaxe :
-
-```
-/compte prenom.nom [*]adresse@mail.com password
-```
-
-- `prenom.nom` est l'identifiant correspondant à une fiche personnelle _déjà publiée sur beta.gouv.fr_ ;
-- `adresse@mail.com` est l'adresse à laquelle on notifiera la création du compte, et vers laquelle les mails seront redirigés (cette redirection est optionnelle et peut être inhibée en ajoutant une étoile devant l'adresse) ;
-- `password` est le mot de passe que la personne concernée vous aura soufflé à l'oreille. Ce mot de passe ne sera pas affiché sur le canal Slack.
-
-Le compte mail est maintenant créé. La personne peut [s'y connecter et configurer son logiciel de mail](https://github.com/betagouv/beta.gouv.fr/wiki/Email).
-
-_Commande implémentée par [`betaGouvBot`](https://github.com/sgmap/betaGouvBot) et hébergée sur le Heroku de l'Incubateur._
-
 ### `/emails`
 
 Voir le paragraphe sur [la commande `/emails`](https://github.com/betagouv/beta.gouv.fr/wiki/Listes-de-diffusion#la-commande-slack-email)
