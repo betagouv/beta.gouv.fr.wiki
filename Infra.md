@@ -3,7 +3,6 @@ Chaque équipe startup gère son infrastructure de façon souveraine. Elle peut 
 Par exception à cette règle générale, sur un petit nombre de sujets nous gérons des ressources partagées:
 - mails @beta.gouv.fr
 - les sous-domaines <mastartup>.beta.gouv.fr
-- les mails transactionnels (Mailjet)
 - certains hébergement PaaS
 - notre Slack
 
@@ -36,29 +35,6 @@ Ont les accès:
 - @julien
 - @guillett
 
-## Mailjet
-
-Un compte Mailjet partagé est ouvert à ton équipe si elle souhaite en profiter. Le niveau actuel est "Crystal Premium" qui permet d'envoyer 60,000 mails par mois (on en est encore loin).
-
-Mailjet est une solution d'e-mailing hébergée en France et adaptée aux usages transactionnels (une API permet à ton appli d'envoyer des mails avec une adresse d'expéditeur en `@beta.gouv.fr` ou `@tastartup.beta.gouv.fr`) ou "marketing" (envoi d'une newsletter régulière ou de campagnes ponctuelles). Mailjet *n'est pas* la bonne solution si tu souhaites seulement envoyer des mails manuellement au nom de ton équipe, pour cela utilise ton compte mail personnel `nom.prenom@beta.gouv.fr`.
-
-Pour accéder au compte Mailjet le modèle est celui de la délégation, on va t'inviter (typiquement avec les droits admin et typiquement avec ton adresse @beta.gouv.fr). Demande sur le canal `#incubateur-secretaria`.
-
-Ont les accès:
-- @hussardnum
-- @hela
-- @julien
-
-### Validation de l’expéditeur
-
-L’expéditeur doit être validé. Toutes les adresses `@beta.gouv.fr` sont validées. Si vous utilisez votre propre sous-domaine `startup.beta.gouv.fr`, vous pouvez valider une adresse individuellement sur https://app.mailjet.com/account/sender. L’ajout de tout le sous-domaine nécessitera l’ajout d’un champs dans la configuration DNS.
-
-### DKIM et SPF
-
-Si vous voulez utiliser votre propre sous-domaine, suivez les instruction de Mailjet afin de demander l’ajout des bonnes information dans la configuration DNS.
-
-Cela permet de s’assurer que le mail arrive à destination et ne soit pas considéré comme du SPAM.
-
 ## Matomo (ex Piwik)
 
 Une instance Matomo est disponible [ici](http://stats.data.gouv.fr/). Vous pouvez demander sur [🔒`#incubateur-ops`](https://startups-detat.slack.com/messages/incubateur-ops/) un compte pour votre Startup.
@@ -67,16 +43,6 @@ Ont les accès:
 - @hussardnum
 - @Florian
 - @julien
-
-## Sendgrid
-
-## Heroku
-
-Certains produits sont hébergés sur Heroku, d'autres l'utilisent uniquement comme hébergement secondaire pour des review apps.
-
-Ont les accès:
-- @hussardnum
-- 
 
 # Slack
 
@@ -111,6 +77,13 @@ Support:
 
 Un certain nombre de startups utilisent des services de déploiement facile de sites Web pour éviter d'avoir à gérer un serveur complet. 
 
+## Envoi de courriels en masse ou transactionnels
+
+- Mailjet (entreprise française passée sous le contrôle de Mailgun, basé aux US)
+- Sendinblue
+
+Nous avons longtemps proposé l'accès mutualisé une instance partagée de Mailjet mais pour diverses raisons techniques ce dispositif s'avère trop pénible à opérer. Nous invitons les équipes à se doter de leur propre compte.
+
 ## Hébergement d'un site statique
 
 Voici des hébergements simple pour un site statique : 
@@ -121,7 +94,9 @@ Voici des hébergements simple pour un site statique :
 
 > Netlify et Zeit permettent d'aller beaucoup plus loin : déploiement automatique des PR github (fortement recommandé), HTTPS automatique, [lambdas](https://hackernoon.com/what-is-serverless-architecture-what-are-its-pros-and-cons-cc4b804022e9), etc.
 
-> Attention : si vous partez sur Netlify, sachez qu'un bug vous empêchera d'ajouter simplement un site xxx.beta.gouv.fr, car le domaine de plus haut niveau beta.gouv.fr est lui-même hébergé sur Netlify. 
+> Attention : si vous partez sur Netlify, sachez qu'un bug vous empêchera d'ajouter simplement un site xxx.beta.gouv.fr, car le domaine de plus haut niveau beta.gouv.fr est lui-même hébergé sur Netlify.
+
+> L'offre OVH Cloud Web n'est **pas recommandée** car pas compatible avec notre configuration DNS.
 
 ## Recommandations d'hébergement simplifié d'une application
 
@@ -156,5 +131,6 @@ Voici des recommandations d'hébergeur permettant de louer machine virtuel ou se
 > Le domaine principal beta.gouv.fr est géré sur OVH, il n'y a pas de garantie pour la modification DNS par un des admins volontaires. C'est pour ça que nous vous incitons à gérer vous mêmes vos DNS et EMAIL sur votre sous-domaine. Nous avons identifié peu de fournisseurs à recommander permettant de faire ça sur un domaine de second niveau.
 
 - AlwaysData : Français, permet d'héberger DNS et emails sur domaine de second niveau, compris dans l'offre gratuite de base
+- PointDNS : US, hébergement DNS uniquement
 
 > Les services cloud Américains comme AWS permette de gérer les DNS d'un domaine de second niveau (à vérifier pour les emails). A vérifier, si vous pouvez en faire usage pour des raisons réglementaires ou d'images.
