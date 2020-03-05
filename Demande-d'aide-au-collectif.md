@@ -7,3 +7,13 @@ Au cours du développement, il est possible de faire une demande d'aide en s'adr
 Il est également possible de poser sa question dans les channels dédiés du Slack (principalement [🔒`#domaine-dev`](https://startups-detat.slack.com/messages/domaine-dev/) et [🔒`#incubateur-ops`](https://startups-detat.slack.com/messages/incubateur-ops/))
 
 [[images/dev_teams.png]]
+
+# Déploiement (ou Business Development ou BizDev)
+
+Vous avez des questions au sujet du déploiement de votre solution? Vous souhaitez obtenir une mise en relation au prêt d'une personne en particulier? Vous ne savez pas quel CRM choisir? 
+Venez discuter avec plus de 40 BizDev sur la chaine slack #incubateur-bizdev 
+
+# Déploiement (ou Business Development ou BizDev)
+
+Vous avez des questions au sujet du déploiement de votre solution? Vous souhaitez obtenir une mise en relation au prêt d'une personne en particulier? Vous ne savez pas quel CRM choisir? 
+Venez discuter avec plus de 40 BizDev sur la chaine slack #incubateur-bizdev 
