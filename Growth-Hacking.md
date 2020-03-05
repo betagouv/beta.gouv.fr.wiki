@@ -1,3 +1,6 @@
+Vous souhaitez de l'aide sur un sujet lié à la croissance de votre Startup d'Etat? Contactez Chaïb Martinez sur le slack. 
+
+
 # Ateliers sur le Growth Hacking
 
 ## Présentation du Growth Hacking
