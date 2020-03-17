@@ -105,7 +105,7 @@ Ils sont recommandé pour le lancement d'une startup d'état (**Ne perdez pas du
 Voici une liste d'hébergeur permettant d'héberger simplement une application : (non exhaustive) 
 - Clever Cloud (Français)
 - Heroku (Américain, propose d'un offre gratuite utile pour des applications de tests)
-- Scalingo (Français, propose une offre pour les startups d'état : 100€/mois pendant 6 mois)
+- Scalingo (Français, propose une offre pour les startups d'état : 100€/mois offert pendant les 6 premiers mois)
 
 > Pour ces hébergeurs vous devez respecter certaines normes, comme la configuration par les variables d'environnement (ce qui est toujours bon à faire, aller faire un tour sur les [The Twelve-factor app](https://12factor.net/)). 
 
