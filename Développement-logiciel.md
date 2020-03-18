@@ -73,12 +73,9 @@ Voir la page [[licences]].
 
 ## Sous-domaines de beta.gouv.fr
 
-Si tu veux que ton projet ait une adresse de la forme monprojet.beta.gouv.fr, il faut en faire la demande sur le canal #incubateur-ops du [Slack](https://github.com/betagouv/beta.gouv.fr/wiki/Slack) de beta.gouv: quelqu'un doit ajouter une ligne sur le DNS.
+Si tu veux que ton projet ait une adresse de la forme monprojet.beta.gouv.fr, il faut en faire la demande sur le canal #incubateur-ops du [Slack](https://github.com/betagouv/beta.gouv.fr/wiki/Slack) de beta.gouv: quelqu'un doit ajouter une ligne sur le DNS. Idéalement on va opérer une délégation pour que tu puisses gérer ta zone DNS toi-même.
 
-Concernant l'HTTPS, il faut également:
- - demander l'accès au repository infra/nginx-shared (non public pour des raisons évidentes de sécurité)
- - ajouter sa configuration nginx via une Merge Request
- - demander à quelqu'un la validation/merge de la MR en question sur #incubateur-ops
+Le standard des sites sous *.beta.gouv.fr est d'être en SSL et de forcer le SSL (connexion sécurisée). La façon de s'y prendre dépend de ton mode d'hébergement, n'hésite pas à demander conseil sur #incubateur-ops
 
 ## Suivi de l'audience d'un site
 
