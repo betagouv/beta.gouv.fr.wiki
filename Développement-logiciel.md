@@ -84,5 +84,6 @@ Demande la création d'un compte pour ton projet sur le canal #etalab-ops du [Sl
 Tu pourras ensuite intégrer le code de suivi fourni par Matomo dans le code de ton application.
 
 ## Design Systeme
+[La marque de l'État. Là où l’État est présent, agit, finance, sa présence doit être clairement identifiée.](https://www.gouvernement.fr/charte/charte-graphique-les-fondamentaux/introduction)
 
 [Quel Design Systeme pour le secteur public ?](https://docs.google.com/presentation/d/1ozmeme03bPgexfxjpWYjuMaNaiY7Axr1dxLt4lxPzmA/edit#slide=id.g523c6fa9df_0_104)
