@@ -73,7 +73,7 @@ Junior : < 5 années d'expérience, expérimenté.e > 5 ans*
 - Lire le ```Revenu net de cotisations``` ou ```salaire net``` pour connaitre le revenu obtenu.  
 
 NB : Cette comparaison ne vaut qu'à titre indicatif. Par rapport au statut de salarié, le statut de *freelance* comporte une notion de risque (fin de mission) qui se reflète également dans le taux journalier.
-
+NB : Le TJ d'un indépendant doit comprendre la compensation de la perte de salaire lié à un congé maternité ou un congé paternité.
 NB : Le cas échéant, pour des prestataires à temps plein, des solutions peuvent être étudiées pour contractualiser des personnes, à l'instar du programme EIG.  
 
 ### Est-il possible ou souhaitable de réévaluer les taux journaliers en cours de route ?
