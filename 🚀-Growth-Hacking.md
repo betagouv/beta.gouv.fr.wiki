@@ -40,6 +40,8 @@ Vous souhaitez de l'aide sur un sujet lié à la croissance de votre Startup d'E
 
 [![Des sondages efficaces](https://img.youtube.com/vi/V5yXHuVs2pY/0.jpg)](https://youtu.be/V5yXHuVs2pY)
 
+Comment faire un sondage qui marche? En quoi un sondage est différent d'un simple formulaire? Quel outil utiliser et comment poser correctement les questions? Comment analyser les réponses ensuite?
+
 [https://youtu.be/V5yXHuVs2pY](https://youtu.be/V5yXHuVs2pY) 28min, par Chaïb Martinez
 
 
