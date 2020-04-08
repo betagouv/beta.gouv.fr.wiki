@@ -36,7 +36,7 @@ Vous souhaitez de l'aide sur un sujet lié à la croissance de votre Startup d'E
 
 [https://youtu.be/P7mfCoFwtuI](https://youtu.be/P7mfCoFwtuI)  1h02, par Chaïb Martinez
 
-# Des sondages efficaces (28 minutes)
+# Des sondages efficaces
 
 [![Des sondages efficaces](https://img.youtube.com/vi/V5yXHuVs2pY/0.jpg)](https://youtu.be/V5yXHuVs2pY)
 
