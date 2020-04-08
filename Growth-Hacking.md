@@ -3,7 +3,7 @@ Vous souhaitez de l'aide sur un sujet lié à la croissance de votre Startup d'E
 
 # Ateliers sur le Growth Hacking
 
-## Présentation du Growth Hacking
+## 🚀 Présentation du Growth Hacking
 
 [![Présentation du Growth Hacking](https://img.youtube.com/vi/avAsqn5a-SU/0.jpg)](https://youtu.be/avAsqn5a-SU)
 
