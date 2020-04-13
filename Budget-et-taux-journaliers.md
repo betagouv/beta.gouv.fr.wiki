@@ -30,7 +30,7 @@
 | Chargé.e de déploiement junior        | **250** | 200 | 300  |
 | Chargé.e de déploiement expérimenté   | **450** | 300 | 600  |
 |                                       |         |     |      |
-| Développeur.e junior                  | **500** | 450 | 550  |
+| Développeur.e junior                  | **500** | 350 | 550  |
 | Développeur.e expérimenté.e           | **600** | 550 | 700  |
 | Lead développeur.e (/CTO)             | **750** | 650 | 850  |
 |                                       |         |     |      |
