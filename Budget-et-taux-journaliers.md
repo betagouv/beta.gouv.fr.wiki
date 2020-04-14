@@ -35,9 +35,9 @@
 | Lead développeur.e (/CTO)             | **750** | 650 | 850  |
 |                                       |         |     |      |
 | Coach junior                          | **450** | 350 | 550  |
-| Coach (> 3 ans d'expé)                | **450** | 350 | 550  |
-| Coach expérimenté.e   (> 5 ans)       | **800** | 600 | 950  |
-| Mentor (> 10 ans)                     | **1100** | 950 | 1100  |
+| Coach (> 3 ans d'expé)                | **600** | 550 | 650  |
+| Coach expérimenté.e   (> 5 ans)       | **800** | 650 | 900  |
+| Mentor (> 10 ans)                     | **1100** | 900 | 1100  |
 |                                       |         |     |      |
 | Product owner junior                  | **400** | 350 | 450  |
 | Product owner expérimenté.e           | **550** | 500 | 600  |
