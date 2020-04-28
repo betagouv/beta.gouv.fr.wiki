@@ -45,6 +45,15 @@ Comment faire un sondage qui marche? En quoi un sondage est différent d'un simp
 [https://youtu.be/V5yXHuVs2pY](https://youtu.be/V5yXHuVs2pY) 28min, par Chaïb Martinez
 
 
+# Acquisition : les erreurs fréquentes 
+
+[![Acquisition, qualification et Landing page](https://img.youtube.com/vi/viSurVUQa5U/0.jpg)](https://youtu.be/viSurVUQa5U)
+
+[https://youtu.be/viSurVUQa5U](https://youtu.be/viSurVUQa5U) 2h, par Chaïb Martinez
+ 
+[Slides](https://www.evernote.com/l/AslvEJrJC7tNQauNJhmMs6bszDTR3VHwn7c)
+
+
 
 # Quelques ressources pour outiller vos stratégies d'acquisition et de rétention
 
