@@ -54,6 +54,17 @@ Comment faire un sondage qui marche? En quoi un sondage est différent d'un simp
 [Slides](https://www.evernote.com/l/AslvEJrJC7tNQauNJhmMs6bszDTR3VHwn7c)
 
 
+# Acquisition de leads via Linkedin 
+
+[![Acquisition de leads via Linkedin 
+](https://img.youtube.com/vi/eVAtRuVcAFI/0.jpg)](https://www.youtube.com/watch?v=eVAtRuVcAFI)
+
+[https://youtu.be/eVAtRuVcAFI](https://youtu.be/eVAtRuVcAFI) 2h, par Chaïb Martinez
+ 
+[Slides](https://pad.incubateur.net/K3gKaBJXSEaImJQVuIY42w)
+
+
+
 
 # Quelques ressources pour outiller vos stratégies d'acquisition et de rétention
 
