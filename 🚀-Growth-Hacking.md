@@ -63,7 +63,12 @@ Comment faire un sondage qui marche? En quoi un sondage est différent d'un simp
  
 [Slides](https://pad.incubateur.net/K3gKaBJXSEaImJQVuIY42w)
 
+# Trouver des usagers avec les Facebook/Instagram Ads 
 
+[![Trouver des usagers avec les Facebook/Instagram Ads 
+](https://img.youtube.com/vi/UN6KFijcXz4/0.jpg)](https://www.youtube.com/watch?v=UN6KFijcXz4)
+
+[https://youtu.be/UN6KFijcXz4](https://youtu.be/UN6KFijcXz4) 1h, par Chaïb Martinez
 
 
 # Quelques ressources pour outiller vos stratégies d'acquisition et de rétention
