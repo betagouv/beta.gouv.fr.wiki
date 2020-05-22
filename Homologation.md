@@ -1,3 +1,14 @@
+# ℹ️ Changement de wiki 📚
+## Retrouvez tout le contenu de ce wiki ainsi que de nouvelles ressources dans des guides en ligne mieux organisés
+## ici 👉 https://doc.incubateur.net/communaute
+
+Vous pourrez : 
+- ✅ rechercher par mots clés
+- ✅ contribuer au contenu (sans rien casser)
+- ✅ donner votre avis sur chaque page
+
+***
+
 L’homologation de sécurité est un acte formel par lequel l’autorité responsable d’un système engage sa responsabilité en matière de gestion du risque.
 
 > Pour le dire plus concrètement, c'est un document signé par une personne qui a du pouvoir, et qui dit en substance "après avoir consulté des experts, dont l'équipe qui a fait le système X, je suis au courant de ce qu'on a fait pour le protéger et des trous qui peuvent encore subsister, et je suis d'accord pour porter le chapeau en cas de pépin".
