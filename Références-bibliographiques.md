@@ -1,3 +1,13 @@
+# ℹ️ Changement de wiki 📚
+## Retrouvez tout le contenu de ce wiki ainsi que de nouvelles ressources dans des guides en ligne mieux organisés
+## ici 👉 https://doc.incubateur.net/communaute
+
+Vous pourrez : 
+- ✅ rechercher par mots clés
+- ✅ contribuer au contenu (sans rien casser)
+- ✅ donner votre avis sur chaque page
+
+***
 Vous avez un article scientifique à écrire sur les Startups d'État, l'Incubateur de la DINSIC, la modernisation de l'administration par le numérique ? Ces références peuvent vous être utiles.
 
 
