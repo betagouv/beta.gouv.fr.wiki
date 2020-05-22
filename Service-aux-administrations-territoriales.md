@@ -1,3 +1,14 @@
+# ℹ️ Changement de wiki 📚
+## Retrouvez tout le contenu de ce wiki ainsi que de nouvelles ressources dans des guides en ligne mieux organisés
+## ici 👉 https://doc.incubateur.net/communaute
+
+Vous pourrez : 
+- ✅ rechercher par mots clés
+- ✅ contribuer au contenu (sans rien casser)
+- ✅ donner votre avis sur chaque page
+
+***
+
 ## Démarrer, amplifier une démarche de transition numérique au sein d'une administration territoriale
 
 Vous êtes responsable d’administration territoriale, résoudre les problèmes les plus courants rencontrés par vos usagers ? Nous vous proposons une démarche progressive, expérimentale, mais ambitieuse.
