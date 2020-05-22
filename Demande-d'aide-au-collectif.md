@@ -1,3 +1,14 @@
+# ℹ️ Changement de wiki 📚
+## Retrouvez tout le contenu de ce wiki ainsi que de nouvelles ressources dans des guides en ligne mieux organisés
+## ici 👉 https://doc.incubateur.net/communaute
+
+Vous pourrez : 
+- ✅ rechercher par mots clés
+- ✅ contribuer au contenu (sans rien casser)
+- ✅ donner votre avis sur chaque page
+
+***
+
 # Développement
 
 Au cours du développement, il est possible de faire une demande d'aide en s'adressant aux membres de l'incubateur inscrits aux équipes _dev_techno (ex: [_dev_javascript](https://github.com/orgs/betagouv/teams/_dev_javascript)). Pour ce faire, il faut :
