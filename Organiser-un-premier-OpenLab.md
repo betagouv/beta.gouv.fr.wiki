@@ -1,4 +1,13 @@
+# ℹ️ Changement de wiki 📚
+## Retrouvez tout le contenu de ce wiki ainsi que de nouvelles ressources dans des guides en ligne mieux organisés
+## ici 👉 https://doc.incubateur.net/communaute
 
+Vous pourrez : 
+- ✅ rechercher par mots clés
+- ✅ contribuer au contenu (sans rien casser)
+- ✅ donner votre avis sur chaque page
+
+***
 
 Cet article a été écrit suite à l’organisation du premier OpenLab de la startup d’état Signalement, le 6 septembre 2018. Il ne s’agit que d’une proposition.
 
