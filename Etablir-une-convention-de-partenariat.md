@@ -1,3 +1,14 @@
+# ℹ️ Changement de wiki 📚
+## Retrouvez tout le contenu de ce wiki ainsi que de nouvelles ressources dans des guides en ligne mieux organisés
+## ici 👉 https://doc.incubateur.net/communaute
+
+Vous pourrez : 
+- ✅ rechercher par mots clés
+- ✅ contribuer au contenu (sans rien casser)
+- ✅ donner votre avis sur chaque page
+
+***
+
 Bonne nouvelle : une administration partenaire souhaite lancer une nouvelle Startup d’Etat, ou refinancer une Startup d’Etat existante qui a eu un succès avéré. L’étape suivante consiste souvent à établir une convention avec cette administration pour matérialiser le partenariat public-public et mettre en place très rapidement des équipes autonomes et dédiées focalisées sur les problèmes identifiés.
 
 Les Startups d'État sont toutes financées par leur administration porteuse. Le plus souvent, cependant, celles-ci ne disposent pas de supports contractuels leur permettant de payer les frais techniques d’hébergement, ni de recruter des équipes composées de coachs, développeurs, designers, chargés de déploiement, etc. La DINSIC, elle, dispose de marchés publics cadres Startups d’État qui peuvent permettre aux administrations qui le souhaitent de réaliser le portage financier (frais techniques et rémunération des membres des Startups d’État). Les administrations désirant utiliser ces supports doivent signer avec la DINSIC une **convention de délégation de gestion** (cas des administrations d’État) ou une **convention de partenariat public-public** (autres cas, comme les collectivités territoriales ou les autres agences publiques). 
