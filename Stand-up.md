@@ -1,3 +1,14 @@
+# ℹ️ Changement de wiki 📚
+## Retrouvez tout le contenu de ce wiki ainsi que de nouvelles ressources dans des guides en ligne mieux organisés
+## ici 👉 https://doc.incubateur.net/communaute
+
+Vous pourrez : 
+- ✅ rechercher par mots clés
+- ✅ contribuer au contenu (sans rien casser)
+- ✅ donner votre avis sur chaque page
+
+***
+
 L’incubateur, en tant qu’organisation, est un produit vivant construit par ses membres. La revue de portefeuille, dit « le stand-up », est le rassemblement hebdomadaire de la communauté pour partager avec ses pairs sur les avancées de chaque équipe, leur impact, aussi bien que sur les aspects transverses et stratégiques du collectif.
 
 Les personnes extérieures qui souhaitent nous découvrir sont les bienvenues, à l'invitation d'une équipe ou du collectif.
