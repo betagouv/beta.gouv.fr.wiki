@@ -1,3 +1,14 @@
+# ℹ️ Changement de wiki 📚
+## Retrouvez tout le contenu de ce wiki ainsi que de nouvelles ressources dans des guides en ligne mieux organisés
+## ici 👉 https://doc.incubateur.net/communaute
+
+Vous pourrez : 
+- ✅ rechercher par mots clés
+- ✅ contribuer au contenu (sans rien casser)
+- ✅ donner votre avis sur chaque page
+
+***
+
 L’incubateur, en tant qu’organisation, est un produit vivant construit par ses membres. Le séminaire en est l’instance officielle pour faire remonter des questions, propositions et râles à vocation d’être soumis à la volonté générale. La gouvernance de l'Incubateur s'inspire librement de celle des équipes autonomes. Celles et ceux qui le veulent y participent en exprimant l'avis et le vote qui sont les leurs. Rousseau serait fier.
 
 > _Je suis très fier de l’Incubateur_ ~ *Rousseau*
