@@ -1,3 +1,13 @@
+# ℹ️ Changement de wiki 📚
+## Retrouvez tout le contenu de ce wiki ainsi que de nouvelles ressources dans des guides en ligne mieux organisés
+## ici 👉 https://doc.incubateur.net/communaute
+
+Vous pourrez : 
+- ✅ rechercher par mots clés
+- ✅ contribuer au contenu (sans rien casser)
+- ✅ donner votre avis sur chaque page
+
+***
 ## Vous avez vu une de nos présentations et aimeriez nous faire intervenir dans votre entreprise
 
 Nous pouvons intervenir dans le cadre d’une coopération, par exemple sur l’ouverture de données, où nous pourrions vous accompagner et vous présenter au passage les modalités d’organisation qui supportent de telles démarches.
