@@ -1,3 +1,13 @@
+# ℹ️ Changement de wiki 📚
+## Retrouvez tout le contenu de ce wiki ainsi que de nouvelles ressources dans des guides en ligne mieux organisés
+## ici 👉 https://doc.incubateur.net/communaute
+
+Vous pourrez : 
+- ✅ rechercher par mots clés
+- ✅ contribuer au contenu (sans rien casser)
+- ✅ donner votre avis sur chaque page
+
+***
 L'appartenance à la communauté `beta.gouv.fr` t'ouvre l'accès à [deux locaux](https://umap.openstreetmap.fr/fr/map/incubateur_70718) à Paris, en plus de tes espaces de travail habituels (ton espace de coworking, ton administration, chez toi…).
 
 ## Ségur
