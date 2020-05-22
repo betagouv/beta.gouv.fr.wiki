@@ -1,3 +1,13 @@
+# ℹ️ Changement de wiki 📚
+## Retrouvez tout le contenu de ce wiki ainsi que de nouvelles ressources dans des guides en ligne mieux organisés
+## ici 👉 https://doc.incubateur.net/communaute
+
+Vous pourrez : 
+- ✅ rechercher par mots clés
+- ✅ contribuer au contenu (sans rien casser)
+- ✅ donner votre avis sur chaque page
+
+***
 beta.gouv.fr propose un créneau de démonstration hebdomadaire qui permet à chaque équipe de venir présenter son service ou une partie de son service devant des membres de la communauté. Cette séance peut avoir plusieurs objectifs : 
 - présenter un service mal ou peu connu de la communauté ; 
 - recueillir des avis ou conseils bienveillants ; 
