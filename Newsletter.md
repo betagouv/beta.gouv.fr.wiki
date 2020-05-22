@@ -1,3 +1,13 @@
+# ℹ️ Changement de wiki 📚
+## Retrouvez tout le contenu de ce wiki ainsi que de nouvelles ressources dans des guides en ligne mieux organisés
+## ici 👉 https://doc.incubateur.net/communaute
+
+Vous pourrez : 
+- ✅ rechercher par mots clés
+- ✅ contribuer au contenu (sans rien casser)
+- ✅ donner votre avis sur chaque page
+
+***
 Tous les quinze jours, on envoie la newsletter "Actualités des Startups d’État", généralement le vendredi matin qui suit le standup. Jusqu'à présent, ça s'est passé les semaines **où il n'y a pas** séminaire.
 
 On commence par créer un GDoc en reprenant [le précédent](https://docs.google.com/document/d/1_zB4Tid3wtsIYIInFx5QxVnUm6mm5erlfvXeUNMbXlE/edit#) comme modèle. Le mercredi matin, l'URL de ce GDdoc est "punaisée" dans le canal [🔒`#incubateur-site`](https://startups-detat.slack.com/messages/incubateur-site/). Si c'est toi qui crée le GDoc, pense à modifier les réglages de partage, en mode "le monde entier peut écrire".
