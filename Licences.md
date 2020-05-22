@@ -1,3 +1,13 @@
+# ℹ️ Changement de wiki 📚
+## Retrouvez tout le contenu de ce wiki ainsi que de nouvelles ressources dans des guides en ligne mieux organisés
+## ici 👉 https://doc.incubateur.net/communaute
+
+Vous pourrez : 
+- ✅ rechercher par mots clés
+- ✅ contribuer au contenu (sans rien casser)
+- ✅ donner votre avis sur chaque page
+
+***
 Conformément à la loi pour une République Numérique, notre code est publié sous une des [licences libres homologuées](https://www.data.gouv.fr/fr/licences). 
 
 S'il y a un risque de réappropriation nuisible au service, la licence [AGPL-3.0](http://www.gnu.org/licenses/agpl-3.0.fr.html) est une licence souvent utilisée. Dans le cas contraire, la licence [MIT](https://spdx.org/licenses/MIT.html#licenseText) est un choix fréquent.
