@@ -1,3 +1,14 @@
+# ℹ️ Changement de wiki 📚
+## Retrouvez tout le contenu de ce wiki ainsi que de nouvelles ressources dans des guides en ligne mieux organisés
+## ici 👉 https://doc.incubateur.net/communaute
+
+Vous pourrez : 
+- ✅ rechercher par mots clés
+- ✅ contribuer au contenu (sans rien casser)
+- ✅ donner votre avis sur chaque page
+
+***
+
 L'objectif est qu'on se rencontre, pas de stress ! Tutoiement bienvenu, dress code : comme tu viendrais si tu étais déjà pris·e. En fait, dans l'idéal, ce qu'on aimerait c'est voir en deux heures ce que ça donnerait de bosser ensemble depuis deux mois  :)
 
 
