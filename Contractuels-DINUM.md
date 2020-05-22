@@ -1,3 +1,14 @@
+# ℹ️ Changement de wiki 📚
+## Retrouvez tout le contenu de ce wiki ainsi que de nouvelles ressources dans des guides en ligne mieux organisés
+## ici 👉 https://doc.incubateur.net/communaute
+
+Vous pourrez : 
+- ✅ rechercher par mots clés
+- ✅ contribuer au contenu (sans rien casser)
+- ✅ donner votre avis sur chaque page
+
+***
+
 _Les adresses mail personnelles sont marquées comme du `code` et sont masquées sur ce document public. Demander les adresses réelles dans [🔒`#incubateur-secretaria`](https://startups-detat.slack.com/messages/incubateur-secretaria/) sur Slack._
 
 
