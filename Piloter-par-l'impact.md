@@ -1,3 +1,14 @@
+# ℹ️ Changement de wiki 📚
+## Retrouvez tout le contenu de ce wiki ainsi que de nouvelles ressources dans des guides en ligne mieux organisés
+## ici 👉 https://doc.incubateur.net/communaute
+
+Vous pourrez : 
+- ✅ rechercher par mots clés
+- ✅ contribuer au contenu (sans rien casser)
+- ✅ donner votre avis sur chaque page
+
+***
+
 ## Pourquoi mesurer un impact ?
 « _Plus un indicateur quantitatif est utilisé pour prendre des décisions, plus il va être manipulé et plus son usage va aboutir à corrompre le processus qu’il était censé améliorer._ » (loi de Campbell, 1976). Il est en effet clair que si une administration se voyait responsable de publier un « taux de satisfaction » ou un « coût par transaction », ces mesures deviendraient un objectif de facto, que ce soit vis-à-vis du gouvernement ou de la société civile. Ainsi, il faut être extrêmement attentif à ce que les mesures soient celles d’un impact réel et non des mesures d’efficience interne, aux effets délétères assurés.
 
