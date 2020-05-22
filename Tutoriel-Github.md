@@ -1,3 +1,14 @@
+# ℹ️ Changement de wiki 📚
+## Retrouvez tout le contenu de ce wiki ainsi que de nouvelles ressources dans des guides en ligne mieux organisés
+## ici 👉 https://doc.incubateur.net/communaute
+
+Vous pourrez : 
+- ✅ rechercher par mots clés
+- ✅ contribuer au contenu (sans rien casser)
+- ✅ donner votre avis sur chaque page
+
+***
+
 # Comment contribuer à notre site avec l'interface web de Github ?
 
 Souvent, les personnes qui nous rejoignent ont un peu de mal avec Github pour réaliser leur fiche sur la [page communauté](https://beta.gouv.fr) ou la fiche de leur startup.
