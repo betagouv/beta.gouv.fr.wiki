@@ -1,5 +1,5 @@
 # ℹ️ Changement de wiki 📚
-## Retrouver tout le contenu de ce wiki ainsi que de nouvelles ressources dans des guides en ligne mieux organisés
+## Retrouvez tout le contenu de ce wiki ainsi que de nouvelles ressources dans des guides en ligne mieux organisés
 ## ici 👉 https://doc.incubateur.net/communaute
 
 Vous pourrez : 
