@@ -1,3 +1,14 @@
+# ℹ️ Changement de wiki 📚
+## Retrouvez tout le contenu de ce wiki ainsi que de nouvelles ressources dans des guides en ligne mieux organisés
+## ici 👉 https://doc.incubateur.net/communaute
+
+Vous pourrez : 
+- ✅ rechercher par mots clés
+- ✅ contribuer au contenu (sans rien casser)
+- ✅ donner votre avis sur chaque page
+
+***
+
 ## Qu'est-ce qu'une journée de sélection d'innovateurs ?
 
 La journée de sélection d'innovateurs sert à préparer et sélectionner des innovateurs et innovatrices pour une nouvelle Startup d'Etat dans une administration.
