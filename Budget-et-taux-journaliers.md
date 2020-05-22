@@ -1,3 +1,14 @@
+# ℹ️ Changement de wiki 📚
+## Retrouvez tout le contenu de ce wiki ainsi que de nouvelles ressources dans des guides en ligne mieux organisés
+## ici 👉 https://doc.incubateur.net/communaute
+
+Vous pourrez : 
+- ✅ rechercher par mots clés
+- ✅ contribuer au contenu (sans rien casser)
+- ✅ donner votre avis sur chaque page
+
+***
+
 *Les éléments partagés ici peuvent servir de référence pour recruter dans une startup d'Etat. Ils reflètent d'une part la volonté de recruter des personnes talentueuses, d'autre part l'exigence d'éthique budgétaire liée à notre mission d'intérêt général. Ce document a une valeur indicative et pourra évoluer en fonction du marché et des retours des équipes.* 
 
 ## Contexte du document
