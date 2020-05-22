@@ -1,3 +1,13 @@
+# ℹ️ Changement de wiki 📚
+## Retrouvez tout le contenu de ce wiki ainsi que de nouvelles ressources dans des guides en ligne mieux organisés
+## ici 👉 https://doc.incubateur.net/communaute
+
+Vous pourrez : 
+- ✅ rechercher par mots clés
+- ✅ contribuer au contenu (sans rien casser)
+- ✅ donner votre avis sur chaque page
+
+***
 # Qu'est-ce que c'est ?
 
 Quel que soit son métier ou son rattachement contractuel, chaque membre de l'Incubateur contribue à la restitution publique nos apprentissages. Les deux vecteurs privilégiés pour ces restitutions sont notre blog et la participation à des conférences.
