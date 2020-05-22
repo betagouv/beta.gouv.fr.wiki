@@ -1,3 +1,14 @@
+# ℹ️ Changement de wiki 📚
+## Retrouvez tout le contenu de ce wiki ainsi que de nouvelles ressources dans des guides en ligne mieux organisés
+## ici 👉 https://doc.incubateur.net/communaute
+
+Vous pourrez : 
+- ✅ rechercher par mots clés
+- ✅ contribuer au contenu (sans rien casser)
+- ✅ donner votre avis sur chaque page
+
+***
+
 # Vous êtes opérateur de l'État ? Voici ce que beta.gouv.fr peut faire pour vous.
 
 Les opérateurs de l'État sont des organismes distincts de l'État, au statut juridique public ou privé, auxquels est confiée une mission de service public de l'État.
