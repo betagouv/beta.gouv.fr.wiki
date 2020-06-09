@@ -53,7 +53,7 @@ Vous pourrez :
 | Product owner junior                  | **400** | 350 | 450  |
 | Product owner expérimenté.e           | **550** | 500 | 600  |
 |                                       |         |     |      |
-| Responsable de produit (intrapreneur.e)| **700** | 600 | 800  |
+| Responsable de produit (intrapreneur.e)| **650** | 600 | 700  |
 |                                       |         |     |      |
 | Illustrateur / graphiste (web, print) | **400** | 300 | 500  |
 | UI designer (maquettes)               | **350** | 400 | 450  |
