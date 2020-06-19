@@ -10,6 +10,10 @@ Vous pourrez :
 ***
 
 
+<details>
+  <summary>Voir l'ancien contenu</summary>
+ 
+
 Bienvenue !
 ===========
 
@@ -111,3 +115,5 @@ Nous avons également ces opportunités régulières de lien avec le reste de l'
 [[illustrations/mur.jpg]]
 
 Ce contenu est par défaut sous licence [[CC0 | LICENSE.CC0.txt]] (domaine public).
+
+</details>
