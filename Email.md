@@ -51,7 +51,7 @@ La configuration fonctionne à peu près de la même manière pour tous les clie
 > 
     Serveur: ssl0.ovh.net
     Port: 993
-    Méthode de chiffrement: SSL/TLS
+    Méthode de chiffrement: SSL (*pas* TLS)
     Nom d'utilisateur: <adresse beta.gouv.fr>
     Mot de passe: <mot de passe beta.gouv.fr>
 
@@ -59,7 +59,7 @@ La configuration fonctionne à peu près de la même manière pour tous les clie
 > 
     Serveur: ssl0.ovh.net
     Port: 587
-    Méthode de chiffrement: SSL/TLS
+    Méthode de chiffrement: TLS
     Nom d'utilisateur: <adresse beta.gouv.fr>
     Mot de passe: <mot de passe beta.gouv.fr>
 
