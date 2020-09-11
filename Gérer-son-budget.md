@@ -30,7 +30,7 @@ C'est dans l'onglet "Dépenses réalisées par équipe" du fichier de suivi.
 
 Les premières étapes d'un devis
 
-1. Saisie des informations dans le fichier de suivi
+1. Saisie des informations dans le trello de suivi `devis et conventions`
 2. Expression de besoin auprès au prestataire
 3. Envoi du devis à compta@
 4. Signature de la demande d'achat (= un devis signé) au sein de l'incubateur de la DINSIC
